@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28T23:59:01.303376+00:00",
+  "updated_at": "2026-11-29T07:14:09.393090+00:00",
   "status": {
     "quakes": "OK",
     "events": "OK",
     "space_weather": "UNAVAILABLE: 1",
     "tornado": "OK",
-    "weather": "OK",
+    "weather": "UNAVAILABLE: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "news_politics": "OK",
     "news_technology": "OK",
     "news_finance": "OK",
@@ -22,10 +22,28 @@
         "published_at": "2026-11-28T23:20:00+00:00"
       },
       {
+        "title": "內唐亞胡欲延續政治生命寄望大聯合政府| 國際焦點| 全球 - UDN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NR2FtdTdOODRlNTJIeGcxQ25SRXFkMmthYkxHSmQtSlc1RGNxSUk4Q0Iyd3RGd1lEVVkxZUctMjBLVFl5UnJId1JkOWRIVXZE?oc=5",
+        "source": "UDN",
+        "published_at": "2026-11-29T06:12:37+00:00"
+      },
+      {
+        "title": "國際焦點掃描：川普加密幣暴跌、沙國攔截飛彈 | 民視新聞網 - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kb1UyajFacXg0OEZ2QjVaQzdZZ3B4aGQxMmszSU9ETV9QSEkyTXRMRUp5cy1HR3QzQzFxaEpoeHZkaEpPa2JKRFFuYkpsM3Vkb0xEUTRB?oc=5",
+        "source": "LINE TODAY",
+        "published_at": "2026-11-29T00:04:34+00:00"
+      },
+      {
         "title": "川普關稅加碼、三強重新分權：台灣付出天價，繼續把命運交給別人？ - 報新聞 Mega News",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42VTNZb1ZibXNtdVNaWTdnV0I1VDVjV1lxUE5lNjRaRC1LWTFnZmd5ZVpRQTVxUXo3QXhKb0J4WlZ0a29OS1c3aWtNZGY3RTNFMnZVY3FvYW5QTlZoSkx2b2V5OVNWUjhnNFE?oc=5",
         "source": "報新聞 Mega News",
         "published_at": "2026-11-28T11:41:16+00:00"
+      },
+      {
+        "title": "《政治》台中市市長當選人何欣純 翻轉藍綠 拚城市升級 - 富聯網",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLUgtbUtlSW85X3E0NjJ2MkMtLVh5bmNITk9NSkZnaWpLdTEwdW1UM013YTk2U19MaldLa3UtNWRXQ0tLaGZ5VldQTzROaF9lYTdBdGNjaVdVRC12RTNBdGNUSUpqUlNVQndZRnRpc2w1QkYtcE1iaG04WjVDLTBKSTJ0bi0wUG5h?oc=5",
+        "source": "富聯網",
+        "published_at": "2026-11-29T01:53:00+00:00"
       },
       {
         "title": "記者編輯部| 【王崑義專欄】洋流沖不垮北藍堡壘，盧丟台中如夢幻泡影? - 梅花新聞網",
@@ -34,48 +52,24 @@
         "published_at": "2026-11-28T15:00:00+00:00"
       },
       {
-        "title": "「洋流」發威：台北市投票率72%全國最高、新北市激增7.7% - Newtalk新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uX3g2RW5KUW9UTGptenB2RXRtbjRlbDNrQUdzYktfT2o0cllEdVBlSUJSOC1oS2hhb0pleGE0RWtxSkQ0a0VnaGNoWWJEOUNKdGw4ZWVJNTNLU0k?oc=5",
+        "title": "市長勝選、議會單獨過半民進黨高市黨部創歷史紀錄| 政治 - Newtalk新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40VnhBZVBTNlVVQU9kYTBrcDByWUVrcU1xR0JtYzJETTlDVWZGb2FlRXh1QTdSNDQ0VzVpUzM2QWJtLW9NS0YwVkRGcEZyTlBWOXlFblJlWkw4SVk?oc=5",
         "source": "Newtalk新聞",
-        "published_at": "2026-11-28T15:01:12+00:00"
+        "published_at": "2026-11-28T15:03:22+00:00"
       },
       {
-        "title": "洋流輸台北卻贏台中？「選舉預測之神」小笠原欣幸解讀九合一：藍營靠「沉默螺旋」守住北部| 李忠謙 | 新聞 - Storm.mg",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqRkdQYnVwUW42b3BFNTZfY2FGRW1RWUg5dkdoVnp0bW1WNTF6WTlZVi1FeE5hbk16YTdhUldlZGNMNllOZDlxVXBYMlBKQQ?oc=5",
+        "title": "盛大「洋流」為何在台北失利？外媒：北台灣的藍色結構牢不可破 | 李忠謙 | 新聞 - Storm.mg",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WTlZhbDd3SzhZZEM4YWlwdXYtdFRmaEdIUENpamNtV2dVbE1RLVVPdEZQZDdXZnJaZ2R2THZIZlMwOElON0RwbUk1eUhfdw?oc=5",
         "source": "Storm.mg",
-        "published_at": "2026-11-28T23:34:00+00:00"
-      },
-      {
-        "title": "落後蔣萬安「氣氛低迷」 沈伯洋暫定取消國際記者會 - 自由時報",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5Q1pjTUs4emNCcDNZaDNrWUhsNGdQNXhrMG0zd1dhSWZLc29iSzZuTE9xR2x4aGVBc2FrUDltVEgzOHZvQXBDZk5weFZ0M3J4ODZYZ3RHd0VqdDJHbmVYMnBnX3IyMlFjV0HSAW9BVV95cUxORVJNWkoydHNta0FrZVN0RWNOQkxuMy11MWZqMkdHeVpGWUlEN0tiS3dtVnZicjI3UHlvZTRQT0h0Ujc1cHFzZFppZl9qSnA1NTc1alNvdjMxYlVlU1VMVGoyOV9QLUZJZTdZaXlGY0E?oc=5",
-        "source": "自由時報",
-        "published_at": "2026-11-28T11:20:33+00:00"
-      },
-      {
-        "title": "沈伯洋取消國際記者會？粉專分析「NPD人格」：他不會善罷甘休- 政治 - 中時新聞網",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIczBHV3VFWjlkQk5oNl9pU1FYajVSTFRsUFhUSmRDMm1uZUJFUFJNZ0RwMXMzbEZUNzNDU1M3V3QxMktkeDhMQU9aMUNsNkVLZHpwTVdEOGppUDhTeThEUDVkU1k2YTNwYkdXa3dn?oc=5",
-        "source": "中時新聞網",
-        "published_at": "2026-11-28T10:49:16+00:00"
-      },
-      {
-        "title": "西班牙耶羅島移民船難 釀14死、84人生還 - 公視新聞",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xd3VmWXZfVTRhNEJHUEFITDZLdUJ2UmltdE9kczg1ZWI1U01nQllQSUVFQ0FwNU5pR29UV2I3blFlTmJmeTRJaHM3WHRNaXc?oc=5",
-        "source": "公視新聞",
-        "published_at": "2026-11-28T04:09:47+00:00"
+        "published_at": "2026-11-29T03:20:04+00:00"
       }
     ],
     "technology": [
       {
-        "title": "CrowdStrike擴大AI資安版圖 核心防護能力無須苦等併購案拍板 - 商傳媒",
-        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOX3VuVFFpbG5RZVJmY2s5QmwtblkySFg4azJLa2RyQWY4T2dTN1FjLXdwYlJhVk1WV1lnaDZEYWFSUzVTMlBqWkU1WXdBSkZLbFFJb2lSbFV4TnZyLWNVOGk0ZUk0bnpUMmthcjl2anFLekd4WFA3d0VCV29vREtma2w2STVBMkpzNURQNDJIdllwanlyZ1dNc2RUbjNjUnhoY2lvV1EybXVwMEIxU2RlT0xoRXZQT0xyNkhUa3RnR0xWRWJDUk1McU81NlpWQlpoOXhNN2NQTnlxRjd3X1BfZFlGeTVxdTFXLVotbHVXam5MQkxHWGk4U1Zqb2JoM29UMVIweEl1Y05SWEhvaHV5R282S1d0ZFh2M0dMdWVsQWFfT2VxN0pic19wQ3JPZVNCMVZYY1RwOUNIX2NOaXo4b0FINXphdlpSdWxTWVdkRFdIbF9WYnZtZXVKY2NjRTlLS21qamhvZWZQcGlBVVBxT0x2N0o?oc=5",
-        "source": "商傳媒",
-        "published_at": "2026-11-28T08:15:37+00:00"
-      },
-      {
-        "title": "萬家福網購系統遭攻擊，會員及訂單資料恐外洩，目前未發現金融資料外洩 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNbGhwZ3AtQnhxbXVVNFNiX3B0REhJT1N2V05vT3otQ1hfVmtUQnNwcWl3bTV1MUNjYkI5aGN0YXFyYk5pQnBLMTl0b09aZw?oc=5",
-        "source": "iThome",
-        "published_at": "2026-11-28T08:18:49+00:00"
+        "title": "AI駭客瘋狂「壓力測試」網路世界：從微軟到CIA，十一月成全球資安崩潰月 - CMoney投資網誌",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkY1cndLNzNzVXI2alJOTEpwNm9DWk01RkxVT3ZGakIxd080RzNSYndPVlpmcDhfSVBUQmhKLUMzd29jbjdoSEY0dWpYYzd0M2l2WkIzNE9XLThBXzZ6MU9odDhTcHNPaWpGWVhFUkFkLXRTMjl3VUVMR1dDMW1ST0pMT2NQWENILUZlUmpn?oc=5",
+        "source": "CMoney投資網誌",
+        "published_at": "2026-11-29T01:00:25+00:00"
       },
       {
         "title": "美空軍遭駭 機敏戰略危急 - 自由時報",
@@ -84,54 +78,60 @@
         "published_at": "2026-11-28T21:30:00+00:00"
       },
       {
+        "title": "CrowdStrike擴大AI資安版圖 核心防護能力無須苦等併購案拍板 - 商傳媒",
+        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOX3VuVFFpbG5RZVJmY2s5QmwtblkySFg4azJLa2RyQWY4T2dTN1FjLXdwYlJhVk1WV1lnaDZEYWFSUzVTMlBqWkU1WXdBSkZLbFFJb2lSbFV4TnZyLWNVOGk0ZUk0bnpUMmthcjl2anFLekd4WFA3d0VCV29vREtma2w2STVBMkpzNURQNDJIdllwanlyZ1dNc2RUbjNjUnhoY2lvV1EybXVwMEIxU2RlT0xoRXZQT0xyNkhUa3RnR0xWRWJDUk1McU81NlpWQlpoOXhNN2NQTnlxRjd3X1BfZFlGeTVxdTFXLVotbHVXam5MQkxHWGk4U1Zqb2JoM29UMVIweEl1Y05SWEhvaHV5R282S1d0ZFh2M0dMdWVsQWFfT2VxN0pic19wQ3JPZVNCMVZYY1RwOUNIX2NOaXo4b0FINXphdlpSdWxTWVdkRFdIbF9WYnZtZXVKY2NjRTlLS21qamhvZWZQcGlBVVBxT0x2N0o?oc=5",
+        "source": "商傳媒",
+        "published_at": "2026-11-28T08:15:37+00:00"
+      },
+      {
         "title": "英國調查曝六成勞工憂企業濫用AI 近半數出現影子工具 - 蕃新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UY3haTFB4X2VlaG80ZFJWM044X05Sa0lDUjIzMDdlMWE3SWhRUUN1ZWxFYktfMWhjVG50b0JoU1JQbjcyeTMzTHQtOThrb2tudXc?oc=5",
         "source": "蕃新聞",
         "published_at": "2026-11-28T19:00:21+00:00"
       },
       {
-        "title": "金融業導入AI挑戰合規 Saltware攜手AWS辦研討會拆解資安架構 - 商傳媒",
-        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOSWNGVjZNTWpnMTgwTU1BYk9kaDU3TnFBcU5Iblk3WHEtSllKNzB2Y0RXRUVYZE9uZUxjVnhwTVczeENCTXNURkVsYXNZUVN5bm5sWURvR1paZWFiVkE5dng1aURMcndKVWlkM2k5NGE5MWNseW9Qbnl0cmtjLVJxcUdUdG9LbFZ0UlhRVGpUZlllRnpLdDlvUVJlLVdWZklQSWJNdFRoTmJNb1ZiNjBfUzMxbFlNNUhFREFvQUp2MmFlNmljQmdVaDBzSjQyMk0xMHFySzRaS0p5Z2pwTldhdlNkQVYtZkRlSEF3S3JqbTRhbVJJM0YzdjJHOHBPNGxMUkh3Vmh5cDByVG90LWdHZ2hrWHV4cjBLVUk1YlpSMWJjbm8ycHRnYjg5d18yRVZ4ck5oNmNSbmkyUVROdHBJVVlSaWJjOFMwYlA3LW9fbXRpVzhPSXgyNE5ZeG0yOEl2R3paODhDeDBoaV9RRUw1X2ZTUGk?oc=5",
-        "source": "商傳媒",
-        "published_at": "2026-11-28T04:25:05+00:00"
+        "title": "萬家福網購系統遭攻擊，會員及訂單資料恐外洩，目前未發現金融資料外洩 - iThome",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNbGhwZ3AtQnhxbXVVNFNiX3B0REhJT1N2V05vT3otQ1hfVmtUQnNwcWl3bTV1MUNjYkI5aGN0YXFyYk5pQnBLMTl0b09aZw?oc=5",
+        "source": "iThome",
+        "published_at": "2026-11-28T08:18:49+00:00"
       },
       {
-        "title": "砸錢買資安仍遭勒索軟體攻陷 專家點出防禦思維致命盲點 - ENN台灣電報",
-        "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBjZlZsckNyR2czY2RZY1dONDVlcldnaXJNVWV4S0FuZGxKMjFkeHpramU1bElXaWRBWGc?oc=5",
-        "source": "ENN台灣電報",
-        "published_at": "2026-11-28T02:16:22+00:00"
+        "title": "Zscaler's 15 Years | Videos - Zscaler",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUEp6Y2xlR1I5U3dzYlVhQjhyeEs4RVFrY1pMdlNUak1CMHlaVWtjX0lnRW5sampCUFRYR2JRdHVZNEtVM3ZVSVZBUXJaZWJ6U2JOZlFjTG5LbmFGaTNoc1NEaGQwVGVLcTJ2QmJKQjI0SUFzTVAycUJ0SGRIWE9Cc3ZleFJBWk1pTEtERHU0dw?oc=5",
+        "source": "Zscaler",
+        "published_at": "2026-11-28T12:05:50+00:00"
+      },
+      {
+        "title": "駭客誘騙 AI 發動網攻 Claude 淪為間諜工具執行九成行動 - https://www.yesmedia.com.tw/",
+        "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPMVFsS2UwQ2Znb2hLdm1VYTdGbFBmYXYyYU9tWDhyblg4OVNvWXpRbjJmOGVqYzdMWmxXSGxSNDBxd2lPcEJsM05iVUlsQmMzWXUwSEpucFJhR2dqWkNYRUpRRFExZkhRS3daeUpvT3FncWhLQlktb09FQXJsOVN2eXN1NE13dllQWW44bW9kR2Z2UVVDNkJiQklRcHlHTnQ5cWZhZFZueG9sak5QSzVxVHBDZWQ0Zlkyci1rUllkMU5FeWdaT1daQ0dQalpEdy10TlJrQi1QSi1TX1phYjJFSHktNlVVMEpwcjR4R1E1b2h1NXJDMTRBWmxua2JuVU1xbWNHYlBkVEhUQVdiQllzRGlFTDc0c3BNZWdWaTVibVNUYXhJX09pdFVsbWt1OGJEb1NaTDFFcU9qVVg4emVVSUYtTQ?oc=5",
+        "source": "https://www.yesmedia.com.tw/",
+        "published_at": "2026-11-28T16:35:15+00:00"
       },
       {
         "title": "邁向6G：愛立信推出ISAC系統將無人機偵測功能導入行動網路 - iThome",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Cbnc1Z3dEVzhMWVZzNVI0VXV6bnRMcXVPbHlOQWdLSjFnZzJWdnpjSXZ1dThHS2J3anhNVXpYMDMtSUNhZUEwSFdhTQ?oc=5",
         "source": "iThome",
         "published_at": "2026-11-28T16:22:34+00:00"
-      },
-      {
-        "title": "跨國企業整併人資與技術部門 推動AI轉型以人為本 - 商傳媒",
-        "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQUFAyZHhGNVN2UU0wUE0wLTR0LW9ROWo0dE5GNzhyTXg1YjhGM2QtYmRMZUdvVmVLX2dwSnBhZUd2YWgtZDJISy1SZUJTdXFjd2dFdTc5cE0zdndYUUNLazJHZHgxOTRPc0tSbTMwLXM2TGNHM2ltZVkwUk9TanZ0RTZlUkttbktCTTZKSk1SU3VUbWVlbzMxX3FiQjFrSk96VVUtcGFTNEJaaFZsX2lnRjFDQ09CUkphemtZcXcwR0dlWklMTlpwdDJnSF9yOXhTd2NZSW96YncweWpqaEZyc21SX0xKRno5eUJILTZpOHVycnczbzNZVXdBczJBc2ZDZVkySmplcTR2Mm1MbDVsbnhRUWtKRmY5SVhFdkxrZWdWTnJsazhjVU5YcFdnZUpoTi1QZXpiZkJtX0RvMTdZbjNKNG8yaDRzTzZBNVRSbGVsUVNxVERadmVsM3hNUQ?oc=5",
-        "source": "商傳媒",
-        "published_at": "2026-11-28T16:50:47+00:00"
       }
     ],
     "finance": [
+      {
+        "title": "幣安宣布轉型為全球金融平台 首波納入千檔港股交易 - UDN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3OGh1Q2JqbzdJSGIzd0RkTW5zSU5VUFItT2tHLVhfczhNYm1BRFc1anVaMzNzaFBLUElKbXN0dmJPZXY2UXdWY1hlUVZZUld00gFWQVVfeXFMTlQxVl9zeEJ0d2NFaFhxWFoyQkc4Y3kxdzAtYUNBQU1Qa055X0xWNW1BeGZnNE5INTEyMm9VdUF6VTdwbkNiWnYzYWJkVEdyVzNSLVRObVE?oc=5",
+        "source": "UDN",
+        "published_at": "2026-11-29T06:26:20+00:00"
+      },
+      {
+        "title": "下週全球市場迎來多重考驗！非農恐撼動美聯儲加息預期黃仁勳國會聽證會或再掀拋售潮黃金、美元、比特幣和原油如何走？ 作者 FX168 - Investing.com 香港 - 股市報價& 財經新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80UGlGNHNoaFE3QTc4bnp4Snh6SmFnS21fSmdhbUtzMzg0ZlhIQ1YzdFhuZHFjRDM1aThBZzBMbXlaOFNEQlBfVmh4Yk1BVjhZb0hpM3VXbEdiLUJ4YUF1T1lGcWIyM2s?oc=5",
+        "source": "Investing.com 香港 - 股市報價& 財經新聞",
+        "published_at": "2026-11-29T01:47:03+00:00"
+      },
       {
         "title": "台灣正處「惡意做空」最前線！資深分析師批索羅斯複製1998年股匯雙殺：台灣守住了、世界才能穩 - Yahoo股市",
         "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQam9xRmdfRk93dDZTNUNEcGdBam5WbmJHOWNKM3phbVZibERGZ3MzNW5CN0tvU1JXYU1nSkpNVHNSNFdTckhlcTlvazl3bFlfUGZvN05RZEZRcV9saDVpaF83aDU1R0E5Wkx5aVp3Wjk5eTYyd3ZNT0Q3emhfS05iVXE4X3ZEWk1xcFlTb0gwWlhIdU5VVExyQkk1dm5EVnRsRXZqcU41ZzJsOXpPT3UtM3NLalJUTE9kT1lDVjN3ams0U2pFdnk0TzBreDJkQUxEZ1BIYy1xcThCREpMb2JkOVhMZVFwUFh0SlNBd051VEc4TFo4V2VsVDRzcjZGSHlZYUlDcW8yTEhBdVBmcGhlMWkxVmVUeXNSX2RRa3J0aHZvUDlKTDh6OEN4QjdLMXVhN3hHalMtWVhUY0VIbTJWbjNZSzdkTGU1M0FrNWJEakJ1c0J3V1VKYkRtQmxWdGhLR2VSbmdncDEtV2VUN1BwVFdBanJ5N3I5Q19VUkhUak0wV3RqVVRidFBKNzJiNkNGdjFYUERJT3hPUE5PUnFvRXZyclVGNE1TaGQ2dHdLUHVpa0c0VEY0ZVFmaFhSelhZb0hRTlJha0pxejNHM2hHbHFLUEVfb0tVaGxITm5Hb2c3WG9HMUE?oc=5",
         "source": "Yahoo股市",
         "published_at": "2026-11-28T08:10:00+00:00"
-      },
-      {
-        "title": "輝達 AI 央行地位進退兩難 | 國際專欄 | 專欄 - 經濟日報",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aZTloVGdvUE9ESXNsVFpEYVBnV0lQZHBuamItRzNCWU1ONzVLZENhcHRiT0FFYWlrWjZLc2tDU0NsaERhc2d0MGVnTG4tTE55ZEVMY2ZjdE95dw?oc=5",
-        "source": "經濟日報",
-        "published_at": "2026-11-28T18:08:26+00:00"
-      },
-      {
-        "title": "AI淘金熱擴散！瑞銀點名台韓供應鏈 台灣晶圓代工成最強「鏟子與圓鍬」 - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50T0hTZzB5d3MyRm9YLXJyS1JFUHpmMEZ1RC10TmlobUFDd0RVaUhjUGs2aXlDeUF2VTBtLWYtdDZaUTNYRnlQT3ppVzFhM3N1ckhpQjY2VWhNa0dLRXZ1R1N3a2E?oc=5",
-        "source": "TradingView",
-        "published_at": "2026-11-28T02:37:13+00:00"
       },
       {
         "title": "全球八成股市資金湧入美國 投資家夏爾馬示警泡沫風險 - 商傳媒",
@@ -140,10 +140,16 @@
         "published_at": "2026-11-28T13:57:07+00:00"
       },
       {
-        "title": "台股跌完了嗎，多頭司令開示了？投票前驚險守住年線謝金河揭外資「不尋常動作」 | 李瑋萱 | 新聞 - Storm.mg",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11b1dVVkFyOWNkdDliSnN0VUlDNldPcGZrNlpBM0oxbFk5ZUdjVVZQdW9PSDJtcWFWXzRTUlo5THBMVXdQS3VkU2NkMy1SZw?oc=5",
-        "source": "Storm.mg",
-        "published_at": "2026-11-28T08:44:00+00:00"
+        "title": "MPF亞洲股票基金攻略｜長期年化回報逾10%！36隻基金回報表現、收費開支一文看清 - 香港經濟日報HKET",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGVklsYnNHdjRDVmVaM1lTZVlwNTUzX1RpWlp1dE14N2d6cGhWZEtQYjEwaC1TdVNxMmdIem94UHBSQkIzMkJQbUIyREk3ZGlYWmc?oc=5",
+        "source": "香港經濟日報HKET",
+        "published_at": "2026-11-29T02:00:00+00:00"
+      },
+      {
+        "title": "富達重磅發佈2027年全球市場展望！五大力量將決定市場走向 投資者如何佈局？ 作者 FX168 - Investing.com 香港 - 股市報價& 財經新聞",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xTlZ4THpDdlpWdGlRSVJxN2czbWxxR1lpak94ZkVkN0R5MGsyNC15QjdKcDRLUEdhVERFdlJEOVRaRU9GWGdTNXQtTGNaM3gzSHBrUzFYTGZSa3VUMmRiR3N2dWdrekFSZGluQkl2b3g?oc=5",
+        "source": "Investing.com 香港 - 股市報價& 財經新聞",
+        "published_at": "2026-11-29T04:36:59+00:00"
       },
       {
         "title": "《國際金融》Anthropic股票還值得買進嗎 華爾街分析師這樣建議 - 富聯網",
@@ -152,30 +158,171 @@
         "published_at": "2026-11-28T07:41:00+00:00"
       },
       {
-        "title": "選前壓力測試！台股戲劇性尾盤逆轉 謝金河：國安基金確實穩盤了 - TVBS新聞",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBONmc4X0V1TUlCUzA3MTM4dk8xQnM2aXcyNC1ucHZTbUkxZzJ5T1BaWEhjT2JtakNXclBDb3YxU2R1V013bFpicDlad0lDMUk?oc=5",
-        "source": "TVBS新聞",
-        "published_at": "2026-11-28T03:58:00+00:00"
-      },
-      {
-        "title": "外資2個月狂賣台股逾2兆！謝金河：台灣金融市場歷經嚴厲壓力測試 - 自由財經",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43T3pOb3FqR3FweGlzV2tjaUg2Yy03U052NVBJdE5FUDJwYjV2aTZENk9POGJXN1E3ZDlNa0NVOEd0Smw3ZWU5WXFPT09JaF9ZNEJZYTBwNTdPQ3VDeTR30gFkQVVfeXFMTmlXNGVKSHRrTmY4X09xLWhDMzYzREJGVEZaR2RucTRUTjN4N0JfTjZ4bXM2Ujl5UkNqT19yelJXeFNsTlR2YVUwRGZwR3ZMNWUwRmhWUVV3U1dOUVByeWVhY3BBRg?oc=5",
-        "source": "自由財經",
-        "published_at": "2026-11-28T04:50:17+00:00"
+        "title": "輝達 AI 央行地位進退兩難 | 國際專欄 | 專欄 - 經濟日報",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aZTloVGdvUE9ESXNsVFpEYVBnV0lQZHBuamItRzNCWU1ONzVLZENhcHRiT0FFYWlrWjZLc2tDU0NsaERhc2d0MGVnTG4tTE55ZEVMY2ZjdE95dw?oc=5",
+        "source": "經濟日報",
+        "published_at": "2026-11-28T18:08:26+00:00"
       }
     ],
     "stormnews": [],
     "space": []
   },
   "quakes": {
-    "count": 64,
+    "count": 67,
     "points": [
+      {
+        "lat": 18.6406666666667,
+        "lon": -66.9018333333333,
+        "mag": 2.78,
+        "kind": "quake",
+        "title": "18 km NNW of Camuy, Puerto Rico"
+      },
+      {
+        "lat": 47.9898,
+        "lon": -114.2819,
+        "mag": 3.8,
+        "kind": "quake",
+        "title": "5 km SW of Lakeside, Montana"
+      },
+      {
+        "lat": 33.85183,
+        "lon": -118.45934,
+        "mag": 3.33,
+        "kind": "quake",
+        "title": "6 km WSW of Hermosa Beach, CA"
+      },
+      {
+        "lat": -41.8352,
+        "lon": 172.6781,
+        "mag": 4.3,
+        "kind": "quake",
+        "title": "57 km SSW of Wakefield, New Zealand"
+      },
+      {
+        "lat": 2.8131,
+        "lon": 126.7744,
+        "mag": 4.9,
+        "kind": "quake",
+        "title": "182 km NW of Tobelo, Indonesia"
+      },
+      {
+        "lat": 33.846,
+        "lon": -118.471,
+        "mag": 2.49,
+        "kind": "quake",
+        "title": "7 km WSW of Hermosa Beach, CA"
+      },
+      {
+        "lat": 26.3381,
+        "lon": 127.3433,
+        "mag": 5,
+        "kind": "quake",
+        "title": "36 km WNW of Naha, Japan"
+      },
+      {
+        "lat": 69.414,
+        "lon": -143.501,
+        "mag": 2.6,
+        "kind": "quake",
+        "title": "80 km S of Kaktovik, Alaska"
+      },
+      {
+        "lat": -16.7684,
+        "lon": 167.1811,
+        "mag": 5.1,
+        "kind": "quake",
+        "title": "78 km SSW of Lakatoro, Vanuatu"
+      },
+      {
+        "lat": 33.85017,
+        "lon": -118.45517,
+        "mag": 3.95,
+        "kind": "quake",
+        "title": "5 km WSW of Hermosa Beach, CA"
+      },
+      {
+        "lat": 19.1046666666667,
+        "lon": -68.108,
+        "mag": 3.24,
+        "kind": "quake",
+        "title": "65 km NNE of Punta Cana, Dominican Republic"
+      },
+      {
+        "lat": 19.2756671905518,
+        "lon": -155.394332885742,
+        "mag": 2.99,
+        "kind": "quake",
+        "title": "11 km NE of Pāhala, Hawaii"
+      },
+      {
+        "lat": -35.9585,
+        "lon": 178.4101,
+        "mag": 5.1,
+        "kind": "quake",
+        "title": "182 km N of Hicks Bay, New Zealand"
+      },
+      {
+        "lat": 58.942,
+        "lon": -151.733,
+        "mag": 2.5,
+        "kind": "quake",
+        "title": "45 km S of Port Graham, Alaska"
+      },
+      {
+        "lat": 19.344,
+        "lon": -155.179833333333,
+        "mag": 2.66,
+        "kind": "quake",
+        "title": "12 km SSE of Volcano, Hawaii"
+      },
+      {
+        "lat": 2.734,
+        "lon": 126.851,
+        "mag": 5.4,
+        "kind": "quake",
+        "title": "170 km NW of Tobelo, Indonesia"
+      },
+      {
+        "lat": 2.8097,
+        "lon": 126.9891,
+        "mag": 4.5,
+        "kind": "quake",
+        "title": "164 km NW of Tobelo, Indonesia"
+      },
+      {
+        "lat": 33.85467,
+        "lon": -118.45067,
+        "mag": 2.96,
+        "kind": "quake",
+        "title": "5 km W of Hermosa Beach, CA"
+      },
+      {
+        "lat": -31.5256,
+        "lon": -67.1076,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "104 km SSE of San Agustín de Valle Fértil, Argentina"
+      },
+      {
+        "lat": -38.139,
+        "lon": 178.792,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "73 km SE of Hicks Bay, New Zealand"
+      },
       {
         "lat": 33.86067,
         "lon": -118.466,
         "mag": 3.5,
         "kind": "quake",
         "title": "6 km WSW of Manhattan Beach, CA"
+      },
+      {
+        "lat": -13.8795,
+        "lon": 169.4471,
+        "mag": 4.8,
+        "kind": "quake",
+        "title": "204 km E of Sola, Vanuatu"
       },
       {
         "lat": 33.84417,
@@ -192,11 +339,25 @@
         "title": "7 km WSW of Hermosa Beach, CA"
       },
       {
+        "lat": 37.4692,
+        "lon": 72.1539,
+        "mag": 4.2,
+        "kind": "quake",
+        "title": "53 km E of Khorugh, Tajikistan"
+      },
+      {
         "lat": 62.678,
         "lon": -152.161,
         "mag": 2.6,
         "kind": "quake",
         "title": "74 km WNW of Petersville, Alaska"
+      },
+      {
+        "lat": 40.229,
+        "lon": 141.9897,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "19 km ENE of Kuji, Japan"
       },
       {
         "lat": 33.865,
@@ -477,146 +638,6 @@
         "mag": 4.5,
         "kind": "quake",
         "title": "154 km WSW of Banda Aceh, Indonesia"
-      },
-      {
-        "lat": 31.9967,
-        "lon": -103.8251,
-        "mag": 2.7,
-        "kind": "quake",
-        "title": "34 km SE of Malaga, New Mexico"
-      },
-      {
-        "lat": 38.5083333333333,
-        "lon": -112.914,
-        "mag": 2.47,
-        "kind": "quake",
-        "title": "14 km NE of Milford, Utah"
-      },
-      {
-        "lat": 61.333,
-        "lon": -150.163,
-        "mag": 4,
-        "kind": "quake",
-        "title": "10 km WSW of Point MacKenzie, Alaska"
-      },
-      {
-        "lat": 20.3251666666667,
-        "lon": -155.980333333333,
-        "mag": 3.25,
-        "kind": "quake",
-        "title": "17 km WNW of Hāwī, Hawaii"
-      },
-      {
-        "lat": 55.573,
-        "lon": -155.284,
-        "mag": 2.8,
-        "kind": "quake",
-        "title": "167 km SSW of Akhiok, Alaska"
-      },
-      {
-        "lat": 20.095832824707,
-        "lon": -155.874160766602,
-        "mag": 2.49,
-        "kind": "quake",
-        "title": "14 km NNW of Puako, Hawaii"
-      },
-      {
-        "lat": 62.338,
-        "lon": -149.644,
-        "mag": 2.8,
-        "kind": "quake",
-        "title": "22 km NNE of Susitna North, Alaska"
-      },
-      {
-        "lat": 36.0408325195312,
-        "lon": -121.045669555664,
-        "mag": 3.24,
-        "kind": "quake",
-        "title": "10 km SSW of San Lucas, CA"
-      },
-      {
-        "lat": 47.0585,
-        "lon": 146.9156,
-        "mag": 4.2,
-        "kind": "quake",
-        "title": "216 km NNW of Kuril’sk, Russia"
-      },
-      {
-        "lat": 56.395,
-        "lon": -149.692,
-        "mag": 3.1,
-        "kind": "quake",
-        "title": "207 km SE of Chiniak, Alaska"
-      },
-      {
-        "lat": -18.945,
-        "lon": -70.2869,
-        "mag": 4.6,
-        "kind": "quake",
-        "title": "26 km NNW of Cuya, Chile"
-      },
-      {
-        "lat": -24.299,
-        "lon": -67.2363,
-        "mag": 5.2,
-        "kind": "quake",
-        "title": "93 km W of San Antonio de los Cobres, Argentina"
-      },
-      {
-        "lat": 38.7933349609375,
-        "lon": -122.751831054688,
-        "mag": 2.48,
-        "kind": "quake",
-        "title": "2 km NNE of The Geysers, CA"
-      },
-      {
-        "lat": 2.2665,
-        "lon": 125.9667,
-        "mag": 4.7,
-        "kind": "quake",
-        "title": "130 km NE of Bitung, Indonesia"
-      },
-      {
-        "lat": 22.2546,
-        "lon": 101.7463,
-        "mag": 5.1,
-        "kind": "quake",
-        "title": "73 km NNW of Phôngsali, Laos"
-      },
-      {
-        "lat": -36.0927,
-        "lon": 178.3785,
-        "mag": 4.8,
-        "kind": "quake",
-        "title": "167 km N of Hicks Bay, New Zealand"
-      },
-      {
-        "lat": 22.0658,
-        "lon": 142.7746,
-        "mag": 4.4,
-        "kind": "quake",
-        "title": "Volcano Islands, Japan region"
-      },
-      {
-        "lat": 19.091,
-        "lon": -66.4423333333333,
-        "mag": 3.16,
-        "kind": "quake",
-        "title": "69 km N of Tierras Nuevas Poniente, Puerto Rico"
-      },
-      {
-        "lat": 29.111,
-        "lon": -97.769,
-        "mag": 3.1,
-        "kind": "quake",
-        "title": "17 km S of Nixon, Texas"
-      },
-      {
-        "lat": 60.085,
-        "lon": -153.395,
-        "mag": 2.7,
-        "kind": "quake",
-        "title": "51 km NE of Pedro Bay, Alaska"
       }
     ]
   },
@@ -1530,45 +1551,6 @@
     "count": 0,
     "scope": "United States NWS active Tornado Warning"
   },
-  "weather": {
-    "cities": [
-      {
-        "name": "臺北",
-        "temp": 18.4,
-        "cloud": 10,
-        "wind": 14.2
-      },
-      {
-        "name": "東京",
-        "temp": 10.3,
-        "cloud": 36,
-        "wind": 7.4
-      },
-      {
-        "name": "紐約",
-        "temp": 7.5,
-        "cloud": 11,
-        "wind": 17.1
-      },
-      {
-        "name": "多倫多",
-        "temp": 4.9,
-        "cloud": 8,
-        "wind": 15.9
-      },
-      {
-        "name": "倫敦",
-        "temp": 10.4,
-        "cloud": 100,
-        "wind": 4.7
-      },
-      {
-        "name": "雪梨",
-        "temp": 24.3,
-        "cloud": 13,
-        "wind": 5.6
-      }
-    ]
-  },
+  "weather": null,
   "videos": []
 }
