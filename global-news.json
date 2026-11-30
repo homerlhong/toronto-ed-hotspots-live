@@ -1,12 +1,66 @@
 {
-  "updated_at": "2026-11-30T10:09:29.202893+00:00",
+  "updated_at": "2026-11-30T23:30:29.386664+00:00",
   "source": "Google News RSS",
   "articles": [
+    {
+      "title": "SWF publishes four FCC filings addressing recent applications for orbital data centers Nov 30, 2026 - Secure World Foundation",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeDA3cmN6ZFBISkZ2c1BYenNNVmtYX0pkTC1IdHRCMkVRUFhheVhEbllxUW1oa0hDc29NNWxfVXlDMW9tX2pUOGFXSlVpUlE3UFJiRUdvblJjX2F4X1QxcnpnZ3I5YlRqMk1MMU9YS3JwOTNLazFFQ19HUlFyWFAzRC05Ulh2U2dDYWZRUEwyai1GMHdpejhZNXBwZnJNOWxwbFJTR1haUUpwTW44NkpyMUtzbTVXNHM?oc=5",
+      "source": "Secure World Foundation",
+      "published_at": "2026-11-30T21:02:05+00:00"
+    },
+    {
+      "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TMlRZcnZrSzFtUFNXZnpkRG5sQ1JnYTFIQ2dmWWZ3QTBlN1lpdldDLThQd0Q2cWRxbWtGY3IzV2E1bDd4M0d2d0hrOGFVS0ZQbV85TzNXbw?oc=5",
+      "source": "UN News",
+      "published_at": "2026-11-30T21:07:21+00:00"
+    },
+    {
+      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+      "source": "The New York Times",
+      "published_at": "2026-11-30T21:54:43+00:00"
+    },
+    {
+      "title": "Iran’s top security official says they’re prepared to break US blockade - CNN",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX00yQmtDeTVNQnhpTTY0blJkaExYVmx3QlFvQmVNc0hqNEtYeXhhUmZBU2ZQQ1NVa1dKV2FrZGVLT0pEOWdMT1BOQlI0d1NLbzVRWDRXRXpPbXFVY3RWMEpNdFh4eEtKYzR6a0ZJVlMwX3UxTlBFY0hoQUtCSUVwMVlhSXZWNWxmbjN1di1kVGdOZkUyd21Oc0k3Z29Scnd1TFNYeGxRQjRVbEQyaWk2OEdOSnIwbjh5S21VQ2daSU1MZUdxcjk4?oc=5",
+      "source": "CNN",
+      "published_at": "2026-11-30T08:33:00+00:00"
+    },
     {
       "title": "Trump hails Sanchez’s defeat as world reacts to Spain’s shift to the right - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQUl1Rm4zQW9LQWd1QlVBWUljSlNDbElQRVpoM1I2eGlOSEdDOFc1NlMwTHVJT2xzV2pPMFR3cjQ1ZGF0a2tYMkdvVGRnR0g3aUJEZlVIcjMwcEpUV0ZkSTJHckJBUWpfR3Z3OTNOQlE5SnBERlA3cTVucjk3QkREWTlrS2x2TzlXb1ZSNlA0OGtRNEJuWmdhbDRySnFpQ1JzU2UyWE9EUGlUeEVTNTRDRTZYUVjSAboBQVVfeXFMTVJjWFhlNTZ6Z2FXTGJ5cmFRVlNzLW5DT3E5QWdfbi1YMDBPTGNjaWZpaGhtRzFZb0E3VXlERzlycUFWd2VXTk5ITFZIMWxiNl9mWUlvQ2tYdFBONmlOYWJ1MUVzVElETHZSYUdULXVWV04xNUwwYmFGTlNJNFkyR200U3BBU3VHUmVfZl8xb1h2am85UzM1ZUlHVW5sa0hBa2laYUV6eEZIemM2YjFyQmEtRHVmM1Rla3Nn?oc=5",
       "source": "Al Jazeera",
-      "published_at": "2026-11-30T09:11:15+00:00"
+      "published_at": "2026-11-30T11:26:41+00:00"
+    },
+    {
+      "title": "Women from 12 countries appear to break skydiving record on Thanksgiving Day - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLVlWNDg0SkJ1OElRY1VQSS0zcE1reExNcEw4dFhhX3NxcVdiY1RvVGozTkl5enFPcUZEcDV5ZFpONjROU2NUYTlpLTluVnNtajlxazBEeUpRcExSSjdkRDA1NVAzUUVYNi0zcEJkSHgybFhoNkVTQTQ3MldreVpFSkVyYXdaY21meC05NEVCbkxGTnlmcEN3aXExcVREbS0zUkVRdUg3QVMzQWlK0gGyAUFVX3lxTE5kTmNmckpGZWZCeWxNaWVteG9YUGlRTG9EUTdhMWljdjJEckRzUjdyaFhNTHBOX2Q4dzNhRjJWa1V3MDV6NXNkX2tBcjFLNjZBYnluR2VyajB1MFJYbEwya3QxTXNEMTFpeVY2OUNJb3dCMmdvYmUwT3pDVkFpWU1sajhmc3J2WWpiTEVyLXJsVEI1NUVqbnpOdEd5UDNBR1pwdHVHU1dBUGpER1pLU0JVREE?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-11-30T20:13:27+00:00"
+    },
+    {
+      "title": "What were your top chemical discoveries of 2026? - Chemistry World",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbVBzdXZlSVFSNlRoSkRMUFJHREM2cGdnZ0U1bkFaQ21XdGl3b2xFQm0tTXpReEZRVHFPV0NySzBhdGEwNjZ2anlKYzQtQjRiMnFRUzVUbzhNcGdReTJOT0Flbm0xYVBER250aGlheUZBMlNWNTdxQkFfdF9RVVVJNGJPWnQ5VlJOdGFQb3J4ZXoydmRpNnhmZWRObjNGVExi?oc=5",
+      "source": "Chemistry World",
+      "published_at": "2026-11-30T14:41:48+00:00"
+    },
+    {
+      "title": "Triumphant France go top of World Rugby Men's Rankings for second time in history - World Rugby",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSmlqa3VEVEpWa09OXzhQQTlLZWtYaS1maEFJS3BwR0UwbUF0RTM5RDR6a2pfR3FvTGJMQVNsS2RJSjlpTDFFWEhORG5EbHdGSE5yOVdQZVRBeTJNM2R5OFk0ZG15ZW5rQ1N2ZEFLTktBcnEwOXkzaXZxdmNKWDF3MVZvVDNHVlI0N0h3YWEwTlE0a0lQb3hXUVNvVG9Yc24yTVNZeG1XZG9TeHhBdjVmb095N21oNEpI?oc=5",
+      "source": "World Rugby",
+      "published_at": "2026-11-30T15:33:12+00:00"
+    },
+    {
+      "title": "Who's suing AI and who's signing latest: Conde Nast signs Meta deal and US newspapers sue Brave Software - Press Gazette",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA?oc=5",
+      "source": "Press Gazette",
+      "published_at": "2026-11-30T16:09:59+00:00"
+    },
+    {
+      "title": "Fencing World Cup latest event moved out of Canada because of Russian athlete entry ban - CBC",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTm95ZklrNE80V01qSjVmMS1TNmlXQk52LXJETFBwVzREUlB4M0FTa3o2VDBrNTRNa055bml0dGJQdGNFNm1zVWNyX0JMUlg1OHU3Zkl5eWFUYzJrVDRwUHVQRFE0MmFkdUlDS2tCUmsyRzlmZFAzRVVGTUVlOEFPcVF5YnJxcW9KYkl6RG4tYmlhNU9BVDhqZlZ2Yw?oc=5",
+      "source": "CBC",
+      "published_at": "2026-11-30T19:20:42+00:00"
     },
     {
       "title": "Duke students witness record-breaking international climate conference amid rare lack of consensus - The Duke Chronicle",
@@ -15,172 +69,148 @@
       "published_at": "2026-11-30T05:39:03+00:00"
     },
     {
-      "title": "ABC13 Houston 24/7 Live Stream - ABC13 Houston",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9lMjZfVDNyWEg5RWZ3M3I3NzhWYmhVbC1Ta1pQMEZqVkRJX0NLTzV1MnRTN1Z6ZG41WE1JUE9PN3FTMEk?oc=5",
-      "source": "ABC13 Houston",
-      "published_at": "2026-11-30T05:43:54+00:00"
+      "title": "Nouryon Opens Tianjin Innovation Center - Coatings World",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc3FOYmpvSmtTOFJuYkZkSml0VTZtejh6UG5NNDRadGlSTVRHWkdpTXBsdEFpMGgxbVRvb2JRVVpLSno5NTlrbXB5Z3cxelo5cWJya2ZfQ1VvMlN4YU9NWkNhMVMzcG45Zk5YRnBEZkw0bmk3Z2VRUWEta1Y3NFJITW1McUNWcFlzVDZQSQ?oc=5",
+      "source": "Coatings World",
+      "published_at": "2026-11-30T15:02:31+00:00"
     },
     {
-      "title": "World stocks advance following last week's recovery on Wall Street - Oskaloosa Herald",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOWp0Zi1Hb3FndnFxbnpRLU1qT09qVlB3SXpMbU9WU3AwTW9vWWdzS3A3US1BZ2JWdEkyT0MxdFN5X090aDZkVk5lNWZwR0M2WW56OF9hY2c0WUkyeTJ5R2phTC1fdEdBamhvbnBESjhHUGJtSHlRNnRGUHV5WGdTSDVXUXg4UFF0VWxUX1NqeFNFMnFtSi12T3pfalZ5ZjBDR3BoTEZ5LTNkdUZXZzV5cW1oaGtmOHRZN2diek0ycGFsQmhNWlFZSW16WXY3QWwzbkEwaUttbEtmMi1NQUdPaDVCN2NCMDYyb282dFptTmd1UQ?oc=5",
-      "source": "Oskaloosa Herald",
-      "published_at": "2026-11-30T09:44:27+00:00"
+      "title": "More than 13,000 musicians set world's largest marching band record - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSkxSZXNNY0Q3Q08yZU5fTkhiOU9GQUhZM3FRQXJBS0hkN3dfdHQxMlBEdHhHMk1PTW5ONTFWVG55SjhzZ1VBNlByS2M1VmMyUWdkVC1Od0J0WW5WMVd6dWlGdEVNX3pWZ0ROblpmMV9TOERCbmVjYUZOaGJITUgtaUR6ZHdOaUxvYlBmUnJMNUNYRU45OWRXbzBUYU51ZGdrT3RZbE5XZ2tpSVlTUnkwX0xYcDlpa2lkdVo1ZmdXeGNfUGQ3blE?oc=5",
+      "source": "USA Today",
+      "published_at": "2026-11-30T19:03:01+00:00"
     },
     {
-      "title": "World Liberty Financial’s Crypto Token Crashed Over The Weekend, Losing Over 50% Of Value - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbDVuVEZfd2ZhTkN4MEc1bG9QRWZLdWxBeWNJWDZMeE1KanUxWDVfN05lRmFDQTV1SUNsZjdyMExIUTRpeldkTU92MWtSbEJ3MVNuaWxyUlpjS0E4OFZ6VDBQakxuRDBmT0FxM3Bad2l6RUdJRlNqNlJhQWt3cG9Cbm5mZDQ1WTBRSGYzQnFfRzdsb0RTdkVuODFoUHhXY2wxQ3lQUU8yZW1xY1pOMDh5Mm9hLWVEMkM1Ti1Sa3JTTF9xTWZ3VWZaS3ZEZzVFbTdTX29mMDNn?oc=5",
-      "source": "Forbes",
-      "published_at": "2026-11-29T17:34:24+00:00"
+      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
+      "source": "EnergyNow.com",
+      "published_at": "2026-11-30T12:59:08+00:00"
     },
     {
-      "title": "Trump-backed crypto token plunges by more than 50 percent overnight - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdU96THdybEJpRXJYeDZrZHpsOUMzSW1EQ19FdEFXdlIwZ0hkRFY5RHllM0ZHOEh1Zk1OQXdfNDNEZWZoSVJERUdvWGdqdFNuX2Z4Uzc3dUFJSVlZRm5kamYwUFEyWUo5VEhhWXk3Q1dCdl9qd2JLeDFZRG5xdzFPUkxFWjM5bS1SVTY4dU5JX2M0b2xkdkFVZTdPSHd1OE1ZYXZHTGFjNlp6Ni1GNEM5MTFMT3hpdk9LTkVJ?oc=5",
-      "source": "The Washington Post",
-      "published_at": "2026-11-29T23:27:39+00:00"
-    },
-    {
-      "title": "Spain Election Live Updates: Early Results Show Right-Wing Bloc Ahead - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5",
-      "source": "The New York Times",
-      "published_at": "2026-11-29T23:20:29+00:00"
-    },
-    {
-      "title": "World stocks advance following last week's recovery on Wall Street - The Killeen Daily Herald",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ0tZU2NxODJleGctcmRMNC1lR1pwbE9Say1pT3NmNUhoaVRaRndpVU5VV0xLR2EyNGk0X09oVlE5eWdHa3M2N09rSGFNQW9PM29BejJmX1BXQVBjeXVwTXNsQno5YUZpRVNvdzg4NUFUQjZ1UzRZRnZEaGRpM2h4dHFHNVJiaUx1ZUR5QVFPY19WWU1JTWpUWnRoRUpablhBcm1zeElIUEo5N2dYcDlSZ3pMLXFESklkMjVLMjFmaW1yNl9EcThrU05iTmsyWHRhWU5UbzBzd2dVM0pfczZB?oc=5",
-      "source": "The Killeen Daily Herald",
-      "published_at": "2026-11-30T09:44:27+00:00"
-    },
-    {
-      "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
-      "source": "NDTV",
-      "published_at": "2026-11-30T06:31:00+00:00"
-    },
-    {
-      "title": "What happens now after Spain's general election? - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkczRllSNDhiWHFTbEZ1aEdSVzc2bEljRk1rNnEzaEJLX3l1ZEotM0tkMV82UzJHTEtIRm5MS05rY2hQZGpLTUVjSTJZdzFmcF9nTUNEeVRlV1ZFZVZLYUFSTk9ZaHk5UDBVcGI0emtXZTlTaC1ZcFA4SnluSXl5OEZ4TlVIQWFsQVBOajg2Zk9EQ09aTDREU0s1bw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-11-29T23:12:00+00:00"
-    },
-    {
-      "title": "Iran says troops positioned on strategic islands, along coast: 'We are awaiting the order' - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWm1zQ1FLUHhQRkEzOFVpLVdsLUNSZEgwcFltbDBBT3dZR1htVkJKb1h0WFcwaVZZbUV2ZFVZOWd4V3lmc0FqVzhWMnVPUjRNZWhUY0NwaFpVZk44aUFNVEttdG16UmxwaFVGYlVJbm5iX01PTk5URDh6eERkaEstX0I4Y3Bhd2VFWlEyREpIUmRuTTgtOTl0RXZNbkhOZVZnaGfSAacBQVVfeXFMUFh1cmtraUlpQ3JQYTg4aUkwTDN5T3RGV0dQYVh4eDdhU1hYRlA5VUt0VFFLTFVhTGFXTmx1cmhCdG5ZcmpTdmZyU2QzWHdlUFJxR25lNEZqb3NULWNnZFVyWnVVWEZ4aVJSVnZIS1oxTThvdEhjbEZVNTlrMlJrbjh0bmJtOEY4VEZKeDI4ZF90V0kxMlN4MXR4eFg0ZXZGRElfVkVsZ2s?oc=5",
-      "source": "Fox News",
-      "published_at": "2026-11-30T02:20:15+00:00"
-    },
-    {
-      "title": "Hamas urges real ceasefire in Gaza and repeats commitment to disarm, and other Mideast news - WSLS",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN2xzT21Tc3ZpeWs3SnJ4a0t6TFJnUDRUSkRhaDlyaS1lLXVkTkNSX3dORGJTb0ktS01DeE81QVdMekdZVEpCa0lGSDB2VExib1pta3g5Qlk0TVlFMGlfeU5iN3hiWFdpbG1zeTNzTFJHTWtsTXhfMFN5b3lxWTVEd3ZMRVA4MVY5VXprWXYxandMdU9nZFR0aDdhbjkzZkl6YTBfUHpQbGVEN1NSQUhzQ2RTNWJnS0gxV3cwWDllV2k0dHBkZlkzQXlLRlBjOEU?oc=5",
-      "source": "WSLS",
-      "published_at": "2026-11-30T09:57:00+00:00"
-    },
-    {
-      "title": "World stocks advance following last week's recovery on Wall Street - KTVN",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPS1NBeDNlS3FQZ0Zoelg2OWpobGZkQ204NXNkXzVqVDVrdG9GYUFKMWp6bmpfdEZTRTV2MzM1cDk2Rkg4N1F4NXZDVDZpOGtRcVIwSkRheC1Ed0NYSkNlU2xpVkFjcWtNeXpMNzM0TUZfM1YxaTkyMV9ic0xGOUl1ZFg0TkpIWmdKUGt3aGVLalVIOHlhbXI4ajlRN2VJZnJLY1RUWkFDbWNwNHhiT0NpNkozSnBUTS1TODJKanZvM2FEdjVMcmtxVnpvQXpmZVRSM3ZNMWk4MGRRUzJWal9OaFB0aGpIQQ?oc=5",
-      "source": "KTVN",
-      "published_at": "2026-11-30T09:44:27+00:00"
-    },
-    {
-      "title": "Shiffrin reaches her 100th career World Cup slalom podium, finishes third in Killington - AspenTimes.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVVhEVkJZQ1J3VmRabVdhcmc2TjFncXA3emNRVzlzc2w5d1NhRDEtNzlfSWs2eWVLaVNVZlNTSmlZZFZ0S3JISjF2N3N5QzNadDNrU08xUTdMU1ZfQjdZTFA1cHhVa2JPSjc4MFhkczlmalFOMXVrSDB6bE9NQ2Y4NTh0Y2hkZ3g4bG9zM043RllrUG42YWxmV0NXaVo2UTdNYUtJVTVDSk4yVFMy?oc=5",
-      "source": "AspenTimes.com",
-      "published_at": "2026-11-30T00:00:19+00:00"
-    },
-    {
-      "title": "Trump says the world's become a 'casino' after US soldier accused of betting on Maduro raid - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYy11SWFNUmxndHlzVUVPbHNiSlNSajNQLXNCWXBOQ2JZOUdicUQ3cUx6V0JHRFRscjkyXzI3WE8zX2RNNkI3RHJQX1lYaFhtWENLN3hWZWUtaUlMbW9wWlVGX25KN19yVVNPRF9OMTNOdlZialk3RG9RTGFDT09ISlB3SE9OZlA0OVo5c08xT2s5SGIzcVB3NzRvd1JoaExs0gGmAUFVX3lxTE0wM3JhTmx0cmVpaGdTQ01Ed0VMWGhjdHpBWVFJZmpGM2lMckxobE5EM2M3Q2dDTlJ2dG1kUC1rU1ZJTjgyMFJIcVhsSlB6MFZjOUZJVDVicXY2azhBOGREOEx4ckJqVDJ3OTdtMzdCVHdQQTkxaWlEZmRZX1lBMFF0cEJ1YmJvRGNiMGk1Ym9hTTlmZkVHakxMS1FwX3BwdVRBaU1qTHc?oc=5",
+      "title": "Islam is expected to surpass Christianity as the world’s largest religion by 2035 - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSm9WZUlyUTNUS2lOTGlkam1pMThjZGNnVW1ZWHBadHBUeDdFNmxlanVrZzE2WE9oanFxODctQnV0Q0JuOE5xemhkWEFab0FNaC1lbG9aZk1kbFZmOVliSnhuT1JsVVltN3VlRUVZekFXYmI1UWZiQUp0TkVrNEk3WkFMYlBscHh6ZXNsS2QtLTVOZjJjLTBhcnVjY1RSY0NtMUZTTTlpcUZQVHVhdGVV0gG0AUFVX3lxTE9GOGJnYWZpY2JiM3ZtbDhEdG5qUzhMU1BSRWRHZEpMMjdiMUNLbDFSTk9zdG80RzgyVnJ4XzhnQ1hoSEw4UGRaYUwwSmNDY2E1VTYydUIxSEhfNWR6R2U0QnR0VC1JaHZCVWo0aUxNa1Ezc0EzZUlqN1FFZDBDUHJHamJiaUx0WlRwVWVORE1TZngzVk9HLXJFT215R05Vb1dnS25ybUd6bHpOR2dvSG54VlF4RA?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
-      "published_at": "2026-11-29T13:13:02+00:00"
+      "published_at": "2026-11-30T15:19:45+00:00"
     },
     {
-      "title": "Asian markets advance following last week's rally on Wall Street - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVm1tSGhCcXdfYlR0Mm8zaFZsRW5HTTFxRTUwbjlCbW9xNEdUejBmem10dzIwQkZKLU1rdm5RaEtxY3dnUHdoQVpNRl9NckdUSXE2UGtSaklFOVpfanVxS0ZwOWg3MG5xWV9OMGYya0pudi1xaVBCTW84N3ZxY0dieHd0akg4Ukg2MGIwcG5mR1VHTFFrczZhdTZOTGEyUVRKa2xGaXBzbU96TVlx?oc=5",
-      "source": "Yahoo Finance",
-      "published_at": "2026-11-30T04:11:00+00:00"
+      "title": "Clariant to Acquire Ashland for $4.7 Billion - Coatings World",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ2JQd3ZvbE9nLW1wWTZWYk1rUWZmR25NUXVuRzBQWGNZa01NNThLWGFqa0QtdGQ0QTFCX1lCcUhxWjBuWGFCUGsxTXZZbGQ3ZUZITUNWUm05RUx6Q1RIX1ZXbEtaRlpXVWYwUWVMRGl6dUF4NkltbHZpcURzWkN2MGg2NnZ2SkVPZEdQcDFySVV4QQ?oc=5",
+      "source": "Coatings World",
+      "published_at": "2026-11-30T16:43:33+00:00"
     },
     {
       "title": "Record-breaking dos Santos, Russell named World Athletes of the Year - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnRkdUNwLTZWZ1phUnFqN3UwRjlOVmhhdTVvSzZtZ3JNUlNCeFBlWlBSUldSTGJQT1ZwdVJVMHM4YUF1amRWUnlnWTI3WnZEUlhNU0gwV3huTXp1VVhYaUNHZE1JY04xbkZjVXNDdzN1QjhSa3ZlTGRzenBGRmhSVGpQelptdDRNbkhhQWpYeHZMMmk2THJWcHhqbjdsbVlSVzFOVkR2Y2N5VkQ0XzV3LdIBtgFBVV95cUxPWXZkcG90VlR5dEdDd0ZOSHhhQktaVmRETDY3RkVvMjZwUGVwTkEyUFVyOTNJcDAzNnp1cGMtYVBxSjUyODlqUHRmdnJkTTJfTHR5YVdGcmRUdHlZeVM4U192eTVQY2ZxQW1uZk1tLXBwMTBFRkxwbXVVZDJteG9WZzZSVy0wOGc2dXRaVzVtV3FuZF82cUhvaUptUlRrUTZ0NkZ6RjhBYlhZMnczYnNDd3hXOEVDUQ?oc=5",
       "source": "Al Jazeera",
-      "published_at": "2026-11-30T09:26:35+00:00"
+      "published_at": "2026-11-30T09:27:56+00:00"
     },
     {
-      "title": "Pinheiro Braathen keeps his GS streak going at Copper World Cup - AspenTimes.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFBDcE1BVUVYeEdkdVA2Y2MweDZpZTg4RGphYTN5RmVvdk9fTzFuakR4QkNVMTRKbUp5b1JxRUZvVlRnM3pvbGs0UmUzTmpZek1xSWQxc21WbWJUaDl6OXRHZDlZeGtwakxzd1lUM0xEZHVDT0tuT0swMUgyeUY0WlNVRHpFN24xeEpPZ2FaNUd4Y2FsN1RyYl9HUkNSemlvXzYyZg?oc=5",
-      "source": "AspenTimes.com",
-      "published_at": "2026-11-29T22:45:00+00:00"
+      "title": "World stocks advance following last week’s recovery on Wall Street - WTOP News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdGRwR0I2TmktOFk3eVJHcWMtNkhDNW5ySHhfaElLdkJKX2V5WnluMkRQSlE1OUtUQXA2ajlOdFIzeWZ2bXlvUm10T0JmV3RTU0VKTk5YdnhlckNIV1NpMGp1N1VEUnNJdWY1ZzJKUkdhMkpIZmtEZ0JXWllzWTlTbFpVZVhybFZUdHZOYm5KRnRnYk1TSWtSSnpKcw?oc=5",
+      "source": "WTOP News",
+      "published_at": "2026-11-30T09:44:27+00:00"
     },
     {
-      "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUpLUVlEa0pZYW5rNHBuOWhSSV9QeThZSzU1VXVwWHh2cWI3ODdocU50MXR4alhVdVlRczRQc2hlbGFQc0FOVTVUOUIzbGdiVkpOSk1DOUlmb1QyV3NqZkxHejRhaEJEb3ZfcXNwb01DeWY4eDVmYkhrcWNNRXZTbndkX2cwR1U?oc=5",
-      "source": "The New York Times",
-      "published_at": "2026-11-29T18:18:40+00:00"
+      "title": "Adam Schefter Puts Entire Football World On High Alert With Cryptic Warning About What’s Coming Today - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRTRtQ0ZPVnZ2QVNQRldqcWp0bVNFa1pGS1BNbnRBbjdDZTctN19DNzA5aTJrb1pZM3MtNDVEVV9vbmEzQlo0QmxqMEdWX2R6Z29FeVF4SWhqZmh1LWtCNy1TcnRiVlBrNnZnYTczS1NQTUNaWUxYWUpKTFg2a3BaSmlIY04wOTdweW4yTXN2R0NXYlY1bzgtLVIwTXVsWVlVQTUzM0pnTWxuMzBJMXlTNkEwamRlSEdjSURxNWtaU0w2WHI4bVhvWE05SVdneEtEMFF0eXNlZ0dQVHo2eDhEUDdSWEN6b2oyeEhBNDFFZDlBZFJnXzVJczBvLV8?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published_at": "2026-11-30T22:28:19+00:00"
     },
     {
-      "title": "USA Luge gets another World Cup medal in team relay, 3rd top-3 finish of season-opening weekend - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNREYxaUdQQnlHM3lndFp6YmlDQTVHT2d2ZzBQWUdFZmlscDRJVkJTb2lOcXA5aF8wdGdkczlHUGJTYXpQeUV0dlMwWWVGdEtwZHp1VnRkX3Nyc2lVdXB4d0E0MXRNVENNRmpxMVFCVFRpTzFvMDJvb012VWFjbmkxQmVEekJ2LUpzOF9ZN0h6OFrSAZYBQVVfeXFMT0xidzF4LUNTYkg5RE9ZcTRGSTBDVEx3SnRYUXl2Y1JMRVhJMGgyUVVhbWx4R1lkNWlBLTNCSnRHREdIWGlzUl9uaUlHR0NDRG9YV19RcHRubTZvcl9pbnc4QUp1OWtYaXN1LWtMRDdIU0lUYk1lcjhVT1VIaHdPaW9jeUFnVEgtZDluRk1RRURWSFU3Z1FR?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published_at": "2026-11-29T17:34:57+00:00"
+      "title": "BREAKING NEWS: Japanese prosecutor elected International Criminal Court judge - Japan Wire by Kyodo News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41Y1lYRWlmSHdhYkxPR1N2U3VOVmxVUHZsNElUSi1ScnJadmVfV0NjMTM0U3lBOURiZW04SGE2Nkp6WFJWRF9jRGlQUFJjNmd1blJqaWxSRmVtQQ?oc=5",
+      "source": "Japan Wire by Kyodo News",
+      "published_at": "2026-11-30T16:10:38+00:00"
     },
     {
-      "title": "Israel approves limited International Stabilization Force mission to enter Gaza - Honolulu Star-Advertiser",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFE5NnJMbDFNc3ZIUHp0aTk2YnJMeG1CYU90eThEdmFMUzJabzVtczg2bzJvelZwb1h1aVRyVHo3ZmdIakpIV1NlMlc4SENBTjI2X2FWb0hlV1VSblZYMC1KbTdMZUJMbUVyVDhOb3VOR2V3SGxzbE5lTzlZa2d0OHZIbGRENmJWS2E5R3d6Z1VyUmdvUmtGWW5HZU1NN3JSd2RYeUlXZE9fM2lWaEJ3TUl1SDg4aVd3cllFSHRzZEFfZ0xoQmZJZk9IZUhPaGh3VVE?oc=5",
-      "source": "Honolulu Star-Advertiser",
-      "published_at": "2026-11-30T00:56:28+00:00"
+      "title": "UK’s Burnham warns the world is at an AI tipping point and the technology needs guardrails - KRQE",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeUlHVXNRSGh1YV9BNGRlYkstNXl2MDkxM0FTeWh4Ykdzc2Y4MGlzRjA5dGszbVk2N2d6XzBkRVNxMnBkVmY5WWNMQmRGblZ2MGJoVU1pMjdZVnlMSWdtdWFFSkdGZnh1SzByMlc5bFF1NnBJaUpydi0wUWRuY05kV1hENjRrX0FZTEg2d2VrM2g5Vk9POV93cVhHelpoZWtuWlpOU1lKMTktOXhEWDdabm9tVGQwYmM0RXJmWk1wcnF5UmFyWElCdW95RE1uc2vSAc8BQVVfeXFMTnlJR1VzUUhodWFfQTRkZWJLLTV5djA5MTNBU3loeGJHc3NmODBpc0YwOXRrM21ZNjdnel8wZEVTcTJwZFZmOVljTEJkRm5WdjBiaFVNaTI3WVZ5TElnbXVhRUpHRmZ4dUswcjJXOWxRdTZwSWlKcnYtMFFkbmNOZFdYRDY0a19BWUxINndlazNoOVZPTzlfd3FYR3paaGVrblpaTlNZSjE5LTl4RFg3Wm5vbVRkMGJjNEVyZlpNcHJxeVJhclhJQnVveURNbnNr?oc=5",
+      "source": "KRQE",
+      "published_at": "2026-11-30T08:48:11+00:00"
     },
     {
-      "title": "World stocks advance following last week's recovery on Wall Street - Ottumwa Courier",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORHZoTjVjSHc4OVlZdEQ0SmNpNVRMTlZHSlp1Um0zVlRCYTJKUWZTdzdNM3ZvUTJYNzFSb1VSXzJoTFRlVEtzWGlid04zNnFvdVZPdXJkYm9QamFmYWNsWm5ZSFczV012LTMyLU5OMmZjYkVTcElUZVFoTVUweE9sYlU4RlplSWI4RHFjcHY0UndoOV9mTlNJSWVSaWJ3RFNTeXhjN2VJUGpZMUE3V0FRb192Ri0tS0dfQmFYR09zYUZSZkZJRnZpUzdlWmFKTXIzYW9TR0NvajhkcVRjUFgxdVhjY1BEZ1FMWGRGU29CemJncnFOREtyQQ?oc=5",
-      "source": "Ottumwa Courier",
-      "published_at": "2026-11-30T09:52:51+00:00"
+      "title": "Trump-backed World Liberty crypto token falls around 50% overnight Friday - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTElRSWpCSmJ5VmhNd19UUllPWDQzeXdEWmpVMGZQLThCNm11d1cxejdlZkVJNllwTk1HR1VLSnc4V0V0SnNEMjliTWRsd0FSRm1OV0o2dXZOM0JsOGwyWV9pUDlTRTFfaUpSVGtSMGJ4aDZWUE5NbmhXdXhuMnNXZkxaNGIwcU5saGc0QlRIdXRJOGtsWHljbnFNSXUwUFh4STdiUGxuX1FSc01zdkptTHhZOA?oc=5",
+      "source": "CTV News",
+      "published_at": "2026-11-30T12:38:28+00:00"
     },
     {
-      "title": "Asian markets advance following last week's rally on Wall Street - WV News",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdDBOQU1sYUU5Ym1XUnZ2dW50aS1rNnptRUdoRXlkZW9JazYwdm9GZDdxeGltZ1hidnhSd2N1VmZGZkczUTIxUW1QOUhpdTRheTkzWVJ3NDRLOUFpUGRFRjVlTk92azlsbDUtZ0M5RncxUjUxendweDBKZUpLMUFIajJRamdTTVNzR2VPMllSMTNKazNFamdzTEFvN24zUGNQdjRzU0JzRVR1NW5OT3IyY1pqdFJqeXlTaXRLSlNJSXZTbC1oRl9oYzkyNHlRQ3cydFdpYmdKRkN6TlRIWHN1aEJXc3FJdw?oc=5",
-      "source": "WV News",
-      "published_at": "2026-11-30T04:11:03+00:00"
+      "title": "School assembly news headlines for December 1, 2026: Top national, international, sports and business news - Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMzJCdVNtQWZxZzFYdlVSc21hZ0Q1UUFHclpKaGdMenBvT1dvUXJOallSbWFmX29YVGFYRERON3FKaW1hUlYzWGIzN0Rpbnlma21pb2tkUG12ejVERTZjZHhzVHFxTWFwaUpqTHl5c0k1RzhPZWdIa3RFV3JFQ3ExUVNCRjQ1VTNnYk5oLWxqZ0JjTEV5TUk3Rld0bW8yb191MlRxV3JOcWZyT3ZoMm1DN1VBXzRVTExXbm5JVF9LaHYwb1BqS2dxeE10M0dZS3hOcDhBWmZUQUxqal9DVGdJcllpVktoa05YdUpVMTZtNkNuZWxXVmJV?oc=5",
+      "source": "Education Times",
+      "published_at": "2026-11-30T12:25:00+00:00"
     },
     {
-      "title": "The top photos of the day by AP's photojournalists - WV News",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdUtwRUZ0N1BZbXVvV1RGazFVS2Jickd2dC10TnE2SUVBRVhpeS1VdjgwRXA5S2VZZDdONzI3a1BRSWpWWnUySDhZVW5JZlo3dHM2WWhaNkNnMEs0UUxoV1pyZDBZenFVaXRfemFQcHdVWDcyclpzVzVGTmRHeHNlQzUwc3l0UEkwekFTTUQ2RHNPSXhfWmt6dlI3a2VMOWp4aUd3a3pObEdUaUVmelJnb0F6akxnYl9pWDZvRDlXXzlwUlNJUGpHRlg4Zko5R1RM?oc=5",
-      "source": "WV News",
-      "published_at": "2026-11-30T06:59:56+00:00"
+      "title": "School assembly news headlines today- December 1: Top national, sports and world news curated for you - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOGR4eEk4OUprVXdUaWczUS1UdjNReXZjQzRYVGhIUG43ZGUxaHFEVDl6ZGQ2UVg5ZFJ6MzY0c3BRQlB5UGh0WUlxU3NjR1lJVDVVQjVrcnc3SHlObDRFQ2lTTTlzSGJqMm9LRFNSazVGMTJpYmw5MDEzdjNOUXA5Yzhxa0ZMZXdtRU9jWnltQ1B4djh3a1U2eEw1TnZvRk81M1g0eXBIcmh6VlJSTTZ1RjBEbl9ZUGZENXhGTGxGZVJVTVhWSG9WbVhsclJZdEdmQkthcE5vSVNkcTREYUZOMU4wWV9nUQ?oc=5",
+      "source": "India Today",
+      "published_at": "2026-11-30T12:04:18+00:00"
     },
     {
-      "title": "Trump Powers Past Vafaei To Reach Last 16 - World Snooker Tour",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOUlQMGZWaXJyTlI5YU5MSUEyUHRlazZkRHZmUmhZOEdJeUdwLXl3QXF4TUt3UlpmMWR2b1dkMVp0WGp1c2FEQnVCbm5FMmQ3b2N2OGhHNTQ3X2d3LVVMTGttckpsaUpCUnZOS3lKbWkxVXNEbEpvekItbmVEeWRxbFBZbkc5UTRq?oc=5",
-      "source": "World Snooker Tour",
-      "published_at": "2026-11-29T23:29:55+00:00"
-    },
-    {
-      "title": "Israel’s Netanyahu and Eisenkot hold talks on a unity government as postelection deadlock continues - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeEJsX0RabXhRYVcwVW5odGlORUwxalVSejVWbGl3WVBGazRVMEFVZnRMVDllSUF5OGhhSTV5ZW5MS3EzR25ReW4zelhkT3ZwbmJUUFVrVEVtWGFiWDRXVlZkNW9MbjE3S0dCOHhZd0NwSl9OVk9BLVNNem96WGZldkpscmloY3J6YmlVLWxQM0Nrek1qR05QNUhIeURTUzJCYnlYbXRMZ3FvSDBpYnhFcFduemkwcFE2Q2c?oc=5",
-      "source": "NBC News",
-      "published_at": "2026-11-29T11:34:05+00:00"
-    },
-    {
-      "title": "Manchester City transfer news: Premier League rivals want owners forced to sell club over financial rule breaches - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wNkN5T1hUWFNodVlXMTNTNXlRTjlEcTU3VU1YdC1Va2pxdjFwdTZRNHdtV2RvaEhfY0Yyd3daLTQ4NzVMZTFOaFdFV2NrNmtpMkVBd0tqcFpESllJY1kwWF9ubHo?oc=5",
+      "title": "WSL news, transfers, rumours, gossip and women's football latest - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ21jMkF3S0dTSV9qeVpXRzJrNFJJX2w3VVhwQWxtRExRdWdlYzRPTFJIOE9iSjBGVC01WjNuYXNzUU9YRGRBYm9ZME8tVk1hUnpDZ0h3cXdFODc1Q0JHUkNyYVM1RnhZOG4xbGFaWjFYV1NQdktnS0VvTExFNXlVTDhON3labW9lYmU4UFJkdGYzU3BTbnVWV3plNWhWX3YtdFlVVkFfeTRlbjB0SWgwb0M5b2c?oc=5",
       "source": "Sky Sports",
-      "published_at": "2026-11-30T08:15:11+00:00"
+      "published_at": "2026-11-30T17:00:00+00:00"
     },
     {
-      "title": "World leaders congratulate conservatives on Spain election victory - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU1E1a3B2X1kwMlpwSDc3WjB2dXpaWlRyRHZUS3VMNHVHVVJFdjVhYzVHV2dFWjMwcWsxOHlia3luWmowNnVQYXZVNmRrZ2I0d1d6WUprQVRvSDJ5VFAtc2hpOW1hSllrMi1QSGVfcUtoN1FLM0l6T25DV1RHX19ULVloOVFkV3FxMzhabnRJMmozTFd5ZGN2VXdlZw?oc=5",
-      "source": "DW.com",
-      "published_at": "2026-11-29T11:16:31+00:00"
+      "title": "Last European spots up for grabs as players eye 2027 Women's World Cup - CNA",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDA4THUyUUk1d0tvZzIwcFN6ZHM1WTlEaUhzajFQRVlkbDdqMU1BRERfWnNLZC00MVhDR1BmTWVVYnNQV2ZQbDE1V0NpWmEySTU5TjFVaFZnRDd3QlRYRkFNZWpOMEFsLUdrNm1CRXYxQUt5aTJGamVONVUwQlc4M1Fra0FTTVhsQ3dzNFFEWU9NaUliZUNMM0kwRy1sZjZwNDFfRWhFVHRXQWxN?oc=5",
+      "source": "CNA",
+      "published_at": "2026-11-30T14:39:46+00:00"
     },
     {
-      "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use - KSAT",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcVhUN25YUWJ1WWtaYzBUTEI2Wk04bW1icUpjdkF5NFRfZ01YRi1IWWFLdVhIeEt4SDdnemkzRUNvam1PaTZ1Z2hHanpjdjU5RWEtMUJwd0lOTEVWSDVyNnFEemtJWXFCQ0l2NWRTMDRqVURQTlR1dVo4UnFlWEFuQ3RVSVAxTGxnVlRYNnBoZENVUm5rVzBtZDVyb2JFX3UxZDNuSHJTS0FPLUU1WWc4RnZXLUVRaHU5NUdvdXRIR2Y0TldpTzQyTA?oc=5",
-      "source": "KSAT",
-      "published_at": "2026-11-29T11:56:22+00:00"
+      "title": "Venezuela forms world’s largest marching band with 13,000 members - News.com.au",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQzI0alR5VFNJQWhXeUJLbU02Z1pqOVlBbGl3djU3ZFJWbVpycUZqSlhrWVdTRmo1UmRmOFJDYXVON1psNEJKUTAxcElKNDJkMW1lVnJoMjRGV0c4U2RRQWEwYUpjM0J1a0ZQdHp3Z0tveGY0dWZZbllFWjdnbFNmQk90RHM2U0VVbTFjOHY5R3d4d1k2Q3ZhUTJ2dXppbGdGdndBS18zU3BBSFZlV3M0U0pabHU3RXNKejBPOWJXVEhqcFV3R1hyZEduVHJ0V0lSNGhKb1pHeUZvN1Q5NkHSAeMBQVVfeXFMTnY3LVFnbTNQTThIZURtVWNqdU1yb290TzZodmxYOVdwanBCbWhqc1M5cEZicTJHRHBoeUhwMFM5YUZydk5uWmlZb3NNOUlHeXdyUTZGbHF5LXFZOFZmN1A5V0N2RHZMNzhFa1BWSXBsQXhaT1VzZVRNbDN3ZC12LUtWYVhnalEya1VaVWtUaUgyTVJIUDRIbVF5RGlHcHFRMWxncUNDbVBLemlDb2ZDSWxqcUpZdWxMNTFIc1FYVlFCdzk1Z05wSVVqRDF0MkotLVJjU25QcFVaX1FFdGE1c01QTFU?oc=5",
+      "source": "News.com.au",
+      "published_at": "2026-11-30T03:08:58+00:00"
     },
     {
-      "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5",
-      "source": "Sky Sports",
-      "published_at": "2026-11-29T22:12:25+00:00"
+      "title": "World Liberty Financial (WLFI) Price Prediction 2026, 2027 – 2030: Is WLFI Entering Discovery Phase? - Coinpedia",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMU4wZUZxSFdZZWlWVVd4THItdWdGS2wtcHJReVVkc2FQclUtcnlMOG1EdGE5U0VadFhNNFNFNWt2b3RmaU1UOWx2UzBENFE0b0JTMzZpbTFIeDcxZzl2em1sRmdGYWNXeXh1eTdIeVFEdlRQblU4ZjJMVHlMdHAxRVdFOHFlRThncmd1cWdn0gGTAUFVX3lxTE9zUHQ2R2VTc0pVdEwwZzJzT0ljZ2F4eHY3NnJkY3h3alBhRGZQUXRpVnd6aG1KSTQ3WlhFVjFsYXpyMTZHUW1hTHJRa1FDd3plSGRNd3RtU0tLWHhlWVU3WVNMd2EzamQtNGpNcjBMTnI5eDRZR0hPMnFrdE52cDVjRFRBNzhGWnhYMFVHb21aQkxyNA?oc=5",
+      "source": "Coinpedia",
+      "published_at": "2026-11-30T14:52:42+00:00"
+    },
+    {
+      "title": "LIVE: Senzo Meyiwa Murder Trial - SABC News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BUDRFYzBtM2pRSUV4MS1oMG93dnBuR3RhQ242eFhYdW1yV0VyYVJXeWdVRXF4Mk9tU2tNaFJZbDJydlpHZ0VJZ3ppQ0xISkR2NVN0WHdwV2ZSV2lRWWpmZU04a0NneDBrYmtuOE5qV09pMktLQkxxNw?oc=5",
+      "source": "SABC News",
+      "published_at": "2026-11-30T05:56:06+00:00"
+    },
+    {
+      "title": "SpaceX denies report that Iran used Starlink in attacks against U.S. - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
+      "source": "CBS News",
+      "published_at": "2026-11-30T02:30:00+00:00"
+    },
+    {
+      "title": "ABC7 Eyewitness News - WABC-TV New York - ABC7 New York",
+      "url": "https://news.google.com/rss/articles/CBMiNkFVX3lxTFBGR0w3elRnY2NFTDNaYkRLVTA0Q203Y3oteHpva2ZHNXpjSDBmR1F3bUtWTlpHZw?oc=5",
+      "source": "ABC7 New York",
+      "published_at": "2026-11-30T19:17:46+00:00"
+    },
+    {
+      "title": "Exclusive: Iran’s top security official issues stark warning to the US - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0lmUXc4NGxBMWE0Z2xZaVU1WFJ1T0xHMkdqUWVtN3haUTNlOE9ycXZGRHM5YXpKQ0FrUmNkdnNHcnRIand4ZzY0YVk3dUxDdFl0eXZmcnQxMG00cmZGZ09lQmtMMjRsaGJ3dXZpUWRxajZWMXhEOHpGZzJkSFIzT1JYdm1xSDNTcVE?oc=5",
+      "source": "CNN",
+      "published_at": "2026-11-30T04:35:19+00:00"
+    },
+    {
+      "title": "EU’s centre left was once mighty; now it’s out of power almost everywhere. What went wrong? - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2lUb1dGN2VqeldhMmg5dVAzX3VhWjJfNlpYRWNoVnR6aUxCOXZzRUg5SzEzYnczYklLaHI0VjF6cjBTU0Z4X3dMcGVNaFV2UjMwZV9NQ1NFX3h5ZnlXdnpFR2ZCZ0M1QW5qQlFMVnpDT00tamxIZTVMX29KWWxjS0RXSHpYOW9XOGtZYWxIQUFETHp6V3hxQ1d6aXZxcnI1MUk0dkdINndJZ0ZacXJBSC1YSVdMZw?oc=5",
+      "source": "The Guardian",
+      "published_at": "2026-11-30T19:47:00+00:00"
+    },
+    {
+      "title": "In her words: Masai Russell, World Athlete of the Year - worldathletics.org",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VenVkeWI2VURBdHBlV0gwdkhOTVJjSXZHOGpBdHN0Z0QwWVl4Z0VIbW9zR1VfUDJCSEJBSUNic0Z3UEtEQzN2NzdQLWlHRFUwalRwRnQ4UDFOd1R4RVVfdFIzWmpHODZsNUFNbzdIMFpoMVU?oc=5",
+      "source": "worldathletics.org",
+      "published_at": "2026-11-30T10:56:26+00:00"
+    },
+    {
+      "title": "Latest news bulletin | November 30th, 2026 – Midday - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXpGdGJsTUJnNDlqQ2QyRDFwZkdiejBZbUxuVGNGbGJSMVJrVDJSaHJsVi1EeHZvd1JUc182bXJnQkpDSjhjZjZtRDgyaGRxajM5Rm1zS0JQRFpTQXVpa0FRaHc0NEpCZmpfZTN4d2lES1BLVXlOZThYV2todl9mLVVVa3E4NUc3M0YxVG9pS0NQTHg1Vmc?oc=5",
+      "source": "Yahoo",
+      "published_at": "2026-11-30T11:00:15+00:00"
     }
   ]
 }
