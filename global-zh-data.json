@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T16:08:44.805436+00:00",
+  "updated_at": "2026-12-01T07:16:12.278991+00:00",
   "status": {
     "quakes": "OK",
     "events": "OK",
@@ -10,61 +10,79 @@
     "news_technology": "OK",
     "news_finance": "OK",
     "news_stormnews": "OK",
-    "news_space": "OK",
+    "news_space": "UNAVAILABLE: HTTP Error 429: Too Many Requests",
     "youtube_videos": "UNAVAILABLE: YOUTUBE_API_KEY not configured; video discovery disabled"
   },
   "news": {
     "politics": [
       {
-        "title": "黃仁勳等來重大訊號，川普親自站台！ - 鉅亨號",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5McU9zbHFtWEkwU0UxQnhuUzQyZWRuaEZqQ3hSY1ZwNHh0WXMwa3E1ZjJNcVU1c3RwMFM1cW9tMnFKbVZwdTZzXw?oc=5",
-        "source": "鉅亨號",
-        "published_at": "2026-11-30T06:45:07+00:00"
-      },
-      {
-        "title": "接見國際舞蹈團副總統：海洋將台灣與世界連結在一起| 政治 - 中央社 CNA",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fMzdpazY3OFFkQXNZUEFjVXp4end6a2dvaUlXYmt1eERtUFVnNFJONENjM2c5LXVnbTJiUVNzS0ZaU1VUZ190S1VGSTFkbHNPMFJSM2VPa3E0WU1hZFRv?oc=5",
-        "source": "中央社 CNA",
-        "published_at": "2026-11-30T12:19:00+00:00"
-      },
-      {
-        "title": "習近平會讓血親接班？ 學者看法分歧 後習黨內格局成關鍵 - Rti 中央廣播電臺",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ERnQ4Q1NLXzBibE1na0FpYXhyV3hQUUZ1VEZ3U0tPNXllVUNIaEN4RW5jYVJvOGtyRGo5Ymdkbm1uX0ZDaEE4YzdIOGgyN2lSajJobmduZ1A?oc=5",
-        "source": "Rti 中央廣播電臺",
-        "published_at": "2026-11-30T10:45:24+00:00"
-      },
-      {
-        "title": "波蘭主流媒體刊邱紹洲投書 籲挺台參與國際刑警組織 - 自由時報",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xcFJLa05vZDVWMklUaEhwekYyODBpQm9yMURFdHdZOFlJR3FkMlktb3J0MHROR1FCUW93Sm93TVl2QmdVcmZFeVAyYjNuNW1JbHROOFI4QlAzRURTQUNucVNUcVU2dDB1ZGfSAW9BVV95cUxPVTlXbXVqdnBQeFBwUFYySTNWX2xsMFFYMm5YMzZPUnU5Rk15QV8wMnZpQW9Xd2Y1X3U4dUxBX2FJSlJaR2c0WF9vVWljczBvMzMwVno4M2NnX3k3Z181UDFjOTJPYnhBRXltVzBRems?oc=5",
-        "source": "自由時報",
-        "published_at": "2026-11-30T13:39:19+00:00"
-      },
-      {
-        "title": "又想耍人？ 以色列組閣納坦雅胡又提「老建議」 艾森科特生氣了... - Newtalk新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lczlMZ0xXdTZ4QlpBN1NaQTRJS2Q5R2xWUXJrT0xCVFhqNVAxYUdaV3R1N3ZBcnNLVkdMRldCRkNiNnFYOXh2ZnEyR1RCVnJ2YUFBOWxJN1FXRms?oc=5",
+        "title": "以準總理內閣談判獲重大突破 川普憂納坦雅胡為保權力恐「這樣」蠻幹 - Newtalk新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnemRPQTlQbFZobW9RNksxUXNjWDl1cFhsZ1NVa1g5R3dlelVISWYwZTRIcFJZR2RXR0ZlYkdEVHF2bE1POEdMVktmVmkwV2c2cm5VVHB3R0VsQkE?oc=5",
         "source": "Newtalk新聞",
-        "published_at": "2026-11-30T08:17:22+00:00"
+        "published_at": "2026-12-01T05:07:13+00:00"
       },
       {
-        "title": "台灣政治進入三黨競合新時代？ 從關鍵少數崛起看2028權力重組- 社會新聞 - PChome Online 新聞",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOTdMSnFqQnRpR0wzdTF1cVpOQ2J0MUpUVjlxd0xZUEduLWhQVDhHVVhMWXE3Z2pHM3dFWGduRmtwRTNGUUp5MnJNN042OU1FSTV0VzFISkp1ZUlHVWU3U2RNWm0xelYzRkdSVHc2SEJDdlB0bzZlMDZoMmtkYkFpSFQyRkVHZFhMMl9mMQ?oc=5",
-        "source": "PChome Online 新聞",
-        "published_at": "2026-11-30T03:18:42+00:00"
-      },
-      {
-        "title": "社評／數位時代的兩岸民心工程- 國際 - 旺得富理財網",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WMk9ZcmF4TUZKekJaNzJUdnhwdjFBODYwZ01sVGxSWUJ3VzlHdHFPbDE3bHJ5R2xIUy16dmN5QjV4NDJXNm01bzhRTlI0RVVnMmFhbzRTZ0JiTmYxQk91NENRTXcyVElsMVE?oc=5",
-        "source": "旺得富理財網",
-        "published_at": "2026-11-29T20:31:06+00:00"
-      },
-      {
-        "title": "11/30國際晚報｜大阪固力果看板今晚熄燈、巴紐總理認關台灣代表處為換中國安理會撐腰、《華爾街日報》批川普卡140億美元對台軍售| 國際中心| 新聞 - Storm.mg",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tcWEybTk4OF9aRXJOaTBydWQwU2Vxd0JBVnJPd2RldHMwRkZfZ3VYWkE0MEFldEctalBOOXJLc3J3a2FDZXpvekx5UnNrQQ?oc=5",
+        "title": "一個與AI、政治宣傳有關的英文年度詞彙 究竟什麼是「Slopaganda」？ | 李靖棠 | 新聞 - Storm.mg",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BRXRncXEtMUtIWFhYMmc0ZmdFd1FkeWRYLTdoN0NqVTFxMUtjaWtla0RYenFsM1VUbzNRSlowbVhGRHY3dXZGekt6NEJDQQ?oc=5",
         "source": "Storm.mg",
-        "published_at": "2026-11-30T10:00:00+00:00"
+        "published_at": "2026-12-01T06:40:00+00:00"
+      },
+      {
+        "title": "《國際政治》伊朗國安首長：美若再攻擊 將引爆本世紀最嚴重經濟危機 - 富聯網",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc1E2VHZlaGtrOUhRSE0zZEt4QXg2cldWN0FCMGRnTlY4OERmU1JzaU5UczNwek5tWVprTUdpaXAyMUpyQldtS3NYNjZ1R3otR3ctYTFGVHAyNVByMXREWGVzUVpmdXRqRjFlVkg5dnl3bXIxSlZJSkR3RG10TUVMd1FPYml4c3Qy?oc=5",
+        "source": "富聯網",
+        "published_at": "2026-12-01T03:26:00+00:00"
+      },
+      {
+        "title": "台灣選舉對海峽兩岸關係之影響 - 美南新聞",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBiQVNYOTJhaERGNWhwSWtJVTlMaExlRHdtSXRYQUJKR0lTMS1nVUdROTJkNC1VYXBqcklZOG9NMVUyYTZtRUE?oc=5",
+        "source": "美南新聞",
+        "published_at": "2026-11-30T19:41:52+00:00"
+      },
+      {
+        "title": "三戰不遠了？專家示警：這2大戰場恐在川普任內相互引爆- 國際 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SWkxEaHBtNkx4TDBHMDhXSktPVS1fWElHbzN6N2YyM3RQUm5KSE55ZExJc2QxRTNpTXlkVFZnQVNDSVpkNFVMdUR4bDZELTR0cGhCSDRZNFdGbFMzeEhOdjNJVU9ZMmdYVWkzcWp3?oc=5",
+        "source": "中時新聞網",
+        "published_at": "2026-12-01T02:32:08+00:00"
+      },
+      {
+        "title": "台灣未獲邀國際刑警組織大會外交部籲摒棄政治考量共享打詐經驗| 太報 - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uX1RoaVIzNkNUTHZSNkNDVlZxQ3ZSeFQ4SDl3MWpLNmZFYUZNQnVBNExpNFB6bG1FUmJ1aFFGNW9mLXBkZkF2U0EtVmxIU0dqbnA1d2Jn?oc=5",
+        "source": "LINE TODAY",
+        "published_at": "2026-12-01T05:21:10+00:00"
+      },
+      {
+        "title": "台韓史學界深化合作 國史館明年出版金九、李承晚史料 - 放言Fount Media",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHTy1UcE5HU1Z4WnNheFJ0cHkzNUFqRkJ2MUVkaVVzdFNlTmthNGM3aFJOWGgydnMxaVZjUU1pcGtwS0lkZWFLTEE3OFFuWGY4SGc?oc=5",
+        "source": "放言Fount Media",
+        "published_at": "2026-12-01T06:00:18+00:00"
+      },
+      {
+        "title": "黃仁勳復位與美國超級國家資本主義 - 香港01",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tZTBBeGk0NzFBcHBDemZkSndWV3NkOW1QY3Q1enl1OHBuUHdEMjFiX0M1SG04OERmRGZEb3Y0Qm1ucU9nRGhKcVZzb19QUQ?oc=5",
+        "source": "香港01",
+        "published_at": "2026-12-01T03:00:59+00:00"
       }
     ],
     "technology": [
+      {
+        "title": "中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取 - iThome",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5blVfYmNPSDdURnhPR0xmOS1iWkJ4cnc0MmdxMVFVeEFWeGdXemdiRTdIY3c1X0p0RkpfUHlEcmRXYWVwb0wxZDRSRFlDZw?oc=5",
+        "source": "iThome",
+        "published_at": "2026-12-01T02:38:56+00:00"
+      },
+      {
+        "title": "2026「台灣AI影響力大獎」頒獎典禮：從企業轉型到社會創新，37組獲獎者獲肯定 - 天下雜誌",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pQy0zd1dmV3JQdlJHZTNKQ3AyTi11RUN4NUdYTkI4UEdIdk5nWXlON1Jta2hKcms4bkdTRGoteHN3V0J3aVlTM2FQOE9jQQ?oc=5",
+        "source": "天下雜誌",
+        "published_at": "2026-12-01T07:05:00+00:00"
+      },
+      {
+        "title": "朋昶數位科技正式成為 Nutanix 台灣代理商 - CIO Taiwan",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBWYm0yaTItM3pNbkhMRHptdW51MXU2dzVsMG5wOXhaZjV5NnhVRmZiZlYtaGthclhuOUdobkkzZkFTRXli?oc=5",
+        "source": "CIO Taiwan",
+        "published_at": "2026-12-01T01:03:54+00:00"
+      },
       {
         "title": "全球頂尖IT培訓名單出爐 AI與資安課程成評選關鍵 - 商傳媒",
         "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPNExfNU1PelplR09iRGs4RDU4ajNDVmtpMEMtekI4YjRBMzBFOXVEb0VibkE3WWdZSnluM29TVGdZWXY0OVRtOUtJTDFESWU3NFlIdjVnNnB5WWpFanp5MDEwbTkxSkYycU8wS29QaktpTFJoNzFYYUhvbGl2MXhXTk1YVEtSVnpNU2QzRGtFbk5BS0hQeTZKaTFMTk9BZUU2blVURVlkZWNEbk5lOE1IaVdTWUxMMV80V0FydUMwelUzTndXb09YNXAzWFI1RFEwUkQyTnlaUkZFTUt3UlJ4dEpVR2h5N3FqMFVSX29ta1d2bzY0bTlaQU5UczhxRm1hSXNKRzdTZXpSUTM4cVpIdFRya0VnR21OWXY4Vi1QcGNvS1UzNkU4Q1g2TlI5YzJTNmZCMDhZSWlKZ0w2RXlHTUJ5Rk15cmM4NWVVY05LcEdoejhzd3AyODNFNWg?oc=5",
@@ -72,10 +90,16 @@
         "published_at": "2026-11-30T09:14:55+00:00"
       },
       {
-        "title": "【資安日報】11月30日，New Balance第三方服務廠商遭入侵，374萬筆會員個資恐受影響 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LUS1sSVpsb2pKdzdTUkhodjFCclhSQTZNdkozUnZaa2E3X3dWalF3TkUtVV83RWY4dnpRQlo0QUphdVF5cFB2a3B0QWRpdw?oc=5",
+        "title": "韓國金融業資訊安全預算佔比首破10%，AI轉向自行建置 - BigGo 財經",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wdERVbVE0d2lWMTJjRkE3dUhRY2k0dFdGb05rckhRSFpKSHVZa09WYnVRY3ZoRGktMVptRDVrY1pxd2phQTl2OEpXMEJXb0R6RDlYQTdGa0ltVDZwNm5Nc3BsUkxxZDlFT0FCdVJLR0F6R2Jxel9TOTJR?oc=5",
+        "source": "BigGo 財經",
+        "published_at": "2026-11-30T23:35:00+00:00"
+      },
+      {
+        "title": "柏克萊研究揭AI降低網路犯罪門檻，助長身分冒用與大規模詐騙 - iThome",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CQk5BNGpkMjJKdWFiZjZoQzBCb24weXp3aDRLclpTUkFBREZDSmRMVnp0V1M5c1ZCV0hsVXhmM04ydjRDTGtIWHpEWkQxUQ?oc=5",
         "source": "iThome",
-        "published_at": "2026-11-30T10:03:40+00:00"
+        "published_at": "2026-12-01T00:29:52+00:00"
       },
       {
         "title": "讓人才與 AI 一起成長！應援科技榮獲 2026 台灣 AI 影響力大獎 - 蕃新聞",
@@ -88,113 +112,406 @@
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtd1hhQTdDT0NzMmh0XzVPaWNWQ1U2N3NfSmJibUtKSWdqejNlTnFONkRFWVhzVXVobV92Sk9EWDZ3R2h3U252VHFrQUJ0eWlhVHfSAVJBVV95cUxQLXdYYUE3Q09DczJodF81T2ljVkNVNjdzX0piYm1LSklnanozZU5xTjZERVlYc1V1aG1fdkpPRFg2d0dod1NudlRxa0FCdHlpYVR3?oc=5",
         "source": "NOWnews今日新聞",
         "published_at": "2026-11-30T12:04:22+00:00"
-      },
-      {
-        "title": "華經瞄準企業AI落地，有望成未來2-3年成長重點- 新聞 - MoneyDJ",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdnRvQ1U0d1lRdUh5OEFNNWY2X01Zb2ZDS1NGTHAzN1d6clJYRUlXbFl0VEVtSkZsTUJCYjFqT0hHWjVKZDN2NGFoYXM0UGxCY0NRaUh4UlFGNWYxM0k3Tm5XSzg0dUhYbkNHRXlsQnZXaUtyMnVxdC03NU9sdDlrTkQzUjVFZW9XWllRd0c4WnhQdw?oc=5",
-        "source": "MoneyDJ",
-        "published_at": "2026-11-30T02:00:00+00:00"
-      },
-      {
-        "title": "阿聯公布Agentic AI國家級戰略，建置FedAI平臺推動政府AI應用 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05MkJKYnZPd1BDTFVIUHB1YlQxLTlkSVBHTXpHNEJDdkVodDVNLXZHOXJvTVhKbTF1QXJjODFHNUM5STVUZDNLZEtPdm1JZw?oc=5",
-        "source": "iThome",
-        "published_at": "2026-11-30T06:52:54+00:00"
-      },
-      {
-        "title": "深圳高交會直擊 中國AI由模型競賽轉向製造業實體落地 - 商傳媒",
-        "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOV0lvMFpJaEh4RXJkVzIwcHRZX3RlWmRFZUhOWUthR2pteXNvakZqdE1mamRrVUdoRFh4bDBaejN1V0NCQlBNSEpQOUtjU21FVEpPXzlEUGg4SENIUWhfM0VhXzZ3WEk2QkdndExQaWpfM3VOdlU3OGhXSTFsb21mV3JNeEhRTG5kdFA0d2xTcFN1Q01KNzJ5R295b1FvejRqX0hvbmJnV0VHUzlLa0c1VlpxVTJHaEpwYklYakdlRDBFUTVXanBKcUJjY2QxSUl0Tnl0cXpZeUgtcnFyenNacWVoY1EybmlyV0FtWXZPM2R5bVU4aDNGa1hkVlRrUWE1dXBlUXZPZjRFRENCSVZ3ZFhWMWEzTHpfWEtFbnI4OUg5ZjI5QS1LeE1pOWM3dlVGR1d5LXNEaWl4ZDJmSU1Ld19HcXF3RkVNbGE0VHdaNXBXMnpCb3hEem9ablFpSXRlQkdFSXBkUFRmMlFqa2J0YURGNGJnTmxmTG1aQmlR?oc=5",
-        "source": "商傳媒",
-        "published_at": "2026-11-30T09:19:55+00:00"
-      },
-      {
-        "title": "金融業導入AI挑戰合規 Saltware攜手AWS辦研討會拆解資安架構 - ENN台灣電報",
-        "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBxWGViSWRiOWo3MnltVzBZOGRpOGlkTnJuYWlpZHYzYUdpQkpycTRmWGtsOUhDdUNCZ0E?oc=5",
-        "source": "ENN台灣電報",
-        "published_at": "2026-11-29T16:44:44+00:00"
       }
     ],
     "finance": [
       {
-        "title": "股市震盪嚇跑投資客！11 月房市月減 4.2% 年前進入「議價黃金期」 - TechNews 科技新報",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MdS16QnI1QnNjVmdyN2hDWW91RUF4bUQ0SmJ4Y0RQNWZSMnRQYkxpdk0yWjVkdWV2SlZ3RnBFblExQUZXZHY0LWF5aGtHcXBhZzZqbmFKN2p6TjFBWTMzRUF3TUJfN1ZHZGkwSF93RlNpYmZqQmxVeQ?oc=5",
-        "source": "TechNews 科技新報",
-        "published_at": "2026-11-30T09:54:04+00:00"
-      },
-      {
-        "title": "韓國擴大股市穩定基金規模有望逾5000億元| 全球財經| 全球 - UDN",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iV1F3NEJlWEV0UGlGYWZaLVF2R0FOTWVmYTl5ck0zV2hUSkZwazJzUThGOEQ5NWRJWWprU1ZRMWplcFE2N2N3RXNjQzlVWVZl?oc=5",
-        "source": "UDN",
-        "published_at": "2026-11-30T12:33:08+00:00"
-      },
-      {
-        "title": "日本央行總裁植田和男再放鷹！12 月升息預期升溫，日圓套息交易恐再掀風暴？ - 鉅亨網",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DX19hTFRfU1draTF3Wk9NY3pYZkx6MWRyWEE5YUNqOVREQVBLemstaXdoZGd1RlpqVmF2bzZNM0d4OHppc29XYW01TQ?oc=5",
-        "source": "鉅亨網",
-        "published_at": "2026-11-30T08:00:08+00:00"
-      },
-      {
-        "title": "MoneyDJ新聞 2026-11-30 13:21:17 蔡承啟 發佈 - MoneyDJ",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMHlER0VUZDBQd29mS2FHNk1WSXJ1ekFWMXJTZzFTT2V6dnVwN2V3WUx5M3l2T3pQT3NrQ1BMQjVBWGkwNGphcVlIUWVOSmEtamFQLXl6c3NDajVKWGFaRnBYT09xZlFTTkpHcVY3R0xUdlktcGFMclc4dUY0NkpRaUthYV8zTHJEekVhS1lLQklLbDg?oc=5",
+        "title": "MoneyDJ新聞 2026-12-01 14:54:05 李宜秦 發佈 - MoneyDJ",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUmdGQkw4VE5TSDh4aVB6M2FvRDNjb0hkaWhidFcwOWxSd094SVh6YXRTZFBHOXZVbFBfaTFMUG1nZGR4Z1B3V3BDbnkwMXI5M0FRNkNJdm1Oc0dDb3lyTzlWQTE1WHpTakp1SUc2TVpmMWZXVHR0NThMSHJQSUJSNE5STEtqN2NUTnA5OEJ4UlQ4YTA?oc=5",
         "source": "MoneyDJ",
-        "published_at": "2026-11-30T05:21:45+00:00"
+        "published_at": "2026-12-01T06:54:28+00:00"
       },
       {
-        "title": "台股限空令何時退場？縮小漲跌幅救市可行？彭金隆：須非常謹慎 | 下班經濟學 | 財經 - Storm.mg",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jcnZ3Vk5QRHVaVTBQU05PSXR5VGpmazdiZmhzQ0l4WnFxd0FkMU5FZTdhY0pGcEtoZVlNeERqeVdJek9OTWJuamNVVHN6Zw?oc=5",
-        "source": "Storm.mg",
-        "published_at": "2026-11-30T04:47:00+00:00"
+        "title": "Fed 升息預期升溫！如何運用 FedWatch 與 10Y 期貨掌握2027交易機會？ - CME Group",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qNEY5aXBvYjYteGVrU1F5dGdBbnpJT2ktYnBvWEFlM2MtdHZESWlsa2dYaE4zZm4tejQ5bkRhWUkxRHBYQ041MEhXcjZVV3dEY05VbF9YQ1dRTmVlbEZoMW5XWXc3MnJIclVWRHhjRE9SalRGNnBIYkh1OUNxZ28?oc=5",
+        "source": "CME Group",
+        "published_at": "2026-12-01T03:53:33+00:00"
       },
       {
-        "title": "亞洲股市延續AI帶動的漲勢，韓國基金計畫提振市場情緒 - www.tmgm.com",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMTlaaEw5YXNMYWNXU08xYzAtTWxIOWpVM1h0cGFMV3ExNkphT29yQUNObXlXb0NpRkR6OHhDei1sUkZIYU03Q1B2QVM3bU4wcFlvUE1yTEg3RHRRcHBZem1sU0pHeWMxMGFUS3REYllkUFZfcklaVW51OUI2RnNrclpOUzg0QmVJNF9TOEhES0pTQjN1MFp3VkhmaW1tQTdRMnp2M2x0XzZnNzg3eUdRVGMtbGZCTGhoX25YVFNncjNKaUQ3S0Fla3RjYzdSSGo5aDFKN1JGMjc?oc=5",
-        "source": "www.tmgm.com",
-        "published_at": "2026-11-30T06:24:35+00:00"
+        "title": "台韓陸政府救市真的有用嗎？股市都彈了 但彭博點出最大問題 - 經濟日報",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VTENKWGozb2RXa2tpbzVXalJrY3lhZDJFYUV2QVhzRzBUMjNLdlFDTF9rcHFaMHlzQjc4MmZxb1FCWXVKXzJnZUtja3RJbi1CNXhJdENfdHc0Z9IBX0FVX3lxTE0zU2dzdTVNdFZFcTFBc1VoaS01MjJ0UnR1WWhUY2RrMDJGaFgzYnN1Yl8tS29pa2JuLVpkNzFQbzlEZDRlT2JhWk1HdFB2NFpzYW1BUTl2Q2VGUE15Nlk0?oc=5",
+        "source": "經濟日報",
+        "published_at": "2026-12-01T05:04:35+00:00"
       },
       {
-        "title": "經濟越強勁，越難以交易。 - FXStreet",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3k1ck5GcWNrZzZvN2VwUkd5ZEhZV3J3MUVMVjlDMURKc0hmUS1GaVd1NVZuSDlheDhFRjVlWVlXSGpTbWxQVWpIYmtkZHVLUlhiNmV6blotT1M5WTRwMjJwZWsyVGYzcjV5SWxwSzhhRTdrOTRmQUxpZUpJdHRqRDBTRnFvUGJtRzFqNzR1LVE?oc=5",
-        "source": "FXStreet",
-        "published_at": "2026-11-30T07:31:06+00:00"
+        "title": "美股抄底機會來了？美銀金融「極端壓力」警報觸發：16次訊號15次接近股市底部 - 鉅亨網",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqWld2MHlNRy00NmZ3ZTBUQ3VwbXZWSUFMTFQ1TXNpaFRKdGtmNk1Zd3BIY0N2QnJFWTQtWmJueDJ2TEw2c2NJRGZCUWNqTXc?oc=5",
+        "source": "鉅亨網",
+        "published_at": "2026-11-30T23:12:39+00:00"
       },
       {
-        "title": "全球股市短線波動加劇 台股評價回落 中長期投資價值浮現 - 民視財經網",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5NzhFMm1tUWxJOFhnS1Bfa2dGSE80dDVlVDB5RkJDdHR5aGJxNFhyTU5fZGNPY1dIUjFPZnlLNmNxTGp4V3E5XzR0X2FObnloejJvZC00cHdXaTQ0TGVaVVQwX0VLdw?oc=5",
-        "source": "民視財經網",
-        "published_at": "2026-11-30T09:31:23+00:00"
+        "title": "觀察站／年前政治大事 北京召開中經會前 經濟先維穩 - 世界新聞網",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fNjRGV2dtLTVweS1zOFMzakMwejVUZUpvRm5HZWV4OVBSZlFnRC1pZUxpeV81WFFiOVhKMXBZem9TdEF5M2pDQkxFdXNOSGowZHd6dmg3djVGazRLSENHQWtNejhVNUnSAWdBVV95cUxOXzY0RldnbS01cHktczhTM2pDMHo1VGVKb0ZuR2VleDlQUmZRZ0QtaWVMaXlfNVhRYjlYSjFwWXpvU3RBeTNqQ0JMRXVzTkhqMGR3enZoN3Y1Rms0S0hDR0FrTXo4VTVJ?oc=5",
+        "source": "世界新聞網",
+        "published_at": "2026-12-01T05:56:20+00:00"
+      },
+      {
+        "title": "股民縮手、房市買盤換人當！「雙新」家庭成第四季購屋主力 自住客議價空間大 - 蕃新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MSW1LVWNfTlV2OW5lSlg3RkkxZm5VRHRvWVRCLVppcVVUZ3ROVTd0aTBmWU9pYzNGM1NPSHFmdEF0aE1wa1ViLU1hYVJWZ3FKcFE?oc=5",
+        "source": "蕃新聞",
+        "published_at": "2026-12-01T05:20:24+00:00"
+      },
+      {
+        "title": "MoneyDJ新聞 2026-12-01 08:57:46 黃文章 發佈 - MoneyDJ",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXp2X3NreUctNWNzLTZ2YjA5SHRfY1VxLUFFRkRMTS1RLXg0S3V5T25GTHVPaWVWWmkyLURuQlNRNmZHb0xQRVJnSFhIQXdYVDAzT2MyOEVRb1ZXNmhSYUJhX0p5SGt4cWFOMTNSUG52OXRHMmJ0WUZ5dElNR0Zuek50YzdsMFZnOE8tQ3ltSTY3TVk?oc=5",
+        "source": "MoneyDJ",
+        "published_at": "2026-12-01T00:58:18+00:00"
+      },
+      {
+        "title": "日銀放鷹12月升息機率達86％ - 國際 - 旺得富理財網",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13LUF0S0NsclhaY1Bib1pqR1pCN0RndWQtaHR5RkpsVmJzaHdSdVJ4R3NxVExTb2NRTXpFVzRZOVVYQXhkSXZzajhXam1XSlUyeTlTckc0WGEzUzFITWw1OW4wQmlBWEtGUkE?oc=5",
+        "source": "旺得富理財網",
+        "published_at": "2026-11-30T20:29:29+00:00"
       }
     ],
     "stormnews": [],
-    "space": [
-      {
-        "title": "黎家盈返回地球要「重新學行」？專家拆解太空人重力適應之謎 閉眼難走直線？ - singtao.ca",
-        "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxObnNyNWw3YzJxY3NYNXhvc2pycU8wczg3UDdtNmlOQ3p6R29jYWRaN2N5blNTM2FoQUFKVFI5UUVzOU84aE9CdWlIamlWUHc2MW1iZC1nQ2JoTlQyYUl3VkN2X3UyWGwyUUJRMV9qLWRRdlU3RnpMSE02SHpEOXpCd2ZWUUxNNFlyeWsxb3dXVlFPVFFYbHpzSWJHekxFSWJmNG1NbXd4Q2JIOWlhM3M4Mms1aXljV3hoRzVPUmd0NHFid2tSdTNhMGNUUVhJSHRpbjNnZ0J0YkVyVFU1ejVJYzJieVNteS1BMWo2b1dKSzA0UnJUV0ZEcEZIZHlXQnByRks1cWk3WlJ2b0FfeFhrSUl5Q2xIbXlEQmUtSkVqanhySHM0dGpvaWRpcElxbWVQcDM4bEpfODBGMTIwMXdTWmtQaXVCZzVhRlphUXZMMXZrV2wwUlp5cE1oMGVJTGJheGlhbS1hY01TSWJveUI5UGtwWFVFLTFUZlZiT1FfUVZXUWJUT0tUcEt5UEJGOFpzMFVTeDljMFZZdnp4dmExa3FSM3NPa1RZTHZLM1kza2lIZHVJNWt3NkhoUGdPbjJqdmR0cGhDbzZpNjFwTkZ5ZzJRZnJiQXE4Q3RhY1pkeG1mUkdxbEs4djVYaldjUUdSTlhVMjNsYTRxQ2tNb0JNaXk5aHAtQ2150gGSAUFVX3lxTE9wQXVqVWhsVVFZRDVPcm1DWXYyNDVsX2NsLW9jMncxM1hNYWRDWnExNGRFazV6QzdnUEc3eHlaYkkyQ2k1WHo1OU8xWllHUjlZWkhpc0ZpVzZMa01tMEY5RHFoWlFuTy1STmMzWXFCeDNkazE4NkdUc3VpNmI1OXJ2MlFLU1NxVDNyYXR3cHRhb0pR?oc=5",
-        "source": "singtao.ca",
-        "published_at": "2026-11-30T11:18:16+00:00"
-      },
-      {
-        "title": "首位登上中國太空站外國人 巴基斯坦太空人圓滿返抵地球 - 民視新聞網",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02ZFpSZlZleUJyd1FWMWRUMW1aNnhodm5OdTBNMDhnR1l0cVF0OW9zZWtxMXVlemRxUHAwUmdRN2s3UFB2bmVZYmJiYW5mWnVfOVF5RUZzRDVyTnk0Z3B6TA?oc=5",
-        "source": "民視新聞網",
-        "published_at": "2026-11-30T06:48:16+00:00"
-      },
-      {
-        "title": "首位外籍太空人登中國天宮 巴基斯坦飛官圓滿返回地球 - 民視新聞網",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEaVEwVVctTHpxLWUwZzdjenc3alFCSEZiTUhKcWJoMG9adUV2RTZOQTgtMExnaTNCdTEwNXBkZ2dNT29EWWYzRURuTmRVM3MycFhlanJnZ2paRDF6MExCSg?oc=5",
-        "source": "民視新聞網",
-        "published_at": "2026-11-30T03:33:03+00:00"
-      }
-    ]
+    "space": []
   },
   "quakes": {
-    "count": 79,
+    "count": 111,
     "points": [
+      {
+        "lat": 51.799,
+        "lon": 176.738,
+        "mag": 4.2,
+        "kind": "quake",
+        "title": "268 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 62.031,
+        "lon": -151.232,
+        "mag": 2.9,
+        "kind": "quake",
+        "title": "9 km ENE of Skwentna, Alaska"
+      },
+      {
+        "lat": 19.1555,
+        "lon": -66.5086666666667,
+        "mag": 3.11,
+        "kind": "quake",
+        "title": "76 km N of Tierras Nuevas Poniente, Puerto Rico"
+      },
+      {
+        "lat": 38.8381,
+        "lon": 56.5794,
+        "mag": 4.3,
+        "kind": "quake",
+        "title": "30 km ESE of Serdar, Turkmenistan"
+      },
+      {
+        "lat": 51.718,
+        "lon": 177.351,
+        "mag": 4.1,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.85,
+        "lon": 177.26,
+        "mag": 4,
+        "kind": "quake",
+        "title": "298 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 59.776,
+        "lon": -152.644,
+        "mag": 2.5,
+        "kind": "quake",
+        "title": "45 km W of Anchor Point, Alaska"
+      },
+      {
+        "lat": -21.2458,
+        "lon": -68.6811,
+        "mag": 4.2,
+        "kind": "quake",
+        "title": "44 km W of Ollagüe, Chile"
+      },
+      {
+        "lat": -31.1051,
+        "lon": -179.2695,
+        "mag": 4.3,
+        "kind": "quake",
+        "title": "Kermadec Islands region"
+      },
+      {
+        "lat": 58.732,
+        "lon": -137.559,
+        "mag": 2.9,
+        "kind": "quake",
+        "title": "92 km NW of Elfin Cove, Alaska"
+      },
+      {
+        "lat": -18.9213,
+        "lon": -69.0538,
+        "mag": 4.6,
+        "kind": "quake",
+        "title": "58 km NE of Camiña, Chile"
+      },
+      {
+        "lat": 51.795,
+        "lon": 177.189,
+        "mag": 4,
+        "kind": "quake",
+        "title": "296 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.726,
+        "lon": 176.7881,
+        "mag": 4.2,
+        "kind": "quake",
+        "title": "275 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.5641,
+        "lon": 176.5199,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "268 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": -20.4245,
+        "lon": -173.3939,
+        "mag": 4.9,
+        "kind": "quake",
+        "title": "121 km ESE of Pangai, Tonga"
+      },
+      {
+        "lat": 64.717,
+        "lon": -140.64,
+        "mag": 2.6,
+        "kind": "quake",
+        "title": "23 km ESE of Eagle Village, Alaska"
+      },
+      {
+        "lat": 18.382,
+        "lon": -68.794,
+        "mag": 3.77,
+        "kind": "quake",
+        "title": "13 km WSW of San Rafael del Yuma, Dominican Republic"
+      },
+      {
+        "lat": -58.2571,
+        "lon": -26.2283,
+        "mag": 5,
+        "kind": "quake",
+        "title": "South Sandwich Islands region"
+      },
+      {
+        "lat": 51.8354,
+        "lon": 177.2363,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "298 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.372,
+        "lon": 176.859,
+        "mag": 3.8,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.668,
+        "lon": 176.6398,
+        "mag": 5.2,
+        "kind": "quake",
+        "title": "269 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.536,
+        "lon": 177.016,
+        "mag": 4.3,
+        "kind": "quake",
+        "title": "299 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.707,
+        "lon": 177.045,
+        "mag": 4.1,
+        "kind": "quake",
+        "title": "292 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.721,
+        "lon": 176.929,
+        "mag": 4.2,
+        "kind": "quake",
+        "title": "284 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 20.2716666666667,
+        "lon": -156.387833333333,
+        "mag": 2.99,
+        "kind": "quake",
+        "title": "42 km S of Mākena, Hawaii"
+      },
+      {
+        "lat": 51.6823,
+        "lon": 176.7162,
+        "mag": 4.7,
+        "kind": "quake",
+        "title": "273 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.792,
+        "lon": 177.143,
+        "mag": 4,
+        "kind": "quake",
+        "title": "294 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.828,
+        "lon": 176.854,
+        "mag": 4.1,
+        "kind": "quake",
+        "title": "274 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.859,
+        "lon": 176.881,
+        "mag": 4.2,
+        "kind": "quake",
+        "title": "274 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 36.4207,
+        "lon": 71.002,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "51 km SSE of Jurm, Afghanistan"
+      },
+      {
+        "lat": 39.2964,
+        "lon": -119.07,
+        "mag": 4.44,
+        "kind": "quake",
+        "title": "18 km SE of Silver Springs, Nevada"
+      },
+      {
+        "lat": 62.67,
+        "lon": -152.17,
+        "mag": 2.9,
+        "kind": "quake",
+        "title": "74 km WNW of Petersville, Alaska"
+      },
+      {
+        "lat": 55.297,
+        "lon": -158.017,
+        "mag": 2.9,
+        "kind": "quake",
+        "title": "98 km SE of Perryville, Alaska"
+      },
+      {
+        "lat": 51.754,
+        "lon": 176.739,
+        "mag": 3.8,
+        "kind": "quake",
+        "title": "271 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.954,
+        "lon": 176.869,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "269 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.788,
+        "lon": 177.042,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "288 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 14.1818,
+        "lon": -91.5825,
+        "mag": 4.7,
+        "kind": "quake",
+        "title": "26 km WSW of Tiquisate, Guatemala"
+      },
+      {
+        "lat": 51.804,
+        "lon": 177.226,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "298 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.694,
+        "lon": 176.984,
+        "mag": 3.9,
+        "kind": "quake",
+        "title": "289 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.858,
+        "lon": 177.376,
+        "mag": 3.8,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.5997,
+        "lon": 176.8794,
+        "mag": 4.5,
+        "kind": "quake",
+        "title": "287 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.77,
+        "lon": 176.962,
+        "mag": 4.3,
+        "kind": "quake",
+        "title": "283 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.876,
+        "lon": 177.051,
+        "mag": 4.1,
+        "kind": "quake",
+        "title": "284 km ESE of Attu Station, Alaska"
+      },
       {
         "lat": -41.7984,
         "lon": -71.3646,
         "mag": 4.7,
         "kind": "quake",
         "title": "22 km NE of El Bolsón, Argentina"
+      },
+      {
+        "lat": 51.826,
+        "lon": 177.328,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.694,
+        "lon": 176.952,
+        "mag": 3.6,
+        "kind": "quake",
+        "title": "287 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.907,
+        "lon": 177.275,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "297 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.895,
+        "lon": 177.272,
+        "mag": 3.4,
+        "kind": "quake",
+        "title": "297 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.572,
+        "lon": 176.783,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "283 km ESE of Attu Station, Alaska"
       },
       {
         "lat": 18.8523333333333,
@@ -204,6 +521,55 @@
         "title": "58 km N of Cruz Bay, U.S. Virgin Islands"
       },
       {
+        "lat": 51.85,
+        "lon": 177.124,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "290 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.66,
+        "lon": 176.846,
+        "mag": 4.1,
+        "kind": "quake",
+        "title": "282 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.842,
+        "lon": 177.409,
+        "mag": 3.6,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.815,
+        "lon": 177.039,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "286 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.772,
+        "lon": 177.252,
+        "mag": 4.1,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.828,
+        "lon": 177.3,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 32.156,
+        "lon": -102.694,
+        "mag": 2.5,
+        "kind": "quake",
+        "title": "20 km NNW of Goldsmith, Texas"
+      },
+      {
         "lat": 62.684,
         "lon": -149.444,
         "mag": 2.6,
@@ -211,11 +577,39 @@
         "title": "42 km NE of Chase, Alaska"
       },
       {
-        "lat": 16.4862,
-        "lon": -93.5133,
+        "lat": 51.873,
+        "lon": 177.2,
+        "mag": 3.4,
+        "kind": "quake",
+        "title": "294 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 16.475,
+        "lon": -93.598,
         "mag": 6.8,
         "kind": "quake",
-        "title": "8 km WNW of Nuevo México, Mexico"
+        "title": "4 km ESE of Nueva Palestina, Mexico"
+      },
+      {
+        "lat": 51.85,
+        "lon": 177.188,
+        "mag": 3.3,
+        "kind": "quake",
+        "title": "294 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.689,
+        "lon": 177.087,
+        "mag": 3.6,
+        "kind": "quake",
+        "title": "295 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.639,
+        "lon": 176.986,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "292 km ESE of Attu Station, Alaska"
       },
       {
         "lat": 51.7199,
@@ -223,6 +617,13 @@
         "mag": 4.5,
         "kind": "quake",
         "title": "273 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.871,
+        "lon": 176.633,
+        "mag": 3.6,
+        "kind": "quake",
+        "title": "258 km ESE of Attu Station, Alaska"
       },
       {
         "lat": 52.1757,
@@ -239,6 +640,13 @@
         "title": "261 km ESE of Attu Station, Alaska"
       },
       {
+        "lat": 51.771,
+        "lon": 177.219,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "299 km ESE of Attu Station, Alaska"
+      },
+      {
         "lat": 33.8685,
         "lon": -118.41233,
         "mag": 2.46,
@@ -246,11 +654,88 @@
         "title": "1 km WNW of Hermosa Beach, CA"
       },
       {
+        "lat": 51.917,
+        "lon": 177.385,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 52.019,
+        "lon": 177.548,
+        "mag": 3.2,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.855,
+        "lon": 177.306,
+        "mag": 3.3,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.9,
+        "lon": 177.242,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "295 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.819,
+        "lon": 177.082,
+        "mag": 3.4,
+        "kind": "quake",
+        "title": "289 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.789,
+        "lon": 177.002,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "285 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.708,
+        "lon": 177.069,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "293 km ESE of Attu Station, Alaska"
+      },
+      {
         "lat": 19.016,
         "lon": -67.0578333333333,
         "mag": 2.96,
         "kind": "quake",
         "title": "57 km N of Isabela, Puerto Rico"
+      },
+      {
+        "lat": 51.855,
+        "lon": 176.908,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "276 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.669,
+        "lon": 176.12,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "239 km SE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.836,
+        "lon": 177.333,
+        "mag": 3.6,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.727,
+        "lon": 177.013,
+        "mag": 4.6,
+        "kind": "quake",
+        "title": "289 km ESE of Attu Station, Alaska"
       },
       {
         "lat": 23.8036,
@@ -267,11 +752,74 @@
         "title": "63 km NNE of Isangel, Vanuatu"
       },
       {
-        "lat": 56.048,
-        "lon": -153.053,
+        "lat": 51.987,
+        "lon": 176.976,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "274 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.89,
+        "lon": 177.175,
+        "mag": 3.9,
+        "kind": "quake",
+        "title": "291 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.65,
+        "lon": 177.717,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.741,
+        "lon": 176.974,
+        "mag": 4,
+        "kind": "quake",
+        "title": "286 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.56,
+        "lon": 176.676,
+        "mag": 4.3,
+        "kind": "quake",
+        "title": "278 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.784,
+        "lon": 177.054,
+        "mag": 3.8,
+        "kind": "quake",
+        "title": "289 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.696,
+        "lon": 176.829,
+        "mag": 3.9,
+        "kind": "quake",
+        "title": "279 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 56.121,
+        "lon": -153.079,
         "mag": 3.2,
         "kind": "quake",
-        "title": "121 km SE of Akhiok, Alaska"
+        "title": "113 km SE of Akhiok, Alaska"
+      },
+      {
+        "lat": 51.885,
+        "lon": 177.325,
+        "mag": 3.6,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.58,
+        "lon": 176.697,
+        "mag": 3.9,
+        "kind": "quake",
+        "title": "278 km ESE of Attu Station, Alaska"
       },
       {
         "lat": 18.4958333333333,
@@ -279,6 +827,20 @@
         "mag": 3.06,
         "kind": "quake",
         "title": "18 km NNW of Charlotte Amalie, U.S. Virgin Islands"
+      },
+      {
+        "lat": 51.868,
+        "lon": 177.267,
+        "mag": 3.6,
+        "kind": "quake",
+        "title": "298 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.913,
+        "lon": 176.883,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "272 km ESE of Attu Station, Alaska"
       },
       {
         "lat": 18.8053333333333,
@@ -293,6 +855,34 @@
         "mag": 4,
         "kind": "quake",
         "title": "299 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.829,
+        "lon": 177.204,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "296 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.674,
+        "lon": 176.865,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "283 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.615,
+        "lon": 176.999,
+        "mag": 4,
+        "kind": "quake",
+        "title": "294 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.884,
+        "lon": 177.304,
+        "mag": 3.6,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
       },
       {
         "lat": -44.4711,
@@ -316,6 +906,27 @@
         "title": "275 km ESE of Attu Station, Alaska"
       },
       {
+        "lat": 51.928,
+        "lon": 177.066,
+        "mag": 3.8,
+        "kind": "quake",
+        "title": "283 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.87,
+        "lon": 177.131,
+        "mag": 3.9,
+        "kind": "quake",
+        "title": "289 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.813,
+        "lon": 177.034,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "286 km ESE of Attu Station, Alaska"
+      },
+      {
         "lat": 56.843,
         "lon": -153.966,
         "mag": 3.3,
@@ -335,418 +946,30 @@
         "mag": 3.1,
         "kind": "quake",
         "title": "103 km SE of Akhiok, Alaska"
-      },
-      {
-        "lat": 51.811,
-        "lon": 177.274,
-        "mag": 4.2,
-        "kind": "quake",
-        "title": "Rat Islands, Aleutian Islands, Alaska"
-      },
-      {
-        "lat": -28.1181,
-        "lon": -178.1296,
-        "mag": 5.2,
-        "kind": "quake",
-        "title": "Kermadec Islands region"
-      },
-      {
-        "lat": 51.932,
-        "lon": 176.9697,
-        "mag": 4.5,
-        "kind": "quake",
-        "title": "276 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.6758,
-        "lon": 177.0918,
-        "mag": 4.9,
-        "kind": "quake",
-        "title": "296 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.863,
-        "lon": 177.453,
-        "mag": 4.4,
-        "kind": "quake",
-        "title": "Rat Islands, Aleutian Islands, Alaska"
-      },
-      {
-        "lat": 52.178,
-        "lon": 177.278,
-        "mag": 5.4,
-        "kind": "quake",
-        "title": "287 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.87,
-        "lon": 177.338,
-        "mag": 3.7,
-        "kind": "quake",
-        "title": "Rat Islands, Aleutian Islands, Alaska"
-      },
-      {
-        "lat": 52.202,
-        "lon": 177.2298,
-        "mag": 4.9,
-        "kind": "quake",
-        "title": "283 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.793,
-        "lon": 176.98,
-        "mag": 4.3,
-        "kind": "quake",
-        "title": "283 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.837,
-        "lon": 177.339,
-        "mag": 3.9,
-        "kind": "quake",
-        "title": "Rat Islands, Aleutian Islands, Alaska"
-      },
-      {
-        "lat": 51.768,
-        "lon": 177.005,
-        "mag": 4.3,
-        "kind": "quake",
-        "title": "286 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.834,
-        "lon": 177.321,
-        "mag": 3.9,
-        "kind": "quake",
-        "title": "Rat Islands, Aleutian Islands, Alaska"
-      },
-      {
-        "lat": 51.984,
-        "lon": 177.155,
-        "mag": 4.1,
-        "kind": "quake",
-        "title": "286 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.865,
-        "lon": 177.146,
-        "mag": 4.4,
-        "kind": "quake",
-        "title": "291 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 56.141,
-        "lon": -153.082,
-        "mag": 2.9,
-        "kind": "quake",
-        "title": "111 km SE of Akhiok, Alaska"
-      },
-      {
-        "lat": 51.6339,
-        "lon": 176.7996,
-        "mag": 5.3,
-        "kind": "quake",
-        "title": "281 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.7009,
-        "lon": 177.2714,
-        "mag": 5,
-        "kind": "quake",
-        "title": "Rat Islands, Aleutian Islands, Alaska"
-      },
-      {
-        "lat": 51.483,
-        "lon": 177.008,
-        "mag": 4.2,
-        "kind": "quake",
-        "title": "Rat Islands, Aleutian Islands, Alaska"
-      },
-      {
-        "lat": 51.5867,
-        "lon": 177.2345,
-        "mag": 4.2,
-        "kind": "quake",
-        "title": "Rat Islands, Aleutian Islands, Alaska"
-      },
-      {
-        "lat": 51.5943,
-        "lon": 176.6219,
-        "mag": 4.8,
-        "kind": "quake",
-        "title": "272 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.711,
-        "lon": 176.97,
-        "mag": 4.1,
-        "kind": "quake",
-        "title": "287 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.773,
-        "lon": 176.885,
-        "mag": 4.4,
-        "kind": "quake",
-        "title": "279 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.9398,
-        "lon": 177.2183,
-        "mag": 4.7,
-        "kind": "quake",
-        "title": "292 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.9744,
-        "lon": 177.1106,
-        "mag": 4.2,
-        "kind": "quake",
-        "title": "284 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.5253,
-        "lon": 176.5733,
-        "mag": 4.3,
-        "kind": "quake",
-        "title": "274 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.5989,
-        "lon": 176.819,
-        "mag": 4.2,
-        "kind": "quake",
-        "title": "284 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.7962,
-        "lon": 177.0005,
-        "mag": 3.8,
-        "kind": "quake",
-        "title": "285 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.7293,
-        "lon": 177.0887,
-        "mag": 4.4,
-        "kind": "quake",
-        "title": "293 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.6564,
-        "lon": 177.0385,
-        "mag": 4.1,
-        "kind": "quake",
-        "title": "294 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 57.427,
-        "lon": -154.488,
-        "mag": 4.6,
-        "kind": "quake",
-        "title": "15 km S of Karluk, Alaska"
-      },
-      {
-        "lat": 51.6673,
-        "lon": 177.1727,
-        "mag": 4.1,
-        "kind": "quake",
-        "title": "Rat Islands, Aleutian Islands, Alaska"
-      },
-      {
-        "lat": 52.1443,
-        "lon": 177.3519,
-        "mag": 4.8,
-        "kind": "quake",
-        "title": "293 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 61.757,
-        "lon": -150.12,
-        "mag": 3.5,
-        "kind": "quake",
-        "title": "4 km WNW of Willow, Alaska"
-      },
-      {
-        "lat": 51.7667,
-        "lon": 177.0082,
-        "mag": 5.6,
-        "kind": "quake",
-        "title": "287 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.6562,
-        "lon": 176.9375,
-        "mag": 4,
-        "kind": "quake",
-        "title": "288 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.7895,
-        "lon": 176.9232,
-        "mag": 4.6,
-        "kind": "quake",
-        "title": "280 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 17.8383333333333,
-        "lon": -65.1118333333333,
-        "mag": 2.8,
-        "kind": "quake",
-        "title": "40 km WNW of Saint Croix, U.S. Virgin Islands"
-      },
-      {
-        "lat": 51.5397,
-        "lon": 176.7658,
-        "mag": 5.4,
-        "kind": "quake",
-        "title": "284 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.9239,
-        "lon": 177.1265,
-        "mag": 6,
-        "kind": "quake",
-        "title": "287 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.7693,
-        "lon": 177.1494,
-        "mag": 7.4,
-        "kind": "quake",
-        "title": "295 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 35.598,
-        "lon": 76.535,
-        "mag": 5.1,
-        "kind": "quake",
-        "title": "78 km NNW of Thang, India"
-      },
-      {
-        "lat": 6.2609,
-        "lon": -82.6469,
-        "mag": 4.4,
-        "kind": "quake",
-        "title": "197 km S of Burica, Panama"
-      },
-      {
-        "lat": 33.84517,
-        "lon": -118.48067,
-        "mag": 3.55,
-        "kind": "quake",
-        "title": "8 km WSW of Hermosa Beach, CA"
-      },
-      {
-        "lat": 52.588,
-        "lon": -161.866,
-        "mag": 3.5,
-        "kind": "quake",
-        "title": "272 km SSE of False Pass, Alaska"
-      },
-      {
-        "lat": 62.079,
-        "lon": -150.385,
-        "mag": 2.6,
-        "kind": "quake",
-        "title": "27 km SSW of Trapper Creek, Alaska"
-      },
-      {
-        "lat": 40.3639984130859,
-        "lon": -125.240501403809,
-        "mag": 3.25,
-        "kind": "quake",
-        "title": "81 km W of Petrolia, CA"
-      },
-      {
-        "lat": 19.1795,
-        "lon": -68.7806,
-        "mag": 3.52,
-        "kind": "quake",
-        "title": "35 km NE of Miches, Dominican Republic"
-      },
-      {
-        "lat": 31.4933,
-        "lon": -104.0472,
-        "mag": 2.5,
-        "kind": "quake",
-        "title": "31 km NW of Toyah, Texas"
-      },
-      {
-        "lat": -7.6218,
-        "lon": -13.5129,
-        "mag": 5,
-        "kind": "quake",
-        "title": "104 km ENE of Georgetown, Saint Helena"
-      },
-      {
-        "lat": 31.544,
-        "lon": -104.062,
-        "mag": 3.1,
-        "kind": "quake",
-        "title": "36 km NW of Toyah, Texas"
-      },
-      {
-        "lat": -12.8423,
-        "lon": 166.345,
-        "mag": 5.2,
-        "kind": "quake",
-        "title": "173 km NW of Sola, Vanuatu"
-      },
-      {
-        "lat": 38.5161666666667,
-        "lon": -112.923333333333,
-        "mag": 3.21,
-        "kind": "quake",
-        "title": "15 km NNE of Milford, Utah"
-      },
-      {
-        "lat": 17.9525,
-        "lon": -66.8295,
-        "mag": 2.46,
-        "kind": "quake",
-        "title": "4 km SSW of Indios, Puerto Rico"
-      },
-      {
-        "lat": 7.5906,
-        "lon": -80.3943,
-        "mag": 4.6,
-        "kind": "quake",
-        "title": "5 km SSW of Bayano, Panama"
-      },
-      {
-        "lat": 38.0696666666667,
-        "lon": -112.752833333333,
-        "mag": 2.52,
-        "kind": "quake",
-        "title": "20 km N of Paragonah, Utah"
-      },
-      {
-        "lat": 51.33,
-        "lon": -178.205,
-        "mag": 3.5,
-        "kind": "quake",
-        "title": "124 km WSW of Adak, Alaska"
-      },
-      {
-        "lat": 33.848,
-        "lon": -118.46117,
-        "mag": 2.97,
-        "kind": "quake",
-        "title": "6 km WSW of Hermosa Beach, CA"
-      },
-      {
-        "lat": 53.6988,
-        "lon": 158.034,
-        "mag": 4.5,
-        "kind": "quake",
-        "title": "61 km NNW of Yelizovo, Russia"
       }
     ]
   },
   "events": {
     "count": 150,
     "points": [
+      {
+        "lat": 33.877067,
+        "lon": -85.567703,
+        "kind": "event",
+        "title": "Wildfire Dugger, Cleburne, Alabama"
+      },
+      {
+        "lat": 34.478889,
+        "lon": -89.405333,
+        "kind": "event",
+        "title": "Wildfire Bagley, Lafayette, Mississippi"
+      },
+      {
+        "lat": 42.8927838,
+        "lon": -88.5082286,
+        "kind": "event",
+        "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin"
+      },
       {
         "lat": 38.313617,
         "lon": -79.791367,
@@ -1628,24 +1851,6 @@
         "lon": -114.930833,
         "kind": "event",
         "title": "Wildfire Oxley, Elko, Nevada"
-      },
-      {
-        "lat": 26.4197222,
-        "lon": -80.7905556,
-        "kind": "event",
-        "title": "Wildfire H2, Palm Beach, Florida"
-      },
-      {
-        "lat": 36.504679,
-        "lon": -103.141587,
-        "kind": "event",
-        "title": "Wildfire Rabbit Ear East, Union, New Mexico"
-      },
-      {
-        "lat": 30.630467,
-        "lon": -82.241083,
-        "kind": "event",
-        "title": "Wildfire Mitchell, Ware, Georgia"
       }
     ]
   },
@@ -1658,39 +1863,39 @@
     "cities": [
       {
         "name": "臺北",
-        "temp": 16.2,
-        "cloud": 1,
-        "wind": 3.0
+        "temp": 26.5,
+        "cloud": 55,
+        "wind": 13.8
       },
       {
         "name": "東京",
-        "temp": 6.2,
+        "temp": 16.5,
         "cloud": 0,
-        "wind": 3.0
+        "wind": 2.5
       },
       {
         "name": "紐約",
-        "temp": 12.8,
+        "temp": 3.9,
+        "cloud": 0,
+        "wind": 8.7
+      },
+      {
+        "name": "多倫多",
+        "temp": 1.5,
+        "cloud": 90,
+        "wind": 8.2
+      },
+      {
+        "name": "倫敦",
+        "temp": 10.9,
         "cloud": 100,
         "wind": 18.4
       },
       {
-        "name": "多倫多",
-        "temp": 5.9,
-        "cloud": 6,
-        "wind": 21.6
-      },
-      {
-        "name": "倫敦",
-        "temp": 11.9,
-        "cloud": 100,
-        "wind": 20.5
-      },
-      {
         "name": "雪梨",
-        "temp": 17.7,
-        "cloud": 100,
-        "wind": 8.2
+        "temp": 21.0,
+        "cloud": 0,
+        "wind": 22.7
       }
     ]
   },
