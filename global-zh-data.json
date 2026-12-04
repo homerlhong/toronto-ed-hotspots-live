@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:52:35.882590+00:00",
+  "updated_at": "2026-12-04T05:52:23.437173+00:00",
   "status": {
     "quakes": "OK",
     "events": "OK",
@@ -16,698 +16,831 @@
   "news": {
     "politics": [
       {
-        "title": "全球經濟指標 - 鉅亨網",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MWDczb0VIbE5YVlR6aDRlcDBqNlhFWUNZVndjczlpX2xNUmt3WTVsQXhEbmFEUGVGVUR4YjNLUTdlUUl4a3ZmTnNRWk1hSjFf?oc=5",
-        "source": "鉅亨網",
-        "published_at": "2026-12-03T03:41:50+00:00"
-      },
-      {
-        "title": "王義雄觀點：台灣不和談是在逼大陸對台動武 | 王義雄 | 評論 - 風傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16R0UzWFVqWHZ1WERTQnVlSzRKU2RTNjVYMXpTVDdmM3JTNmhLVm4tbzZwN1Mtb0h3cVdpalZwTlpaMldWc0EwOW9iVEotdw?oc=5",
-        "source": "風傳媒",
-        "published_at": "2026-12-02T23:00:00+00:00"
-      },
-      {
-        "title": "《國際政治》AI基建開綠燈 美能源改革法案 國會拍板 - 富聯網",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWE5THNURm9haVh5ck1UTkVyQm13NU9qdWgwMFR2bHJFWUZJZURNN29fc2dHdWpiUWdXenNKd0J5ZXNCTzBaUExQcnAyR1hBZVpfWERaRlFJUHF6SjJEa0Q0dzBHUUpZWXFBNmJjOGhDS0xZRnoyTW9BNUJsUlFYU0l3Y01LQlND?oc=5",
-        "source": "富聯網",
-        "published_at": "2026-12-03T00:02:00+00:00"
-      },
-      {
-        "title": "(影) 2核轟炸機傳遭摧毀！俄將欲祭「榛果樹」報復 烏大批「風暴陰影」到位 - Newtalk新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sQndBZDFHVV9KMTgxRTBjNUVaZFpPWmRKLVBOV2tKa1FKWTZRT2ZTOXEtTzU0ZzVmSnJ2WjhHdngyQjExMlJ0WE53SVNYbVZ4Y0IzMXJSTDlYVms?oc=5",
+        "title": "黃仁勳聽證會「5大重點」！兩黨議員在這些問題上繞來繞去| 國際 - Newtalk新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PWV9jSDB0VFRGTWRsbEtTUFVsQllpdUhtb2daZG5XWGNpQUVSdmdIQ2ZBU05zRXB1Tzdhck5RamQzVWhnTVRvNllicUJCTWJtams4QzI3blExZGs?oc=5",
         "source": "Newtalk新聞",
-        "published_at": "2026-12-03T04:41:24+00:00"
+        "published_at": "2026-12-04T05:00:41+00:00"
       },
       {
-        "title": "黃仁勳認部分晶片曾轉運至中國 但否認婚外情期間洩密 - Plataforma Media",
-        "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPWlJQWTJjSElZc3ZtaDRRR3Y5VXZmUV9iYXhlSlZiLWtUZS1sUUpwbVhMRmpmZU9yS1AyMzZPc3NHME1lVG5za2pJNzJtM29HdlU1c3RVdktXSXFSY3ZIUUxnVm1fOFpFVy1RNEJZYmRjWkp6bXd2QVNsc3NPT091Q2ZmdFIyMk9OMWxXbDVZX04wVThTRExybXV0MHhqc2p2ZUxMZ29yeURPTGhpYkR5cHpPbFR6RnBfRzNyQlR5MHo4RUhucWN1aW05d3NSQkd4cVB4UXZVY01aVUZVN1lrZzJ0MjRWWUo1U2RkX2FtNEdQSGFqUWRiN3NCbG5DdHgyajRaZmNjSVdjY3NqVVlvVWhRdjVmV25naE90NUlHeVIyZWN1dGdoSHRLYWhhQ1ZkYi1SeW1LU3phYmxNbWtIaTd5YVFoZ29MaHJDXzBlQUV2aENlRjZKaWl2OHg2NFlXT2NzOUxsVlA3QU0?oc=5",
-        "source": "Plataforma Media",
-        "published_at": "2026-12-03T03:14:54+00:00"
+        "title": "12/4國際早報｜黃仁勳遭參院兩黨圍剿主席揚言傳喚董事會、比特幣跌破5.2萬美元創2年低、挪威撤換諾貝爾委員會主席川普稱受政治操控| 國際中心| 新聞 - 風傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zeFpMeGhmcWk0N3Q2UzNSVGMyaDVmeWJwQ1U0Wk9EdnJzOFI1Q0pZbi1KREVJUUNIaFhabE84TjVhUWxtc2R3OWVpM3dUQQ?oc=5",
+        "source": "風傳媒",
+        "published_at": "2026-12-04T01:00:00+00:00"
       },
       {
-        "title": "聚焦芬太尼危機 加國政治驚悚電影《白霧》殺青 - 大紀元",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGRWdMWnR5Wm5NbThCdmYtLWtYREJFRldFdTZBa3ZWMUpUVFEtTFU3R0xtWjR0VHBtdDZGTzY3SUp2czR3Q2psb19jd0Y1aVZ3aWFVTjYtU2wxck0yYmNrONIBZkFVX3lxTE9ZMTdFeEo4X1cySUh3UkM5WnA5bXc2ek90NmgxWkhock5XMDJMTTBlSklMb2xDa1VuejVrSTZZX0tZa0V3ekU5NlZCWFA0Z0diX3ozRE9BVFJzb2pJeEd5blpIb09LZw?oc=5",
-        "source": "大紀元",
-        "published_at": "2026-12-02T16:34:00+00:00"
+        "title": "菲律賓反中遇阻 嚴震生：經濟現實迫使馬尼拉重新思考 - 中天新聞網",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yNmxVX2loLTc4OVZNQXdFcUZuUFo5M0xZcThEeEFLcU9Wa2MzWTdmU1BFR1c5QndzNjNodXpDUEI0Q0pvWXFmMHQyTDBzRVk4aEZZ?oc=5",
+        "source": "中天新聞網",
+        "published_at": "2026-12-04T04:12:15+00:00"
       },
       {
-        "title": "一洲焦點／黃仁勳生存戰、海外看洋流 - 世界新聞網",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2VOVENRMjhCZGNCeDdLWXdpM2ZMeXBoSTJKZnU5VXhSWGh2bHpXZ3dmM1J2NGtua1JxWTR5dVcwRkRsdEFNS0htQkp4Z2FROEc1UFVrYmpuMkg1Vmg4N1lrNEVLb0ZTbzRGQXVzSXE0VnZZVHlIM2FIS0lfY3pvZXln?oc=5",
-        "source": "世界新聞網",
-        "published_at": "2026-12-02T19:40:57+00:00"
+        "title": "一名美國議員責怪黃仁勳“出賣”美國 - RFI",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNQzlGcmFOcXBjS2ZRdUYxMlNLRm11dExHa1A0OEtrWjVuSUdzT2NLdi1CVDJiSHF3ZmFOX0kzVHhVd0lMMUJGaU5jYUo2RHpSY2owSmZ4dXo1TXNjZDZzYktjOE9jWHRKWjU1T3IyVE1lWEw3MEZhTng4TkNpZEljVC1JVU55bDctWHRzQkI1ZGNnOXpCVERBUmU3ZEJ5SzdFUndQcUlYTUVueFFSekFrWTVidVRNNExBMkcwU0s5MGhrTjNjYlc0T2FVdFl0a1R5ZUczRUN0RHhtaEZHVGF6UGVNdW5abGlpUV9nRjBmbkRvMzFGdWN0NkxocXFLSGRaZDdWdm8zVTd1UzZGeHZueEY2dzdLUQ?oc=5",
+        "source": "RFI",
+        "published_at": "2026-12-03T21:25:13+00:00"
       },
       {
-        "title": "中國10天5涉貪省級高官 重判死緩或無期徒刑 - 自由時報",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WdmlnVnNFdHpoVjE4ZUcwalI2SnQ0SkxBUVJuMGxEbml1bWZXYlJDbmMzUGREX2ZndUZqVTBQRVhvcmg1LWZTdmhhaldfeGNrcXVfNXAwbHhYaTNvZ3dLRnJJTDdIYjJIN0tN0gFrQVVfeXFMTlZ2aWdWc0V0emhWMThlRzBqUjZKdDRKTEFRUm4wbERuaXVtZldiUkNuYzNQZERfZmd1RmpVMFBFWG9yaDUtZlN2aGFqV194Y2txdV81cDBseFhpM29nd0tGcklMN0hiMkg3S00?oc=5",
+        "title": "獨家／中華民國「國軍」遭中共污衊為「台獨武裝」力量 恐引爆國際軍、商售抵制與長臂管轄危機 - 鉅聞天下",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50R3Qzd0ZGYWltV005eFB1b0U2OG4yeEFBVmdoLVpDNkJCYkpMQjBLbXNST1RnS0VDOUExcmVXaXlWSHlzVDQ1bHJBbWtTMi1aaXJtUUhJQjQ4X0hGTFE?oc=5",
+        "source": "鉅聞天下",
+        "published_at": "2026-12-04T03:14:00+00:00"
+      },
+      {
+        "title": "諾貝爾和平獎主席未獲連任 川普發文砲轟遭政治控制 | 民視新聞網 - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WOW1sekFLRUhWS2VkY19wd3N6WFc0QVEtdFgzZTYxLXZuZ0g5dnZaMV9EX2EyRF9URTk2VGk4Ym5mdkZDRkNuUXNpLTREaWZqUDdENFlR?oc=5",
+        "source": "LINE TODAY",
+        "published_at": "2026-12-03T16:49:27+00:00"
+      },
+      {
+        "title": "賣中晶片川普硬要一半被砍25%? 黃仁勳聽證會大爆料議員批: 為錢罔顧國安| 國際 - Newtalk新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BeWlyZURfXzdkOEJWQ1l3N3cxZFlfdTNLQ0lWVWFhS3J4N2x4anBBTnFhRnhuRjJ3SFdic2l2a0dnbzdjeXl4RU56N3RzMkRtbFhwQkRXdmx3NWM?oc=5",
+        "source": "Newtalk新聞",
+        "published_at": "2026-12-04T03:36:32+00:00"
+      },
+      {
+        "title": "國台辦稱小三通非國際旅遊線 梁文傑：走國際航廈是事實 - 自由時報",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QanZaRVpwN2h3NFhjLURJaHM2VjIzTjlDY21GaDZ0SkhhSnIybUNVOEZtNTJVSldLTk4tV1hyVW44Z29USV9aY1NMQVhCaTdVZTFpdGZzbkdrc055elp1VzMtMzJ1UTE2RkHSAW9BVV95cUxORzVPVDVWdUpsd1dzMm9jOGpjTWFFemRZSGRLRnlMODBaa0c1di1scG5DZnpONnhHMFlkRkw3aFRNMUJSYTZKN3VDSFlBanNQMThlS21aVTh6c3A5dThiMmtBY1A1U2pQSWFrNElheVU?oc=5",
         "source": "自由時報",
-        "published_at": "2026-12-02T14:46:02+00:00"
+        "published_at": "2026-12-03T07:26:32+00:00"
       }
     ],
     "technology": [
       {
-        "title": "卡巴斯基揭2027年AI資安趨勢，AI代理降低網路攻擊技術門檻，vibe coding衍生企業內部供應鏈風險 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50S0xzTmtmclhsUnAzWWNNa0tzNnhaMmpkMFRqR0t4M2lLdjJVYURudXVzQ0ZNb3JJN0ZnYmlkU08xWUJiTjhXTGV3YWJGQQ?oc=5",
+        "title": "Group-IB揭2027年資安趨勢，AI攻擊與身分安全成焦點 - iThome",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZY3lDZEFKbjJPQ1NYSnN6RjJYbi1rcnhSQVpOajVFRThydGgwQ21EM2NuUGdMYTN4dWhWbnpGWGI0elNNMDhMUm1NYTRlQQ?oc=5",
         "source": "iThome",
-        "published_at": "2026-12-03T00:35:32+00:00"
+        "published_at": "2026-12-04T00:35:06+00:00"
       },
       {
-        "title": "AI風暴逆轉？從印度IT翻身到Nvidia間諜風波 全球科技版圖重新洗牌 - 美股放大鏡",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNakJabXhSZXlPaXlsUHFycThYNExScEZyZHdaVTMtdDdlY2pEQUNDdUNJQWktdm9vTnVTd3dfNUMtSXFFdDQ4YXE1SEZPaVlxcVBUbVl3REt0cC1FYTc4ZnFlZUVaM0JXSTZBNnRCdV9YT3BxRDdWV181Rm5hbjhESnV5UzlNVktIWHdrcHNJODJCVGZj?oc=5",
-        "source": "美股放大鏡",
-        "published_at": "2026-12-03T02:00:28+00:00"
+        "title": "《DJ在線》AI打AI時代來臨，IPC廠迎資安新商機- 新聞 - MoneyDJ",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUlZRQ09LdlpIc1FZbk5jZDBCWE9NODFFRUwwNElRdGZ2cm0yWE5fb2I4WVIzV2R3V0hHelZGbERvQzgxZWdGU1hZOEtmclJCcC0tX3M0VnlOQUs3MTlJTVNLbmdxUnVjWndUMGdKTG92YUZiMW5nQ3o1RlljSGFDR2VBdGJBQmppb0tFYS1BUk1pZw?oc=5",
+        "source": "MoneyDJ",
+        "published_at": "2026-12-04T04:16:00+00:00"
       },
       {
-        "title": "賽門鐵克揭2027年資安威脅趨勢，AI自主攻擊、憑證竊取與影子AI成焦點 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5IdTZjbkNWQmhlaUFvZkNORW9obmQxckFYNXQ4eHpFcjdsZU1XMi14aF9zWDNDU0ZpelVkeVBUdGREY2ZhM2pMMUttWFBaZw?oc=5",
-        "source": "iThome",
-        "published_at": "2026-12-03T00:35:32+00:00"
+        "title": "零壹(3029) 前三季 EPS 5.83 元 資安、AI 基建與 HPE 代理成為成長動能 - 理財周刊",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91S3JBSGpfVXVPOUIxVUxpREY1NjJFcnVBb2pjYWtEeDNlLWQ3VENZdXhEUndWRXNlWDdiV0g4a0lxUzBueVlmRzlGNElfTnFOVTVHaDQtMjRhNmJDS2hrYUFrR1pTcTg1SWx3X0ZxUQ?oc=5",
+        "source": "理財周刊",
+        "published_at": "2026-12-04T03:40:41+00:00"
       },
       {
-        "title": "印度IT接住企業AI專案，Nvidia卻卡在國安調查-柏宇 KD 獲利模式 - CMoney投資網誌",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWlZTSzZ0Q1lidS1hSGlwVDNGZ1JZaTVDMTFSbHo3eXFFb3JBY3c0YlFyMFpfVkQ1M1MyNHVZMzk3aXkzazBoYng2cXFNV0xFRlNlRy1qUnhvSko4aUJUb2diM05JZ2tjSl9SRktrYnRWYnI4TTlWMDB4QmdfUkJRVw?oc=5",
+        "title": "【10:44 即時新聞】零壹(3029)股價亮燈漲停，AI資安題材成盤中焦點 - CMoney投資網誌",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRWp0bmtubXdkUkJyeE1QcmxOR2JuXzRmWE1nbHRBeXQ4T2RwZXFaRTh3aUlZQWRHbHNWLWpTV2JvcENMSXQ1TUFLblRuM2xtYzl4MV9iaVJKMUdLSFE5TW1VOTAwRDA1TzlmclRHQThWLTRULUtJUjE1WWU2YUlwbkNZNXhnZVZJa3ZSUVZ3?oc=5",
         "source": "CMoney投資網誌",
-        "published_at": "2026-12-03T02:47:10+00:00"
+        "published_at": "2026-12-04T02:44:39+00:00"
       },
       {
-        "title": "韓國企業AI成效關鍵在「資安與治理」，確實完成資料整理者僅5分之1 - BigGo 財經",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uTmI0Q2pMR29xd1ZEMnoxMlJIWlBXcFlHRWtrRGtLUDZyUEZ6NUp4SDBhd056TU56ZEZZV0tNT3RFUlY3eXpYTWZxWk8wbGVqM2M0X3JoZmVGd1hfNjFnS2p1MXMtS0N1ZDk5OTJlOElQenNQd0syRkdB?oc=5",
-        "source": "BigGo 財經",
-        "published_at": "2026-12-02T23:25:00+00:00"
-      },
-      {
-        "title": "美國民主黨掌控國會後，其 AI 監管政策將走向何方？五大趨勢值得關注 - CIO Taiwan",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hcFhsOHRQOUNOS21vWUdlUXdvcGRXMWloVE5UcWVPdnVIREhiZFVfaTlldU90RS1fZHo3cWYtRnhrMnY3?oc=5",
-        "source": "CIO Taiwan",
-        "published_at": "2026-12-03T03:26:12+00:00"
-      },
-      {
-        "title": "HCL科技鎖定AI與半導體 助日企打造全球能力中心 - 商傳媒",
-        "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPbUIyN2pZSEwzZXBVUVE2WGc2OEZ5YWJJN1Y1eUtDZ0lmUFVrcUZuWk50a0lIREdFcUM5Y25BRmhkamJzU2hKLV8zbG5mNlRIbDc0UmJGMWdxXy13QVdDbW1vZmlSXzRoVW81a0xCTzlPMzVjclJua2tmcWtIcGVNZjZ2YXQweDQtVDlNLU9EcE5SRWJMdUNPV3BLd1VHMFQ4dDh5bHY3SmJrNlRlMXJzbHFGd0IxOVEtTXRHNVFETTRGTGczUk9mZmFJWWNqRE9Jdml6WWhnMFlDd0JKZ0R4cHZ0UW8wenZBSTF5Skg2SXJJSE03TG51aWFGR3hlZ1ptYlRPcTdxUkZiZ2s3ZzlWc3Y2Q0dFTi1PbmpDWHdJdDlPdm4tYlBZZTVyYWhsdE4tSjN1YmJlaTl0blEyWGE1UmZXc1RpN1NnM2JLRDFXLXVXQQ?oc=5",
+        "title": "美國八成聯邦IT預算困於老舊系統 科技業力推2027採購改革 - 商傳媒",
+        "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxOY2hHT1BpN29nZFJkT0cxMFU2TXd4WTZybE5yRkZXNXVMdFpxb1ZiME04R05xNDNycTZST2tVRmJCQkVxMDZEbnFJaUxXSk5YMkFKUllESWhvMGZBUXZTM0NLZjQ1dElFRTBwSnFSckZuQXFURXlZME43Vy1DdHpTYXhQRWVNWVhNSndfcDZSdFF3bDJFS0lOeVB1WFp1Q1E0cVJoM1NacWJxVVhJSGNkbzdBUTJhd1Y3bkc2cmNBZGQ0Qmo5cDZZLUlBZjhwRnpnYjB6czRGRWxqcV9MX3JwaXQxZDJaemdWVkpaYXpla2Nqd1ZOODFJb29UaG1XcTJFZnV5RkNhaHNoLVJOUE9IbW5ELTItbVdFejM4VGRKWDNVQjM4WWw3N2R1UW53TkxOeVR2UkIxbVVBTkVtb1p2RWx4NWFYVVFyWUg2ZEVKeVZzNjJSUFkxTHhCUzYwcnI4Ym9uc1JOcFBoOUpXSy1EUG5XMWtiVllKVWVJTWhuMUswdDFYOEptV01DMENTVzNW?oc=5",
         "source": "商傳媒",
-        "published_at": "2026-12-02T10:43:59+00:00"
+        "published_at": "2026-12-04T05:38:17+00:00"
       },
       {
-        "title": "宏正主打「智慧中控專家」定位 看好資安與AI機櫃為業績加溫！ - 鏡週刊Mirror Media",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBicUMwN0x4QmtRRnR3UXFuWmZOdU5QTWU3eVN5VDFwWGFzV1RBT3JoNkYtNTZCQUl1dGhuc3FlSmdkdmNsMFNGOFpITzlkcHlwMnY1Mmc2U3lsM19wWDNRWFhRTWJFdw?oc=5",
-        "source": "鏡週刊Mirror Media",
-        "published_at": "2026-12-02T11:43:00+00:00"
+        "title": "WatchGuard揭2027年資安趨勢，駭客恐劫持AI代理發動攻擊 - iThome",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiZ25ES3Y2cm1MUU1TR0FscUszd2FnY3BhanluZngxLVpiTnFuMTZ1dlEyUkdEWGE5ZFZEY2huV2ZmQV9SSGk1OERpa3JnQQ?oc=5",
+        "source": "iThome",
+        "published_at": "2026-12-04T00:34:30+00:00"
+      },
+      {
+        "title": "八大科技巨頭力挺量子密碼 中華資安、安碁資訊等多檔噴漲停 - TVBS",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02QTVPNnZtTGFQT3FqRFhMbm5IR3cxV0tWbDFqb3BtNmZQSWlOSFFRNFFEcVhUWG9scjB6d0FWUVBzc0lveDhXdlVsd0pNZ0U?oc=5",
+        "source": "TVBS",
+        "published_at": "2026-12-04T01:19:00+00:00"
+      },
+      {
+        "title": "逸盈科技推出 Arcfra 企業雲租購服務 - 網管人",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pcE9lS0VfSzdlT3ljRTIzTjJ4YWZZbDBNT0hGN3hFZldqWWgxWndwb1kydVl6bjJGb0dtdTdoQkU0aF9zSm8yVQ?oc=5",
+        "source": "網管人",
+        "published_at": "2026-12-03T10:01:04+00:00"
       }
     ],
     "finance": [
       {
-        "title": "全球經濟指標 - 鉅亨網",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MWDczb0VIbE5YVlR6aDRlcDBqNlhFWUNZVndjczlpX2xNUmt3WTVsQXhEbmFEUGVGVUR4YjNLUTdlUUl4a3ZmTnNRWk1hSjFf?oc=5",
-        "source": "鉅亨網",
-        "published_at": "2026-12-02T19:31:43+00:00"
+        "title": "LTN經濟通》東協最大經濟體 選錯總統致股市瀕崩壞 - 自由財經",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yR2ozQUpjc0thb2hLdi0xR19OSVdENmdFZlRlOUEwNVExSkxGdEN6WTFDRDI3NzExTlVGdnJRTE10VThFZVFwZ3otNGE5ZUVjQ1NDT3E1SGJlNzZqQldz0gFkQVVfeXFMTzdIYmlxcHZ1bnhkMl9tSUxWM2p5ZFBKZnRULXNfN2xtdTZjTVYwOXhQV1Nzamlwbmx3UnRKR0lDWFlOckNydEVXdTRZY1ZVNXU5YV9SSkhWSVRIWlJqT1ZTZXU5ag?oc=5",
+        "source": "自由財經",
+        "published_at": "2026-12-03T23:00:00+00:00"
       },
       {
-        "title": "股市：全球股市上漲，但美股期貨回落 - 德意志銀行 - www.tmgm.com",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZUpFZXU1YkRRSVh1cm9KVGM3Yk1NbzZpUjBhODRMWVZ5SktkRTNoejU5VmJMaHg0bGRNNHk2VU9BMW5rdlh6TE5pU3lyS20wYzFwUUp6bjNPMkpTR2ZDTG4zMnlEZExGcjE5NTloNnZrSllwQ09Sb1FNYVVJcWlhNlNPNzJzWlkxV0hVRkZfWUtfX3RYVGpfYW1PLURBRTY2Y25IM3NxY091OGk5Q0t2N2plcWdqbUJkSTc1MWg5NFVPVWkyT0FkUzJKbWlNakZq?oc=5",
-        "source": "www.tmgm.com",
-        "published_at": "2026-12-02T22:35:29+00:00"
+        "title": "財經新聞週報｜本週台灣、世界財經新聞整理！重大新聞事件懶人包！ - StockFeel 股感",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRW9mY3VBYVNzMFRMYUU2aXdzRkF3QmJweEx6SEQ4d1VUbTVTRVhuM3JJZW5sT1A4bC1qcDdRRms1ci1qc181VDFxNnZGWEhUNkh0bVBXX0N3UUFHLWg4Y3dTWktBcVJFeUhBZ0pUTS1xNmNkdThVaHdZTHlBSVpGdGZrOGRXUnBIYmRYNWZ1bFFzYkwxcEYzanpXNkZHNTF6OGFnOEdJQmRxODYzT3IyS3dzRmJTTDN5bFNxX0o3ZHhiSEJ3VmlrSFhUUTZjeTh3OEhtcmRNQQ?oc=5",
+        "source": "StockFeel 股感",
+        "published_at": "2026-12-04T03:37:20+00:00"
       },
       {
-        "title": "台股選前一週跌7,641點，陸資假扮外資介選？周玉蔻追問，李鎮宇：台韓日股市同跌，數據難證實 - 放言Fount Media",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YTFozRDMzTmtzc1FULU1kMUpCUjZnSGVXZlp0RlpvUmI1QkxHREo0ay1WRmtobVo4ZWdPRUxzY2NoQVJwc2hiZUVhQy0yZ3VoVlE?oc=5",
-        "source": "放言Fount Media",
-        "published_at": "2026-12-03T04:21:03+00:00"
+        "title": "【百達投顧】2027 全球市場展望-報告內容-基金 - MoneyDJ",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWmQyYlZ1OFpZNUQ3SmZ6V09yTTB0LTFsbkx4b1FpZnJLeGJRWUJBWllZelpycUQyVEZxR19uT3RmVGFoY1pDWUtzNDlxcmJRajNUVkl5TXlabWRjczZMcjFxc0k0bkNYZGdjVzNpNm5RWVlvR29GTTVCQktJV1RYaTRaWm9nVW5lcmVWRGoxby0?oc=5",
+        "source": "MoneyDJ",
+        "published_at": "2026-12-04T00:17:00+00:00"
       },
       {
-        "title": "期貨商論壇／匯率期 避險優選 - udn",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qYTNTb2I0UVJhMmdjRlZ0R0ZNSnNTUVVNWFFPb3ZYd0dXTFg5emtJeFBmYzhTMkhITWtJZmhVT1A3NnVUY0xFY2gtS2VkMVR40gFWQVVfeXFMTXRpQjJSZEc4c0V0SHlFYTNNWDdUeG9zQmR0NHhjRG9melV6VzNtXzJHNU8yaTJPc0l6WDdhYXZnNmhmZGFGQ1l2V3RoWVJHcUF0UEh2S1E?oc=5",
-        "source": "udn",
-        "published_at": "2026-12-02T17:57:39+00:00"
+        "title": "利率將創31年高？傳日銀將研議在12月追加升息 - 台視全球資訊網",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR0pBWENjMnVDYnhsX29TSmRWVnpMVU5oUVBRQU9Ibk44QXVuVVlHbjRhRzZfS0RCTjVWenNpWHlVb0VTRVVhS3JMbXFFSU1OZDRQTHg1aEl0SWQxd1ltdHlDV3A5d01OVWJBNDliOE1XZHV4dkJsSFJ2WFVNNjZNM1NIWmdvMEVqc2FHVnNQQVZfTmFScVgxX2t4U3g?oc=5",
+        "source": "台視全球資訊網",
+        "published_at": "2026-12-04T00:17:59+00:00"
       },
       {
-        "title": "2027富邦財經論壇：股市掌握AI成長 債市因應通膨與殖利率波動 - Yahoo新聞",
-        "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPb3NrTkp1OXJYYXNkcUtVVlIySm1fTXVxZHFGVDUtZ0hnVE9YX3dOWVQ5bkJsbGEyX1RYeGhnR09YRGFGU0dmSVpmMGRrLVNOYWdWUHJ6Y0loY0V2Si0tTndjcndlWWdReXhpcDIyZ1lYM2JCMzJIb3hKZzlsMUd4WmlWdGZoV3AtaXgyQjZmcVVzQUFxbjFtTFhHMk1tNVZITFpvVmpaUThVMkJUWmhvOWhSLWhUeTN5OWlyWlVyRUQyaVFIbTJ4MUpMMDFXN084V1lHLUd5YlNKOEhnM3VSWjVJbW00NmJhSGlRREZyQVBQUFRMWWFNRC1pUkpOb3kxdGptel9Lckx3WERiV3I1Q0JwRzBxS1NUT1NDcWR5b3p0ZFMyV1FaWXl1TXE2X1kxdm1yenV0anNiUjBCdG9UTUhRMUk2bGh0bHA0NzFRUmZNMFFzenFFbmlScWpHYzFPQXN3UFVXMkJmeGNVWnd5TW9kUkpYbGEzbi1HV1J3?oc=5",
-        "source": "Yahoo新聞",
-        "published_at": "2026-12-02T17:34:49+00:00"
+        "title": "讀懂巴菲特，就讀懂了今天的美國| 美股 - 鉅亨號",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xTG5fWGtDanhYTjhodHd0dXRnTUdTeHpmNng0VDVaTUI5RGRSUG53UDRwM0tsU3RKN1ZLTnJjMDJIN2dPQ3NpWA?oc=5",
+        "source": "鉅亨號",
+        "published_at": "2026-12-04T00:58:30+00:00"
       },
       {
-        "title": "明年面臨地緣政治3大經濟關鍵變數　股市掌握AI成長脈動 - ETtoday財經雲",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PZHVtbVRIckJQZmhESHV3UUFXZTNFN09Db1FqeFNHZUJmWHVURHFrcDNhc0lHMzViQ0p4ZllEdHJxSnBjOU00bUdnTk5WZzU5X0HSAVBBVV95cUxPdGg4TTJOaTI0cFlkTkdrV3JJX0NiVkxCcG9valFyTzhNWVpBYXExUzZnYjlsTTBRSHZxYW5xU21RNVZMdi1YbU8tMUdZaHlXQg?oc=5",
-        "source": "ETtoday財經雲",
-        "published_at": "2026-12-02T06:30:00+00:00"
+        "title": "「賭場已變得非常誘人」！巴菲特在股市關鍵時刻離世，最後專訪留下的智慧與警語| 金牛幫幫忙| 財經 - 風傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxdXAyQkJmUloyM015Q2pod0NpcDZ4UENXSkRZLUJsVEZzMnVKNjFwVmFiZG9NU1hIT2pISUV4UVpyMUZuVmN6dzZXNFVWUQ?oc=5",
+        "source": "風傳媒",
+        "published_at": "2026-12-04T02:30:00+00:00"
       },
       {
-        "title": "富邦金控看明年經濟「溫和擴張」 地緣政治、央行政策、AI投資成3大變數 - 財訊",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzUXY1WXhrRk1Ybkt6OTkyaW5kb0dzWWluUmowX1ViMDJSb0hodFZ1VHBrRk1tQjNpR0FGWXBaa0QxZEl2X1RyR1YyZk5wNnhmcFFpcmpYeHR3dFJRRjNncFdFMDN3U1N4X25CcF9lLW1FdGpXS1JSTWFNZw?oc=5",
-        "source": "財訊",
-        "published_at": "2026-12-02T09:15:44+00:00"
+        "title": "《金融》美國經濟強勁美元全面走強- 國際 - 旺得富理財網",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OaW5kX21FMlRPbWFpTi1BVmlhQlF5OXRmcjN1ZzRrY2ZUTk5KSTRQZkhDTXoyd0lGaWN3SVJHVmlKTTRqWHF6ZHRPa3ZMM1g4U1R2MzZTcEFxTHljLWtURTlxWUNuY1F1YlE?oc=5",
+        "source": "旺得富理財網",
+        "published_at": "2026-12-04T02:38:48+00:00"
       },
       {
-        "title": "全球經濟估成長3.4%，AI資本支出能否撐住股市評價？-Momentum 動能沈沈 - CMoney投資網誌",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVEdJaDQyS2VnT29GWEswUUkyTzdsS1NnSHpIZ25NQXJWMnZaT1lYZGJlTkJ4eE9sbHVJTk1waHBGOVhMazdBSnJhby1sVEMyQWFfUHltVTNzczRwTTEwQ2NkSWJvUnBQbXpTUEQ5UWQxdDVnV2dhQmJrd0N2bzRyVjViUQ?oc=5",
-        "source": "CMoney投資網誌",
-        "published_at": "2026-12-02T04:54:54+00:00"
+        "title": "王赫：中共強推類「平準基金」 A股將更糟 - 大紀元",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52MmhfMjRqYVI0SXNja21JNDdvNWgydlBoV2xLdDZQcTlFRGZjOWkwY2ZBQ2thUU90TE1SVHZXS1Y5NDBxNWZxQ05jUEM1U0hGVE5vaEZ5WGlmclJnMWVCZENhQnFBUdIBZkFVX3lxTE52MmhfMjRqYVI0SXNja21JNDdvNWgydlBoV2xLdDZQcTlFRGZjOWkwY2ZBQ2thUU90TE1SVHZXS1Y5NDBxNWZxQ05jUEM1U0hGVE5vaEZ5WGlmclJnMWVCZENhQnFBUQ?oc=5",
+        "source": "大紀元",
+        "published_at": "2026-12-03T20:04:00+00:00"
       }
     ],
     "stormnews": [],
-    "space": [
-      {
-        "title": "器官晶片送上國際太空站 科學家藉微重力環境加速人體衰老研究 - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOSXRRNGM3alN6cENhcVNadHdZdHkwZVB2RHd4ZzB0WHplU2paa05ucGViTEJlTEhsX3NSMThxUmI2ZE1kTFpsekRvbWMxTTcxN0Q4NDkyTUE0bUdVOUtMNlI5VDk3eHNnRzQ0OHVYbXpzaFJpaHNaclYwdC1wdVpMN0xQNUZaQlBzc1ZYM0lVcUVHUFRnQno5T1VYc0tNaWpqY1FoaXdlR2RhOU5vOHJMdXRjVE43QmppdkdmLVI4Q1JSTDFHdHZyOXdlUDVsMFBqS05EcndoOUtZbnRLcGtINUpVUWFXd2hKNlRiOGx4OHN6dFpsUEFFUzZTNkxQY0xZNkJta3Z2d0MtM1VqelFKYWd3YU5lUFRfZjV3TU54WjlMUzk3V1FOMUtVSjh3V0tGS3FtODR6M1lxSEktNUtPeXVGVlhkNkJKdjcyRFZhVlFhcXRJNkw2eE9pZWxRVXRJa2s2SkNYTVhheXJoNE5UWmtuSzlTbk5JZGlSZTBUOW5OeVdtU3Q0T2sxUHJQaEpDRHI5R0dyNGs?oc=5",
-        "source": "LIFE 生活網",
-        "published_at": "2026-12-02T11:35:52+00:00"
-      }
-    ]
+    "space": []
   },
   "quakes": {
-    "count": 76,
+    "count": 96,
     "points": [
       {
-        "lat": 32.4991,
-        "lon": 130.6009,
-        "mag": 4.4,
+        "lat": 32.874,
+        "lon": -116.22366,
+        "mag": 2.82,
         "kind": "quake",
-        "title": "0 km SSE of Honmachi, Japan"
+        "title": "27 km NW of Ocotillo, CA"
       },
       {
-        "lat": 54.994,
-        "lon": -158.656,
-        "mag": 2.8,
-        "kind": "quake",
-        "title": "106 km SSE of Perryville, Alaska"
-      },
-      {
-        "lat": -35.7254,
-        "lon": -102.7044,
-        "mag": 5.6,
-        "kind": "quake",
-        "title": "southeast of Easter Island"
-      },
-      {
-        "lat": 52.3827,
-        "lon": -173.2346,
+        "lat": 59.579,
+        "lon": -150.945,
         "mag": 2.5,
         "kind": "quake",
-        "title": "69 km ENE of Atka, Alaska"
+        "title": "15 km E of Halibut Cove, Alaska"
       },
       {
-        "lat": 17.3124,
-        "lon": -63.1245,
-        "mag": 4.3,
-        "kind": "quake",
-        "title": "23 km SW of Oranjestad, Bonaire, Saint Eustatius and Saba "
-      },
-      {
-        "lat": -20.6352,
-        "lon": 149.3496,
-        "mag": 4.9,
-        "kind": "quake",
-        "title": "48 km NNE of Eimeo, Australia"
-      },
-      {
-        "lat": 60.644,
-        "lon": -151.504,
-        "mag": 2.6,
-        "kind": "quake",
-        "title": "10 km WNW of Salamatof, Alaska"
-      },
-      {
-        "lat": 14.708,
-        "lon": -92.6549,
-        "mag": 4.4,
-        "kind": "quake",
-        "title": "25 km W of Puerto Madero, Mexico"
-      },
-      {
-        "lat": 60.118,
-        "lon": -140.833,
+        "lat": 56.197,
+        "lon": -156.809,
         "mag": 2.7,
         "kind": "quake",
-        "title": "88 km NW of Yakutat, Alaska"
+        "title": "99 km E of Chignik, Alaska"
       },
       {
-        "lat": 51.6077,
-        "lon": -175.1327,
-        "mag": 3.7,
-        "kind": "quake",
-        "title": "91 km SW of Atka, Alaska"
-      },
-      {
-        "lat": -32.9918,
-        "lon": -179.7805,
-        "mag": 4.5,
-        "kind": "quake",
-        "title": "south of the Kermadec Islands"
-      },
-      {
-        "lat": 32.3703,
-        "lon": -101.7323,
-        "mag": 2.5,
-        "kind": "quake",
-        "title": "17 km S of Ackerly, Texas"
-      },
-      {
-        "lat": 51.5199,
-        "lon": -179.9962,
-        "mag": 4.1,
-        "kind": "quake",
-        "title": "235 km W of Adak, Alaska"
-      },
-      {
-        "lat": 51.4325,
-        "lon": -179.9829,
-        "mag": 3,
-        "kind": "quake",
-        "title": "236 km WSW of Adak, Alaska"
-      },
-      {
-        "lat": 51.4833,
-        "lon": -179.9939,
-        "mag": 3.2,
-        "kind": "quake",
-        "title": "236 km WSW of Adak, Alaska"
-      },
-      {
-        "lat": 51.4456,
-        "lon": -179.9988,
-        "mag": 4.9,
-        "kind": "quake",
-        "title": "237 km WSW of Adak, Alaska"
-      },
-      {
-        "lat": 51.7715,
-        "lon": 176.9451,
-        "mag": 3.2,
-        "kind": "quake",
-        "title": "282 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 2.9808,
-        "lon": 126.8108,
+        "lat": 52.7821,
+        "lon": -166.6302,
         "mag": 5.4,
         "kind": "quake",
-        "title": "192 km NW of Tobelo, Indonesia"
+        "title": "121 km S of Unalaska, Alaska"
       },
       {
-        "lat": 51.888,
-        "lon": 176.925,
-        "mag": 3.6,
-        "kind": "quake",
-        "title": "276 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.728,
-        "lon": 176.966,
-        "mag": 3.8,
-        "kind": "quake",
-        "title": "286 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.862,
-        "lon": 177.206,
-        "mag": 3.5,
-        "kind": "quake",
-        "title": "294 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 63.274,
-        "lon": -151.43,
+        "lat": 57.025,
+        "lon": -154.186,
         "mag": 2.6,
         "kind": "quake",
-        "title": "33 km SSE of Denali National Park, Alaska"
+        "title": "8 km N of Akhiok, Alaska"
       },
       {
-        "lat": -22.7181,
-        "lon": -175.6087,
-        "mag": 5.1,
+        "lat": -15.4047,
+        "lon": -172.8242,
+        "mag": 4.8,
         "kind": "quake",
-        "title": "166 km SSW of ‘Ohonua, Tonga"
+        "title": "120 km ENE of Hihifo, Tonga"
       },
       {
-        "lat": 58.35,
-        "lon": -151.126,
-        "mag": 2.5,
-        "kind": "quake",
-        "title": "93 km ENE of Ouzinkie, Alaska"
-      },
-      {
-        "lat": 57.962,
-        "lon": -154.415,
-        "mag": 2.7,
-        "kind": "quake",
-        "title": "43 km N of Karluk, Alaska"
-      },
-      {
-        "lat": 51.793,
-        "lon": 177.009,
-        "mag": 3.5,
-        "kind": "quake",
-        "title": "285 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": -32.2998,
-        "lon": -13.9397,
-        "mag": 5.1,
-        "kind": "quake",
-        "title": "southern Mid-Atlantic Ridge"
-      },
-      {
-        "lat": 51.755,
-        "lon": 176.942,
-        "mag": 3.6,
-        "kind": "quake",
-        "title": "283 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 8.6766,
-        "lon": -77.7057,
-        "mag": 5,
-        "kind": "quake",
-        "title": "30 km S of Mulatupo, Panama"
-      },
-      {
-        "lat": 51.904,
-        "lon": 177.353,
-        "mag": 3.4,
-        "kind": "quake",
-        "title": "Rat Islands, Aleutian Islands, Alaska"
-      },
-      {
-        "lat": -36.3028,
-        "lon": -97.5884,
-        "mag": 5.1,
-        "kind": "quake",
-        "title": "West Chile Rise"
-      },
-      {
-        "lat": 51.685,
-        "lon": 177,
-        "mag": 3.5,
-        "kind": "quake",
-        "title": "290 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 36.8021659851074,
-        "lon": -122.086334228516,
-        "mag": 2.48,
-        "kind": "quake",
-        "title": "20 km SSW of Santa Cruz, CA"
-      },
-      {
-        "lat": 28.78,
-        "lon": -99.042,
-        "mag": 2.5,
-        "kind": "quake",
-        "title": "13 km SSE of Pearsall, Texas"
-      },
-      {
-        "lat": 51.671,
-        "lon": 176.5,
-        "mag": 4,
-        "kind": "quake",
-        "title": "261 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.285,
-        "lon": -178.449,
-        "mag": 2.6,
-        "kind": "quake",
-        "title": "141 km WSW of Adak, Alaska"
-      },
-      {
-        "lat": 38.7831649780273,
-        "lon": -122.754997253418,
-        "mag": 2.47,
-        "kind": "quake",
-        "title": "1 km N of The Geysers, CA"
-      },
-      {
-        "lat": 51.905,
-        "lon": 176.898,
-        "mag": 3.5,
-        "kind": "quake",
-        "title": "273 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 2.9102,
-        "lon": 127.0155,
-        "mag": 5.2,
-        "kind": "quake",
-        "title": "171 km NW of Tobelo, Indonesia"
-      },
-      {
-        "lat": 51.887,
-        "lon": 177.072,
-        "mag": 3.4,
-        "kind": "quake",
-        "title": "285 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 62.367,
-        "lon": -148.29,
-        "mag": 4.6,
-        "kind": "quake",
-        "title": "64 km N of Chickaloon, Alaska"
-      },
-      {
-        "lat": 51.882,
-        "lon": 176.73,
-        "mag": 3.7,
-        "kind": "quake",
-        "title": "264 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 61.539,
-        "lon": -151.925,
-        "mag": 2.5,
-        "kind": "quake",
-        "title": "57 km SSW of Skwentna, Alaska"
-      },
-      {
-        "lat": 51.8,
-        "lon": 177.001,
-        "mag": 3.9,
-        "kind": "quake",
-        "title": "284 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 56.043,
-        "lon": -149.968,
-        "mag": 3.3,
-        "kind": "quake",
-        "title": "224 km SE of Chiniak, Alaska"
-      },
-      {
-        "lat": -0.6007,
-        "lon": 99.9295,
-        "mag": 5,
-        "kind": "quake",
-        "title": "21 km W of Pariaman, Indonesia"
-      },
-      {
-        "lat": 59.835,
-        "lon": -152.961,
-        "mag": 3.2,
-        "kind": "quake",
-        "title": "63 km W of Anchor Point, Alaska"
-      },
-      {
-        "lat": 51.821,
-        "lon": 177.325,
-        "mag": 2.9,
-        "kind": "quake",
-        "title": "Rat Islands, Aleutian Islands, Alaska"
-      },
-      {
-        "lat": 19.066,
-        "lon": -155.4405,
-        "mag": 2.72,
-        "kind": "quake",
-        "title": "14 km E of Naalehu, Hawaii"
-      },
-      {
-        "lat": 50.3578,
-        "lon": 156.4191,
-        "mag": 5.2,
-        "kind": "quake",
-        "title": "40 km SSE of Severo-Kuril’sk, Russia"
-      },
-      {
-        "lat": 44.9641,
-        "lon": 141.5482,
-        "mag": 4.1,
-        "kind": "quake",
-        "title": "17 km WNW of Teshio, Japan"
-      },
-      {
-        "lat": 52.389,
-        "lon": -173.237,
-        "mag": 2.7,
-        "kind": "quake",
-        "title": "69 km ENE of Atka, Alaska"
-      },
-      {
-        "lat": 1.2493,
-        "lon": 126.7949,
-        "mag": 4.5,
-        "kind": "quake",
-        "title": "82 km NW of Ternate, Indonesia"
-      },
-      {
-        "lat": 51.659,
-        "lon": 176.741,
-        "mag": 4,
-        "kind": "quake",
-        "title": "276 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 36.6745,
-        "lon": 141.5853,
-        "mag": 4.4,
-        "kind": "quake",
-        "title": "75 km SE of Iwaki, Japan"
-      },
-      {
-        "lat": 45.3331,
-        "lon": 150.7488,
-        "mag": 5.1,
-        "kind": "quake",
-        "title": "225 km E of Kuril’sk, Russia"
-      },
-      {
-        "lat": 52.338,
-        "lon": -173.195,
+        "lat": 54.389,
+        "lon": -165.5183,
         "mag": 2.8,
         "kind": "quake",
-        "title": "70 km ENE of Atka, Alaska"
+        "title": "32 km NNE of Akutan, Alaska"
       },
       {
-        "lat": 52.363,
-        "lon": -173.178,
-        "mag": 3.2,
+        "lat": 15.2264,
+        "lon": -92.5331,
+        "mag": 4.4,
         "kind": "quake",
-        "title": "72 km ENE of Atka, Alaska"
+        "title": "4 km ENE of Villa Comaltitlán, Mexico"
       },
       {
-        "lat": 51.559,
-        "lon": 176.941,
-        "mag": 3.4,
+        "lat": 60.544,
+        "lon": -151.647,
+        "mag": 2.7,
         "kind": "quake",
-        "title": "293 km ESE of Attu Station, Alaska"
+        "title": "19 km WSW of Salamatof, Alaska"
       },
       {
-        "lat": 41.5675,
-        "lon": -109.885166666667,
-        "mag": 3.24,
-        "kind": "quake",
-        "title": "3 km NW of Little America, Wyoming"
-      },
-      {
-        "lat": 51.718,
-        "lon": 177.135,
-        "mag": 3.6,
-        "kind": "quake",
-        "title": "297 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 18.6953333333333,
-        "lon": -67.2988333333333,
-        "mag": 3.01,
-        "kind": "quake",
-        "title": "30 km NW of San Antonio, Puerto Rico"
-      },
-      {
-        "lat": 51.654,
-        "lon": 176.895,
-        "mag": 3.6,
-        "kind": "quake",
-        "title": "285 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.635,
-        "lon": 176.748,
+        "lat": 51.0019,
+        "lon": 179.7762,
         "mag": 4.2,
         "kind": "quake",
-        "title": "278 km ESE of Attu Station, Alaska"
+        "title": "267 km WSW of Adak, Alaska"
       },
       {
-        "lat": 51.657,
-        "lon": 176.584,
-        "mag": 3.8,
+        "lat": 37.0577,
+        "lon": 30.8866,
+        "mag": 4.1,
+        "kind": "quake",
+        "title": "20 km NNW of Kumköy, Turkey"
+      },
+      {
+        "lat": 31.962,
+        "lon": -103.351,
+        "mag": 2.8,
+        "kind": "quake",
+        "title": "22 km SW of Jal, New Mexico"
+      },
+      {
+        "lat": 51.9017,
+        "lon": 177.5306,
+        "mag": 3.4,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.768,
+        "lon": 176.45,
+        "mag": 4.3,
+        "kind": "quake",
+        "title": "252 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.363,
+        "lon": -176.086,
+        "mag": 2.5,
+        "kind": "quake",
+        "title": "68 km SSE of Adak, Alaska"
+      },
+      {
+        "lat": 51.37,
+        "lon": -176.139,
+        "mag": 2.7,
+        "kind": "quake",
+        "title": "65 km SSE of Adak, Alaska"
+      },
+      {
+        "lat": -17.1846,
+        "lon": -177.3904,
+        "mag": 4.3,
+        "kind": "quake",
+        "title": "Fiji region"
+      },
+      {
+        "lat": 51.6419,
+        "lon": 176.5759,
+        "mag": 4,
         "kind": "quake",
         "title": "267 km ESE of Attu Station, Alaska"
       },
       {
-        "lat": 52.215,
-        "lon": -173.163,
-        "mag": 2.8,
-        "kind": "quake",
-        "title": "70 km E of Atka, Alaska"
-      },
-      {
-        "lat": 51.684,
-        "lon": 176.996,
-        "mag": 3.6,
-        "kind": "quake",
-        "title": "290 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 18.707,
-        "lon": -67.279,
-        "mag": 2.83,
-        "kind": "quake",
-        "title": "30 km NW of San Antonio, Puerto Rico"
-      },
-      {
-        "lat": -19.1801,
-        "lon": 168.9661,
-        "mag": 4.6,
-        "kind": "quake",
-        "title": "51 km NW of Isangel, Vanuatu"
-      },
-      {
-        "lat": 51.652,
-        "lon": 176.857,
-        "mag": 3.7,
-        "kind": "quake",
-        "title": "283 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.002,
-        "lon": 179.8287,
-        "mag": 4.5,
+        "lat": 51.1806,
+        "lon": 179.7157,
+        "mag": 2.9,
         "kind": "quake",
         "title": "264 km WSW of Adak, Alaska"
       },
       {
-        "lat": 51.683,
-        "lon": 176.946,
+        "lat": 51.4623,
+        "lon": 177.0708,
         "mag": 3.3,
-        "kind": "quake",
-        "title": "287 km ESE of Attu Station, Alaska"
-      },
-      {
-        "lat": 51.0404,
-        "lon": 179.8062,
-        "mag": 5.1,
-        "kind": "quake",
-        "title": "264 km WSW of Adak, Alaska"
-      },
-      {
-        "lat": 51.947,
-        "lon": 177.355,
-        "mag": 3.1,
         "kind": "quake",
         "title": "Rat Islands, Aleutian Islands, Alaska"
       },
       {
-        "lat": -18.8952,
-        "lon": 169.3106,
-        "mag": 5.3,
+        "lat": 31.962,
+        "lon": -103.347,
+        "mag": 3,
         "kind": "quake",
-        "title": "71 km N of Isangel, Vanuatu"
+        "title": "22 km SW of Jal, New Mexico"
       },
       {
-        "lat": 61.414,
-        "lon": -150.122,
+        "lat": 51.6909,
+        "lon": 176.7539,
+        "mag": 4.9,
+        "kind": "quake",
+        "title": "275 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.344,
+        "lon": -177.175,
+        "mag": 2.5,
+        "kind": "quake",
+        "title": "69 km SSW of Adak, Alaska"
+      },
+      {
+        "lat": 31.9545,
+        "lon": -103.2961,
+        "mag": 2.6,
+        "kind": "quake",
+        "title": "20 km SSW of Jal, New Mexico"
+      },
+      {
+        "lat": 32.8745,
+        "lon": -116.22583,
+        "mag": 3.37,
+        "kind": "quake",
+        "title": "27 km NW of Ocotillo, CA"
+      },
+      {
+        "lat": 32.874,
+        "lon": -116.22717,
+        "mag": 2.81,
+        "kind": "quake",
+        "title": "27 km NW of Ocotillo, CA"
+      },
+      {
+        "lat": 51.511,
+        "lon": -179.974,
+        "mag": 2.9,
+        "kind": "quake",
+        "title": "234 km W of Adak, Alaska"
+      },
+      {
+        "lat": 32.87417,
+        "lon": -116.22433,
+        "mag": 2.62,
+        "kind": "quake",
+        "title": "27 km NW of Ocotillo, CA"
+      },
+      {
+        "lat": 33.859,
+        "lon": -118.48483,
+        "mag": 2.56,
+        "kind": "quake",
+        "title": "7 km WSW of Manhattan Beach, CA"
+      },
+      {
+        "lat": 32.877,
+        "lon": -116.225,
+        "mag": 3.77,
+        "kind": "quake",
+        "title": "27 km NW of Ocotillo, CA"
+      },
+      {
+        "lat": 51.486,
+        "lon": -179.979,
+        "mag": 3,
+        "kind": "quake",
+        "title": "235 km WSW of Adak, Alaska"
+      },
+      {
+        "lat": 51.067,
+        "lon": 179.798,
+        "mag": 3.1,
+        "kind": "quake",
+        "title": "263 km WSW of Adak, Alaska"
+      },
+      {
+        "lat": 53.797,
+        "lon": -164.128,
+        "mag": 3.9,
+        "kind": "quake",
+        "title": "114 km ESE of Akutan, Alaska"
+      },
+      {
+        "lat": 33.84967,
+        "lon": -118.47667,
+        "mag": 4.01,
+        "kind": "quake",
+        "title": "7 km WSW of Manhattan Beach, CA"
+      },
+      {
+        "lat": 36.5861663818359,
+        "lon": -121.217330932617,
+        "mag": 2.52,
+        "kind": "quake",
+        "title": "9 km NW of Pinnacles, CA"
+      },
+      {
+        "lat": 51.849,
+        "lon": 177.099,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "288 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 53.757,
+        "lon": -163.847,
+        "mag": 2.8,
+        "kind": "quake",
+        "title": "125 km SSW of False Pass, Alaska"
+      },
+      {
+        "lat": 58.979,
+        "lon": -152.353,
+        "mag": 2.5,
+        "kind": "quake",
+        "title": "48 km SSW of Nanwalek, Alaska"
+      },
+      {
+        "lat": 51.486,
+        "lon": -179.961,
+        "mag": 3.1,
+        "kind": "quake",
+        "title": "234 km WSW of Adak, Alaska"
+      },
+      {
+        "lat": -8.4302,
+        "lon": 158.9999,
+        "mag": 4.7,
+        "kind": "quake",
+        "title": "72 km WSW of Buala, Solomon Islands"
+      },
+      {
+        "lat": 51.528,
+        "lon": -175.837,
+        "mag": 2.6,
+        "kind": "quake",
+        "title": "67 km SE of Adak, Alaska"
+      },
+      {
+        "lat": 52.007,
+        "lon": 177.471,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 53.803,
+        "lon": -163.947,
+        "mag": 3.1,
+        "kind": "quake",
+        "title": "122 km SSW of False Pass, Alaska"
+      },
+      {
+        "lat": 53.398,
+        "lon": -167.357,
+        "mag": 2.8,
+        "kind": "quake",
+        "title": "75 km SW of Unalaska, Alaska"
+      },
+      {
+        "lat": 51.741,
+        "lon": 176.601,
+        "mag": 3.9,
+        "kind": "quake",
+        "title": "263 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 53.795,
+        "lon": -163.877,
+        "mag": 2.9,
+        "kind": "quake",
+        "title": "121 km SSW of False Pass, Alaska"
+      },
+      {
+        "lat": 7.4212,
+        "lon": -80.5021,
+        "mag": 5,
+        "kind": "quake",
+        "title": "7 km WNW of Tonosí, Panama"
+      },
+      {
+        "lat": 52.826,
+        "lon": -167.312,
+        "mag": 2.6,
+        "kind": "quake",
+        "title": "105 km E of Nikolski, Alaska"
+      },
+      {
+        "lat": 35.2981,
+        "lon": 99.4024,
+        "mag": 4.2,
+        "kind": "quake",
+        "title": "196 km NW of Oula Xiuma, China"
+      },
+      {
+        "lat": 37.3958320617676,
+        "lon": -121.355499267578,
+        "mag": 2.54,
+        "kind": "quake",
+        "title": "22 km WSW of Patterson, CA"
+      },
+      {
+        "lat": -17.2074,
+        "lon": -171.0645,
+        "mag": 4.9,
+        "kind": "quake",
+        "title": "Tonga region"
+      },
+      {
+        "lat": -24.4537,
+        "lon": -179.8011,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "south of the Fiji Islands"
+      },
+      {
+        "lat": 51.637,
+        "lon": 176.807,
+        "mag": 3.4,
+        "kind": "quake",
+        "title": "281 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 50.13,
+        "lon": 176.918,
+        "mag": 4.2,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 56.794,
+        "lon": -156.166,
+        "mag": 2.6,
+        "kind": "quake",
+        "title": "109 km SE of Ugashik, Alaska"
+      },
+      {
+        "lat": 18.6906666666667,
+        "lon": -66.7345,
+        "mag": 2.97,
+        "kind": "quake",
+        "title": "23 km NNE of Carrizales, Puerto Rico"
+      },
+      {
+        "lat": 40.3288345336914,
+        "lon": -124.841331481934,
+        "mag": 3.47,
+        "kind": "quake",
+        "title": "47 km W of Petrolia, CA"
+      },
+      {
+        "lat": 51.693,
+        "lon": 177.162,
+        "mag": 3.6,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.523,
+        "lon": 179.89,
+        "mag": 3,
+        "kind": "quake",
+        "title": "243 km W of Adak, Alaska"
+      },
+      {
+        "lat": 40.3293342590332,
+        "lon": -124.790664672852,
+        "mag": 3.29,
+        "kind": "quake",
+        "title": "43 km W of Petrolia, CA"
+      },
+      {
+        "lat": 51.782,
+        "lon": 177.547,
+        "mag": 3.4,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 45.655,
+        "lon": -27.7795,
+        "mag": 4.7,
+        "kind": "quake",
+        "title": "northern Mid-Atlantic Ridge"
+      },
+      {
+        "lat": 51.069,
+        "lon": 179.724,
+        "mag": 3.4,
+        "kind": "quake",
+        "title": "268 km WSW of Adak, Alaska"
+      },
+      {
+        "lat": 54.474,
+        "lon": -155.486,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "274 km SE of Chignik, Alaska"
+      },
+      {
+        "lat": 52.214,
+        "lon": 177.083,
+        "mag": 3.3,
+        "kind": "quake",
+        "title": "273 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.833,
+        "lon": 177.328,
+        "mag": 3.2,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
+        "lat": 51.715,
+        "lon": 177.035,
+        "mag": 3.6,
+        "kind": "quake",
+        "title": "291 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 60.151,
+        "lon": -146.408,
+        "mag": 3.1,
+        "kind": "quake",
+        "title": "56 km SW of Cordova, Alaska"
+      },
+      {
+        "lat": 51.133,
+        "lon": 179.702,
+        "mag": 3.4,
+        "kind": "quake",
+        "title": "267 km WSW of Adak, Alaska"
+      },
+      {
+        "lat": 51.055,
+        "lon": 179.795,
+        "mag": 3,
+        "kind": "quake",
+        "title": "264 km WSW of Adak, Alaska"
+      },
+      {
+        "lat": 52.103,
+        "lon": 177.349,
+        "mag": 3.1,
+        "kind": "quake",
+        "title": "294 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 40.9149,
+        "lon": 34.2592,
+        "mag": 5.4,
+        "kind": "quake",
+        "title": "21 km ESE of Tosya, Turkey"
+      },
+      {
+        "lat": 51.654,
+        "lon": 176.98,
+        "mag": 3.2,
+        "kind": "quake",
+        "title": "291 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.06,
+        "lon": 179.771,
+        "mag": 4.1,
+        "kind": "quake",
+        "title": "265 km WSW of Adak, Alaska"
+      },
+      {
+        "lat": -8.3127,
+        "lon": 121.4202,
+        "mag": 5.3,
+        "kind": "quake",
+        "title": "64 km NNW of Ende, Indonesia"
+      },
+      {
+        "lat": 51.113,
+        "lon": 179.724,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "266 km WSW of Adak, Alaska"
+      },
+      {
+        "lat": 51.1625,
+        "lon": 179.7645,
+        "mag": 5.7,
+        "kind": "quake",
+        "title": "262 km WSW of Adak, Alaska"
+      },
+      {
+        "lat": 54.314,
+        "lon": -161.826,
+        "mag": 2.8,
+        "kind": "quake",
+        "title": "89 km SSE of King Cove, Alaska"
+      },
+      {
+        "lat": 51.669,
+        "lon": 176.956,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "288 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 14.1947,
+        "lon": -93.6753,
         "mag": 4.8,
         "kind": "quake",
-        "title": "9 km NW of Point MacKenzie, Alaska"
+        "title": "147 km WSW of Puerto Madero, Mexico"
+      },
+      {
+        "lat": 21.374,
+        "lon": 145.3169,
+        "mag": 4.9,
+        "kind": "quake",
+        "title": "Mariana Islands region"
+      },
+      {
+        "lat": 51.607,
+        "lon": 176.759,
+        "mag": 3.3,
+        "kind": "quake",
+        "title": "280 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 54.143,
+        "lon": -164.036,
+        "mag": 2.6,
+        "kind": "quake",
+        "title": "88 km SSW of False Pass, Alaska"
+      },
+      {
+        "lat": 18.8658333333333,
+        "lon": -65.0011666666667,
+        "mag": 3.21,
+        "kind": "quake",
+        "title": "58 km N of Charlotte Amalie, U.S. Virgin Islands"
+      },
+      {
+        "lat": 19.4064998626709,
+        "lon": -155.23583984375,
+        "mag": 2.47,
+        "kind": "quake",
+        "title": "4 km S of Volcano, Hawaii"
+      },
+      {
+        "lat": 51.579,
+        "lon": 177.051,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "299 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 41.315,
+        "lon": 142.5462,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "95 km SSW of Urakawa, Japan"
+      },
+      {
+        "lat": 56.262,
+        "lon": -156.638,
+        "mag": 2.8,
+        "kind": "quake",
+        "title": "109 km E of Chignik, Alaska"
+      },
+      {
+        "lat": 55.342,
+        "lon": -159.566,
+        "mag": 2.9,
+        "kind": "quake",
+        "title": "59 km E of Sand Point, Alaska"
+      },
+      {
+        "lat": 51.49,
+        "lon": -179.973,
+        "mag": 2.9,
+        "kind": "quake",
+        "title": "234 km WSW of Adak, Alaska"
+      },
+      {
+        "lat": 51.433,
+        "lon": 179.942,
+        "mag": 3,
+        "kind": "quake",
+        "title": "241 km WSW of Adak, Alaska"
+      },
+      {
+        "lat": 52.004,
+        "lon": -170.425,
+        "mag": 3.2,
+        "kind": "quake",
+        "title": "148 km SW of Nikolski, Alaska"
+      },
+      {
+        "lat": 51.468,
+        "lon": -179.977,
+        "mag": 3,
+        "kind": "quake",
+        "title": "235 km WSW of Adak, Alaska"
+      },
+      {
+        "lat": 52.627,
+        "lon": -166.527,
+        "mag": 3.4,
+        "kind": "quake",
+        "title": "138 km S of Unalaska, Alaska"
+      },
+      {
+        "lat": 51.752,
+        "lon": 177.051,
+        "mag": 3.2,
+        "kind": "quake",
+        "title": "290 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 51.917,
+        "lon": 176.868,
+        "mag": 3.6,
+        "kind": "quake",
+        "title": "271 km ESE of Attu Station, Alaska"
       }
     ]
   },
@@ -1625,39 +1758,39 @@
     "cities": [
       {
         "name": "臺北",
-        "temp": 29.1,
-        "cloud": 28,
-        "wind": 2.3
+        "temp": 27.8,
+        "cloud": 19,
+        "wind": 19.0
       },
       {
         "name": "東京",
-        "temp": 18.0,
-        "cloud": 38,
-        "wind": 10.8
+        "temp": 15.0,
+        "cloud": 9,
+        "wind": 6.4
       },
       {
         "name": "紐約",
-        "temp": 3.8,
-        "cloud": 74,
-        "wind": 7.0
+        "temp": 8.4,
+        "cloud": 98,
+        "wind": 9.7
       },
       {
         "name": "多倫多",
-        "temp": 4.2,
-        "cloud": 1,
-        "wind": 11.1
+        "temp": 4.7,
+        "cloud": 100,
+        "wind": 4.7
       },
       {
         "name": "倫敦",
-        "temp": 9.0,
+        "temp": 10.7,
         "cloud": 100,
-        "wind": 15.8
+        "wind": 5.8
       },
       {
         "name": "雪梨",
-        "temp": 35.5,
-        "cloud": 34,
-        "wind": 9.3
+        "temp": 33.8,
+        "cloud": 83,
+        "wind": 3.0
       }
     ]
   },
