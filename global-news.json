@@ -1,18 +1,42 @@
 {
-  "updated_at": "2026-12-04T17:37:52.903951+00:00",
+  "updated_at": "2026-12-05T00:28:48.812521+00:00",
   "source": "Google News RSS",
   "articles": [
     {
-      "title": "Photographer Captures Nvidia CEO’s Hearing Notes—and They’re a Doozy - The New Republic",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xbTZfVUxGSkREWEpuaFFIcXIyaHhqM1FGRkllWk1fTmJOWTd0RjVNUzFEcGJ0QjlaR1hYVXg5V2hIQWY3YllJNXI0N0gtUQ?oc=5",
-      "source": "The New Republic",
-      "published_at": "2026-12-04T15:01:04+00:00"
+      "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzZ0SDg4WU5jcDRFWjB6NVZjRmowWVlVOXpkYVZYbDJHalFWeFk4LWZMMGU1aVdnZmY3OURoemJiR21yVmNyajVyS2dZN1BUa2JGNzdxV2FlOFFrdWhvUU5oNnN5aW9lMzVMLXVaYi1oUUliSmRwZjFvUHFvdDYySFVIYzhwSzJqQS16SGhQb3ZMaFlld0t5cUYwZ0VsUjDSAaQBQVVfeXFMTVpiNkUzbDV6ams5NmswNVJZbnM2NGFEUUx1dTNiSm5nM2JCekxfV3gtTXRJZDFMTmR6eUI1dElDUUphQUhDTUtOcTluVVlFdjc3VjM4ZmZ5cU9fcTNRdmt1NHF5ZnNFSTlqVWdTY1d0LWhEaG1RSk1fTWhlMnJOMF9SajVvVUpxWlRXVnBEbTFCQjdzRTRJTUlCZUd4UkVpV25odlU?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-04T19:00:17+00:00"
     },
     {
-      "title": "Crypto mogul sues Trump family venture over alleged fraud - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMzNzRVhILW1GbEx0N2JfZWpYdmlBVHlSQ1kySTBaUDJhSVVXTmtESUFGRFRkMkVLdWVqbC1ERThyUm1XRWJNYUg5REg1cGdobE9iNzUyNlNGcWpHVm0zRkZ1N1NneWg5RFhLdGFqVHd3VG5NSG1ReUoyNjZJTGVyVGxoV25jdnNfeE4yYzUyTThVbWpjLVJjOUdB0gGfAUFVX3lxTE1yblB5UkVvQWtCOGlOdktiWkZ3M1ZYMzhCa21TU1VSajZmOUgxVi1FSUJzX3laQ0J3UkpBLUdNWkFVY2hyRVpyQmFFYy1xV2FiaFUzTnpIZ21mUnF4SDY1ZXh1XzA0aldlMmpPVzZ1c01iaHIxbS0wS3BzLVhuTWJBOVhXVEo0dWhseGFEV1dleTFyTkd0NGNadDBqam5SYw?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published_at": "2026-12-04T10:47:47+00:00"
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HX2lzR3d1S0x4Zm90S3J3alZlWnVhdG5ZTWRFUlBuNmJzakZZaVBGdWd5MVo5UHRpLU5iZzVB?oc=5",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T20:43:09+00:00"
+    },
+    {
+      "title": "Tiger Woods sits in last place at Hero World Challenge but insists he is far from done in return to pro golf | OutKick - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdHR1SE1Kd1hhMVB6YzBGR3J0aUZqN3RCdWJCeWk1am81UjY0NmZTbm1Cd0FPamJDWnJpbFhLQlMtcDRJbXp3cjBTekJ4Vy0tM0dwUnNncktfeEtmMGQyVzA3WDZTQ1YzU0VYaWFaZ3hUZXlsTVR2Q2hBZ2EyMGlkMnkxcWNISllOcDlQbDZieTdxVEg5dGpiN25sR0FFdE8tQVhQR1JVUTZSVDVlVEdFekQzb2x2OTRIUDZmQw?oc=5",
+      "source": "Fox News",
+      "published_at": "2026-12-04T21:51:05+00:00"
+    },
+    {
+      "title": "PGA Tour: Tiger Woods remains last after day two of Hero World Challenge as Scottie Scheffler and Matt Fitzpatrick chase lead - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcHVGc0xEY1BoOWt6QVNBRkNBVnY5ZFJTLVRLQmNvZm1mS1ZvMHQxVXdXdURxeWN2YlJWTzRPVVFjNlpiU1NjWWtlaENaTEVxSjhkYjV5Q0hYcjFnUlh4N2FsQk9MZHRrVy1oM2phNXl6SW1JdEV5ci0tSmt5VE5qenh2Sy16VWRDTUkwNGxsYVpNbkRfY052SU1qSl9HUmNySlMzT0RvXzVONTFfNktFUW1oY1BMTzBselJ4NU9LSm1kZUFuUDhxbTlXLVgwRjRXUm9HSmlJX2lSZkFjV0tlY21xeUg0U0hOc3B2ZHozaGF3dzZURE5uSQ?oc=5",
+      "source": "Sky Sports",
+      "published_at": "2026-12-04T23:20:08+00:00"
+    },
+    {
+      "title": "Tiger Woods dead last at midway point of Hero World Challenge, but 'more comfortable' after second round in latest comeback - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMHY4NzJmanNNa2E0MHdLZGx6YWtxRFdqOElrcm9SaDhaMzdDWU5rY1RKVDY5TjVYQkQxYWxHQTdicG1tVnR2S1VTWjN2WTB3a0lwNXFscjkyUDdVWXVzenE1cnJ4TXNqV1BISXlUM1REYkh3WHFkQUg1VUI2SFpfWGlyTDZfT2NsMWQ0Y1ExaVY4ekpoVkVuX3J0ZFRLQXIzeFY2NjJOX053ME5nNHZCbTNUOEo4MVUwYVR0TThVZHhDWTc5akd3OF9IUjVRekNpVkJad0xHcmsyZ1E0SEllU0N2SmdxZWppT1hjcGpIakhac2l3bHRBQnA0UkZkbVJzZzljUW1ySTVlY3ZodEdLWG9maF9Mdw?oc=5",
+      "source": "Yahoo Sports",
+      "published_at": "2026-12-04T20:15:13+00:00"
+    },
+    {
+      "title": "34 women break skydiving world record on Thanksgiving - FOX 5 DC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZdW1MU1FKenE5bHZ6SHRpYnpvQ2U5TC1qY3U5Y0FyeTVoMnRVNWY0ak9wc2hSbHBmU1I5cXRrd19fdjBDYUdmOEVDLWs4eUhEWXlJTERvNm5GemdLS2fSAWNBVV95cUxQQ2RWZ29TNlF1ZkpONkhmTXVEeERmNUVzYjJNaWZZa3VJNV9OamZNYm1OUzcwVVI2R1FTYlIybkZoNExGRjk1M28zblhzNVBXZ2daTUZIZmRoeEh3S1QwMm93clE?oc=5",
+      "source": "FOX 5 DC",
+      "published_at": "2026-12-04T14:24:21+00:00"
     },
     {
       "title": "34 women break skydiving world record on Thanksgiving - FOX 13 Seattle",
@@ -21,10 +45,28 @@
       "published_at": "2026-12-04T14:22:36+00:00"
     },
     {
-      "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan. - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTldIU3UyV1lQcFNiTHFaOXRFd3F6RlZzWThLZUh1ZHhHb0xROU1lZ3BnaXUtVDNiaUQ4WVpYZVdCcVB6Vi1aUzFLZldnbUZaN2RGbFhmTFFKekRxRGJTcEJVYjhodm83Q3RxczZ6YzZ3bjlSZVNmQWNZRmpfdEZHejVoakJmTXNMbHFKak1MaWo5MUlO?oc=5",
-      "source": "The New York Times",
-      "published_at": "2026-12-04T16:40:47+00:00"
+      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
+      "source": "EnergyNow.com",
+      "published_at": "2026-12-04T17:26:32+00:00"
+    },
+    {
+      "title": "Leopold and Bagnis get World Cup skeleton victories, while Ro and Florian just miss medal for US - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGhGMER4ampUclpEQWdiRlBZa1BQMVJmYUViV25IYXEybElkOGhEYkpfdFFOZUdiZDlUWFoycVR5XzROM3BxT2c0SGh4dXdJLUEzczE1TUNyUktVOHMzelhRMXpOcG9TRlVnT2IwMDE4MnN0QzZHY1EtYWFiTksyWDcxX3hKMjhxb2hIYVF0UzZYN0xSQktkT3llREJKTXN2WnYw0gGoAUFVX3lxTFBWdUVSREIyOVJYeGRQcHc1X2l4bUEwZkwzalotTExoU3lkRHhFcVIzT0V6M3ZJVjdpMElBMGxHMVVKWUU5Q3VNVVVyblpxd2loUi1McE9mVzE3VWUzekJwOXQwZWt3WEtaRXQ4MEQyZUVjenNzUXFfeENlSjZGeFpURnFKN3FJcEpqMFN2SHl6NlVXMnFGLXA5MV9fQ0FLN212V0xmSHI2VA?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-04T19:16:26+00:00"
+    },
+    {
+      "title": "US fighter jet goes down over Strait of Hormuz - Sky News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaE95ZGJDeWRlS1ZzTWpKc2tfMVVPb1kwa3ZqLVBpYXJYTzc5ZG1jUVBlXzdxOWdjdExVOWlFYXdMVkMweFNrQUxBZWx3c2FsSUYwYzVQNXVhbTZpdG1fbl9JWU4yQTE1NjJqSjRnODRZTV9QcmFzdnVyR0FqOE14WGF6RzBNbkFBM3c?oc=5",
+      "source": "Sky News",
+      "published_at": "2026-12-04T23:40:16+00:00"
+    },
+    {
+      "title": "Mexico and Nicaragua climb in latest WBSC/SHARP Men's Baseball World Ranking - World Baseball Softball Confederation (WBSC)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVBVVjFVczMyTi1pZ3NJY0QyR0o5d21wMXVZUENvSWd2U0drY0g4R1J0US1FZWdGX0xDaWd6Y1otekR5N1hWZ0hxUDhfUEdpamxsSEE0OHhjRjhDeDVkSDFmazFFalA1ODBVTjZ2QWhmMURqVENnMXZUVFQ1Nk8zS0lHMzJtSDZPVG1aMWs1NjdGazY5c3BmTkdmRU1ETFFOdzhrNEFB?oc=5",
+      "source": "World Baseball Softball Confederation (WBSC)",
+      "published_at": "2026-12-04T11:02:07+00:00"
     },
     {
       "title": "CHINACOAT Closes Its 30th Edition with Record Overseas Visitors - Coatings World",
@@ -33,82 +75,100 @@
       "published_at": "2026-12-04T13:04:00+00:00"
     },
     {
-      "title": "Tiger Woods shoots 5-over 77 at Hero World Challenge, first PGA Tour round in more than two years - PGA Tour",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTZjSWphWkZZRDhYWDdPY2ZmYlpYaGQ2WmZmVTBNTEZFbU9ZS2FTMTV3aklzR1VCOW1mTEIyNGlhZDlrVUduYUFoaUZwYVNPX2JsSlNUcVVucnJ3Nm5NMHF3bXdoWnd6VGdtVlZCWlJ1QWJ3NDlGdHUwVU8xZlNMTzNlbWtHNjBGV2ZjT2s3VERBUGpydXlVV043UmQ0cVBvNEIwdnJHT3VwQ2tBWHhJVjRMaW1TbXRJcHVJdA?oc=5",
-      "source": "PGA Tour",
-      "published_at": "2026-12-03T22:55:56+00:00"
+      "title": "Chasing the League: MLS conference semifinals, Women’s World Cup qualifiers - KRQE",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEUxSmNqMTVkbjBIb0Jod0dwX3VleHk2V002cjNzdURmRWtub0lyZjVVSTAxNVVFaTh2ZzNmbXFoMnZBQjJVYi0xMVJSUERPVXVBb1UtRGpxMkhCMW9iUDVJS3ZsZGVwOEEtTUJCNEtPdWZvajBpQ2M1VGFNYnd0QWJBZFZ0eVdoVGJIRnZMazlLWnowTzdvb0N6MjRSTjZoaW9sdDdrSWHSAagBQVVfeXFMTTRFMUpjajE1ZG4wSG9CaHdHcF91ZXh5NldNNnIzc3VEZkVrbm9JcmY1VUkwMTVVRWk4dmczZm1xaDJ2QUIyVWItMTFSUlBET1V1QW9VLURqcTJIQjFvYlA1SUt2bGRlcDhBLU1CQjRLT3Vmb2owaUNjNVRhTWJ3dEFiQWRWdHlXaFRiSEZ2TGs5S1p6ME83b29DejI0Uk42aGlvbHQ3a0lh?oc=5",
+      "source": "KRQE",
+      "published_at": "2026-12-04T11:27:27+00:00"
     },
     {
-      "title": "PODCAST: Senators rebuke Huang, AI encryption warning and Catholic Church criticism - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdDVUQ29OYnNFSzhCV2VXaVlVbjNaUm00N05WaUhmZmFVNnRJR2hYVXR3TDZJVDV4VGpiWmlyQ195MHRQQXZ3bTdsejZEc1hSMTY2TXktQjhqLTNTbWNTNGR2a0xQTDZDZXp5dFRnbEpJLTFOOENzaFRVb2lWZU00LU5EbkJoMlBLUmFZUm9wZVUwYXdFa0FYR25lZVhKWmN6ZlRuU1NFT010RWlQd3hNVlk4MGw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-04T13:48:48+00:00"
+      "title": "Japan U-17 name lineup for World Cup last 16 vs Colombia, two changes from South Korea win - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rYmtlM1dNcUJQVWRnd3VvVVlnUDItVzFMcl96X1l4T3NlRGJNTDBQWnpIcUF1VHo2YTZkREtZLXRNQ1JlTVZTbXRiYXYwSTg?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-04T15:54:00+00:00"
     },
     {
-      "title": "What is this world coming to?! - The Newsleaders",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83UWVwcUVUemdZZ3NuUm5WcHc5b1FJakRJZjhSc3N0Mm9ORVVWR3NmZ3pjY3pPTUhuMjNHUzZRV3VKRkltMFF2Tk9seDBzYno1QURqN1JQRXJURTk4eWFlNkZYejhfY28?oc=5",
-      "source": "The Newsleaders",
-      "published_at": "2026-12-04T07:55:36+00:00"
+      "title": "Bombardier Global 8000 Makes History with Two GUINNESS WORLD RECORDS® - Breaking Travel News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnF1RG16ajZPaGJKTWljbUhpQm1BN19hMy1IeW5lRXFOOWh5MkxLbmVVdG14R2JLU1BwNmhDYVBnYmhSYy1DdTJCOTNJUEh4dkdDWE5WT29GRXFXTWxDVEk2ZGJwcTlmNUhVZFNPNkN2VHh3MXlEWjV5LUtwOGlDNHB5NmNqU2pjd2hOWnhJdXA4OVV5S0hxRDAyOFhOU2pNVWxaQWNOSmNTUEdKNEpXc3RuUENzY3Z5?oc=5",
+      "source": "Breaking Travel News",
+      "published_at": "2026-12-04T09:48:23+00:00"
     },
     {
-      "title": "Diane Morgan’s Mandy Christmas special was axed last year due to ‘world events’. It’s now quietly arrived on iPlayer - Yahoo News New Zealand",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQS1uOVJSSG15WTJTNjgyb0NjbjVMZWVKb2txTEZkQTZNX0hSaG1oY09VM01FY2dfWmF0a01iNUZkWUQ2NGNYUzBMN1dYa0JDa1BTMFhTVTNzS282SWViR1AtVDB6ay1fY1J4RzhzOS16b00tdGcxaGJHd3pKT2dpUmYtMA?oc=5",
-      "source": "Yahoo News New Zealand",
-      "published_at": "2026-12-04T16:04:19+00:00"
+      "title": "Greece U17 reach World Cup last 16 for first time, beating Ecuador 4-3 on penalties - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zZEV0T0lmdzVuOXppaGJ1U1RMZ3luaWxLQWJlZzZyZzhkckw0U0FzQ2pvXzRNYW8tb0ZEemRKM3F2QWFyWkk5LWJNWlhtVTQ?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-04T15:07:00+00:00"
     },
     {
-      "title": "Tiger Woods struggles to 77 in long-awaited return at Hero World Challenge - ESPN",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0RnQ0k4WHEyMWZwVk52YlU2S1JjcGpuRkFmZF9MekM4R0gwVDJTbHJzdExMTzhvZDJfSHhtU1FsOGY0RXVPTjlHNWlSaVlZOElNYmNYZlpmY3RrRm5tRVNTTUN1QUt1emRxaGpENmRJSUpGOUR4ckIydW12bC1ja1hLSDdOZTBLOGdWQkJqSVNZV3RkZGVpUzdFcw?oc=5",
-      "source": "ESPN",
-      "published_at": "2026-12-03T22:59:00+00:00"
+      "title": "Brazil face Morocco as U17 World Cup last 16 begins in Doha on 3 December - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LRTVnVS1vOE5hazVBbXdLaEhBeDVTREFsdUJKaEhmaklHYU9GSW1PTVl4dVU0VVJxOHE0X0Z2OWo5TVN1TXNPWFBhUFVFazA?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-04T15:22:00+00:00"
     },
     {
-      "title": "World records tally reaches 23 after 4 of 6 days at the short-course swimming worlds - News4JAX",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOamI3OWFsVTBpSjJBYjI5d2w4N1lSMXpoaEZYZURPNVRkMHBPbzdubG9tUk8zRDR4VUZPaDVxR0xYTEhfMmVXVnNZM0s5NjlfbWtYVFBmQ0RJSm1nU2VXaFY0c2Y3bVI5T1FLNUQta2NFY3dlZ2dMSTFBaHJSWWNBVGJHUmQxUFlpVWxfQmtpS09pbUZBSi1kc01iYks5Tms2OC1tSW00QlViLUItQWhOVGtFZnQzeTlPY2RvbWVCSnd5Y1JqUUZB?oc=5",
-      "source": "News4JAX",
-      "published_at": "2026-12-04T14:40:01+00:00"
+      "title": "France face Serbia in U17 World Cup last 16 in Doha with quarter-final spot at stake - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JdnFZTjRVdGhLMmRWSmhPN3dTUGlDYUN4Ty1rbnpqUGs1TXZxTFZCeFhlNXJMc3lnZnZ4WGhuMXlBajhoMmV1T203aGd6Vjg?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-04T14:51:00+00:00"
     },
     {
-      "title": "Report: Trump weighs replacing Defense Secretary Hegseth | NHK WORLD-JAPAN News - NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hczFKTHJWVTRpclA1ZVA3NDdsdE42cE5LMDBSZUhsYjFaelNZT3hrc29uUE1SamtreHRtMmlWU291dURuc2NYOG5PYl8wanVrN2lXMk52clFoNGVCNDVwb2ZSSQ?oc=5",
-      "source": "NHKニュース",
-      "published_at": "2026-12-04T02:41:51+00:00"
+      "title": "Japan name Kosei Oshita in starting XI for U-17 World Cup last-16 clash with Colombia - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kY0VVU2F4ZGNYRlpCMVlIbVdsNDNXNk1QRTBKeWxjYk1OT2dtc3BLTDNRamVMa1cycDk2MVA3VGlYTG01M3AwZ2gtdnJKSk0?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-04T15:21:00+00:00"
     },
     {
-      "title": "World Short Course Champs, Day 4 Men's Finals: Pieter Coetze Rockets to World Record in 50 Backstroke - Swimming World",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYTdqM3FPd0p4YWFtNVhldVRaTUdVeDNaMVgyNk00b1kwaHVGYjZRQnRJbEEzcHlvaC1vNV9zX05NRzhnemFhTEFUenVNeFl5MEtDeThrSTVJazY4WGFsdEVxamg2M1ZoUVAyUVdsd29RSm14cEdkN3p1THhPYVpYcEV6RUlZMTFudkw2OGJwNjc0RTk2N3Nqc2Fva045c19TTGFpeUdhX2l4NDN5Z0FFVGN3Z3dPdDBsa1ljeFFCN1FfUGNaMC15eVo0M213d2t4VWFpeGhYVll1ZURrZGs1UDhoQQ?oc=5",
-      "source": "Swimming World",
-      "published_at": "2026-12-04T11:01:00+00:00"
+      "title": "U.S. is not inviting IMF, World Bank heads to G20 - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxNVJqNVFHOW9pLTZpQWQ2b2YwUVlPcDNrcVpTY0RoWUxhSFBZYmU2dG5xRFNVbWFTZHJDTkpQT2tUZkRMaHlKYk0ycXNOQTJ4WXpZQmxn?oc=5",
+      "source": "朝日新聞",
+      "published_at": "2026-12-04T04:00:00+00:00"
     },
     {
-      "title": "Advanced Polymer Coatings Completes Recoating on Tankers in Korea - Coatings World",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZndaWElPM2dTbExBclhQbTR4VjlxSmVxWlRsVVE4bHFBd2FtNUE3WXA2bTc2RC1EMk5Tc1A2V09nM05xMnczalFhVzJIRzFRTlg1Y2pUOWl5WDJ3QXNybmgyamthUUMzR3VKNnVIV1h5X2ZtWFlBYW1sa25ZczdLbWpTdURtam9fRkNVdmlYakhwQ2dBNjAyXzdBOVRmMVhIcVZLbU55YWVtYlpEeWpJ?oc=5",
-      "source": "Coatings World",
-      "published_at": "2026-12-04T14:03:00+00:00"
+      "title": "Christine Lagarde elected as next World Economic Forum chair - SABC News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc1pCRzJTUVZVSWdoQXk3V0JKQXlkM2J3b21MTTVrYWFPY2dOMHhMUHpJd3JnMk9nV0w1aDNNZHRWOWdReEhxb24tdFNmYnlnZjFJZzZJNjBNRXU2RmVsbEg1UWRrRk90d2RTNGJvN2F0aFpKUkN0Nk1xU2tFaUpON0FmMjhBSGN5dGRnblVwNDZ0WnlvTm1ybnZLRQ?oc=5",
+      "source": "SABC News",
+      "published_at": "2026-12-04T19:06:45+00:00"
     },
     {
-      "title": "World Short Course Championships, Day 4, Women's Finals: Lani Pallister Completes 400, 800, 1500m Treble, Just misses Ledecky's WR - Swimming World",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUGFON19xMDFadi1XY2YycUlRNVg2ZDZMUl9hN3ZTTkVFc1pDb3ZvVDZoTkg0Z1B1SFdGNkdaT1IwSFpNbnBGSGJqYXRmX3BGcV9EODluNXI1NHhOX3FiSnZjRVFCYkd4NmMzOThJcmNBcXBmMjlnN2t1ai15NXp5N2tZd1hLa3VlaFNMWVFmem5iZzFaVGcwX1FuS2xnYThOcFdmei1QczJYZ3FBZFpBX3pUVEVQb1VwcVZleWxxODNyeTdUSnprMWJpcnNjTVo2VVdZV2p2ZWhqbnRoM1dteGZnTDB1ZFhweW51bmc5R2VhOHJBU0hwTg?oc=5",
-      "source": "Swimming World",
-      "published_at": "2026-12-04T13:02:00+00:00"
+      "title": "School assembly news headlines today- December 5: Top national, sports and world news curated for you - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNU3d6STVXVERuWTgxZVVseFhoWGV4dUNQZ1JNOHpEeTFtOGphTHJWNjlsWUZmSExmX2pQckRHcmxOY0t2M0RDS19pS19OSEoxOWF2Tm9jUjZlV1Zkc1B2Z09TRWU5LUl3ci1qMWhzOG9FYlBJVkQ5ejZwa3NuRlpqRTlxVXRIaXJSTU1KMm85OFZiZGZFZ1RUalBtbkIwN2lqRTZ0TGdubWZZY2lNN3gtS0IxTnZmOTVxWGV2djNVSE5ZX0dSa1VQOEtqQldMRlpTVnRRZU43WUp4ak00dlRkZkhUVzF1Zw?oc=5",
+      "source": "India Today",
+      "published_at": "2026-12-04T15:05:51+00:00"
     },
     {
-      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-      "source": "EnergyNow.com",
-      "published_at": "2026-12-03T21:32:53+00:00"
+      "title": "World Tourism Film Awards 2026: Celebrating Excellence in Global Tourism Communication - Breaking Travel News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlkwOHBIb1cyLWxRcWVsWU1vamEzSy0zUkE4MnRZODkyckZwUHBnTDZJcnBrWkl4RFlxVTAxOFpOYXVDSG51WmlaMXRtRWZGMDlla1V0OTJXVmRBVmtoZDhBVWVHM0hFV3RmMXJIVHRxeERkQkVPMzZpTmRjTmJNMFB0TllfQTcxa1Awc29EcXVzY05vM0RBSXdLUlp3UlQ1TVdmV3d2aGY4RW1BN1h5TG91aTJzNGZkaFVzWUpnY0pkUQ?oc=5",
+      "source": "Breaking Travel News",
+      "published_at": "2026-12-04T09:26:42+00:00"
     },
     {
-      "title": "US Forces Japan to tighten drinking rules | NHK WORLD-JAPAN News - NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vNE9yY3dMbkFwX0cxTXJLUkJhMkV1RGtUbl9GTHZxTVAzNFpWeGlOcUlVQWxKUkRLVlEyb1NfRDYtZDc3S1VEMmMtNE9zN0t1YXlFUndyREl0X3RZVy1vUVFoOA?oc=5",
-      "source": "NHKニュース",
-      "published_at": "2026-12-04T11:01:51+00:00"
+      "title": "Victoria Carl returns to World Cup in Trondheim 18 months after doping ban - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KOGphcER5aVpTWV81a1ZucFFCTFgwTVpxRHRzNnhwVFVmNmUyZGt4QlVlNkNkMm9ldkxodGE0ZmthOUJIY0otbV9mUjhHM2c?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-04T07:06:00+00:00"
     },
     {
-      "title": "Manchester United transfer news: Trio of stars heading for Old Trafford exit in January - Paper Talk | Football News - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wNkN5T1hUWFNodVlXMTNTNXlRTjlEcTU3VU1YdC1Va2pxdjFwdTZRNHdtV2RvaEhfY0Yyd3daLTQ4NzVMZTFOaFdFV2NrNmtpMkVBd0tqcFpESllJY1kwWF9ubHo?oc=5",
-      "source": "Sky Sports",
-      "published_at": "2026-12-04T02:28:06+00:00"
+      "title": "Iran war live: Three tankers explode as Strait of Hormuz crisis deepens - Arabian Business",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+      "source": "Arabian Business",
+      "published_at": "2026-12-04T10:27:43+00:00"
+    },
+    {
+      "title": "Europe leads, US in last after Day 1 of Skechers World Champions Cup - Field Level Media",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN3pONHU1ek9vdUFMYVhMNHZYVTdGUTlVSGVhUEtMdWtBblZfRGprSGFZNTZLSGdzQVdwUm5taWd0NnE0c2dlNnoyTjFLRFJvUXBLOFVwODFjZjFraF9zeFlSNl9jZFFWb2g4aVMxeGRDZ1FnbVNoVElpM0ZTNkU2d3g5QWtDV3l4ZHNpX0ZsS2lZVVc4UnRVeTZDcHJlSUxGY2sxeGFfUUc1QXRtc3BvMw?oc=5",
+      "source": "Field Level Media",
+      "published_at": "2026-12-04T01:43:39+00:00"
+    },
+    {
+      "title": "School assembly news headlines for December 5, 2026: Top national, international, sports and business news - Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPd2QyQkh0Tm1ydGFsUDZMNk5IWFFtWkYybGgyWjJoMjZxXzBVWWo3UnRkdWZWMkVIcWFxc2tYTHdONDBqN3BrbzlOU2pzOW9BQ0xEX3AtNW5ackhJaEs4RC1fdHJWR05BVllua3JiTXNKZUtHUFFTeUdWNV9UejlpX01Xclg2cllEaXFtSDB0bDM2UDljY0JpanJiWUR3TnVPcHlJbnFKTW95ZW1zenJjdlluMHRrZzV0eEtTRFJSclR5RU1xcERYbXAwMGJfTFgxT1NmTUJ1SWpKLUJtcXp6TTh0akVyRm1LSElfaDZBYnI0YnJqWkFN?oc=5",
+      "source": "Education Times",
+      "published_at": "2026-12-04T12:21:00+00:00"
+    },
+    {
+      "title": "Breaking: UK Home Office revokes Buckinghamshire New University’s student sponsor licence - The PIE News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmw1QmhSNnB1a2N5VXJWeFhmdWhIbFltWW8xSmhYRW9HcnUxM0syamNDWTN6YnlpSE9YaExkektsWlNXbC1GSXlxMDA0MlpUc3RWU3JjQ0VaVVhJNkNqclc2WkxlamJVVlhwZFJIWWZmdm9ta1A4UG9abFcxN3lmRGN4bWFiMzdoZVdxLWRrS25YdnpjZmJJcFF1N3hVczdya2hoYmNURkdyZFJtd09BVg?oc=5",
+      "source": "The PIE News",
+      "published_at": "2026-12-04T09:37:57+00:00"
     },
     {
       "title": "Nara 'Shikayose' deer-calling event attracts tourists | NHK WORLD-JAPAN News - NHKニュース",
@@ -117,22 +177,22 @@
       "published_at": "2026-12-04T02:24:29+00:00"
     },
     {
-      "title": "UN weather agency forecasts El Niño to last through March as effects spur drought and floods - Hartford Courant",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIdmZRRE0yXzlDTE5MckFqZmJTZzF3ZG0tVFlBSkdadFEyemIwOHlHSTdEVEM0MUlyZXVDSmtBSWhadEN0Z1BtYXRRekZVUUhmUGlpWGlMdmt4Qm9aZVBGcjBNZkw0VkN6M0JJWmhfUmctOWdLNFE?oc=5",
-      "source": "Hartford Courant",
-      "published_at": "2026-12-03T19:22:28+00:00"
+      "title": "Second gold medal for Coetze at World Aquatics Championships - SABC News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTTkzNENmZWoyYzA0TG5LZmpBamtaUWJSMVhDd29pOWpLQWNFWGU4TE14WGRzQzBJaDlaMGNab2c5OWgzWTZiNDRTbU9UbmxuT0lScnpJZ1MtSTZXcHhyY0hfdndqbmRablFqSE5vbW01cmp4azQ5d2VMTC1nejh4STlCakI5dG9aM3plcHJWZkl5ajhYN2ltZUpNOA?oc=5",
+      "source": "SABC News",
+      "published_at": "2026-12-04T12:45:59+00:00"
     },
     {
-      "title": "Israel raids 'illegal outposts' in West Bank - NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qYTRrbmYwckhCZWtZQlRjR2xFY1dCeGhvQ2ZqczV0YnZuMVVsOVZoYTBpRUN2N2tQYTlSTkw5UTAwUDZhNWxFbkpyTFpuTmRfNHgyX2ZIdDFCYW8tTEo3dlRRWQ?oc=5",
-      "source": "NHKニュース",
-      "published_at": "2026-12-03T22:09:37+00:00"
+      "title": "US snubs IMF, World Bank chiefs from Trump’s G20 summit - Moneyweb",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR2plZDc0MWVFZThqaXF6OHhfTjA4emZDM2RMdDJiUWhmRlVyWEFDTXliV01PX2UwLVBYd2hvdXE1LWRWOTJ3VzNwVUF0QzFidTQ0QTBWX05nS1RGbVZVV2VlSHpjbS1HRExLeV8xeVFQNnBRd1ZELTJWTVNRclprVFZ6VTNjd2tGakRhSUdDTmRpNGN6TDhNaHRoZ3VfMGFXaHc?oc=5",
+      "source": "Moneyweb",
+      "published_at": "2026-12-04T07:00:47+00:00"
     },
     {
-      "title": "Tiger Woods Has Personal News Emerge After Hero World Challenge Return - Heavy.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFFyYTJ6TzJmZER4SU9ONFEwekFIb0FYSC1taXk3cFJrRWg3QndDZFdkOWZxVml3cml5aFRUcFhIQ2tEQVdyQWY3dlNHS1Z5bjhqVktWZktZU1IyWTVhX1hJT3psVFBfcEo3NnQwR1pBcEVjZTRsOU1ZSlFoOWc4OGN5QUJpNng4VEpFaHdvV1o?oc=5",
-      "source": "Heavy.com",
-      "published_at": "2026-12-04T13:06:20+00:00"
+      "title": "Latest India & World News Today LIVE updates: Democrats flip Minnessota seat to gain House majority, Congress to investigate Prashant Padole, and more - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zNzc2TjZQOF85em55WGludmY5aERLeE9IRHMwU2tYa0VjRlZQOE1aMWt0QUFyMks1Yl9EdGdjYWNWU1hUV3BpOUEtV0xrWHVxMm9R?oc=5",
+      "source": "شبكة تواصل الإخبارية",
+      "published_at": "2026-12-04T07:32:24+00:00"
     }
   ]
 }
