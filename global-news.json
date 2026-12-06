@@ -1,12 +1,72 @@
 {
-  "updated_at": "2026-12-06T13:48:30.313280+00:00",
+  "updated_at": "2026-12-06T21:35:39.990724+00:00",
   "source": "Google News RSS",
   "articles": [
     {
-      "title": "Latest news bulletin | December 6th, 2026 – Midday - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanBxdm1lZENGcXRNdW1kUXBlU09IUnM1QXg0YVgzTldMSFR6aUE5ejVHOXNZMHR3eUZHc215V0FkU21YSHpiWlhkZE5SZGtLS0tkMkJSTzdfRXZCSUljZklFZ0wtTWJUVXY5UFg1MmFmYVF3Y1pUdEhobGJ6MWNqSG9vZFFYUXdXVXM3Qzh3Z2sxelNK?oc=5",
+      "title": "Record Breaking Night in Beijing Marks Most Successful Short Course Championship in History - World Aquatics",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3pFT0hudjQxNFlLM0kxSVoyTmdaQlZYX0FXUEN5YWJQdTVScE01TmFNYzlLNUV0N1NZY09YQTdYUW83SXBPcXkyT3RRT0doVHVVeDN1cy1BSF9CVkhNeTg4cVMxTFdrWVlsWnpYY2lqS0h4d2ViLURVelF1NlBzaUxFQ3VrOXpIeW5rLTZxVFRlOGlyVVp2cHY4SVRfQXdBNENJVmRtSGtCaGphVVBNYkpjVVpWU3JLTW9PQlpKSkNHUjFERXR2Umd3ZmxQMUk?oc=5",
+      "source": "World Aquatics",
+      "published_at": "2026-12-06T19:04:37+00:00"
+    },
+    {
+      "title": "Latest news bulletin | December 6th, 2026 – Evening - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcE5BODlZS3N1WGRydTRxcWVpUktCVmMzc0JUX0NDTjVmTXBkUFEtcWtiSkFDYmotdzI0b3FrUy1xSVZPbFJnZDJxMDVkc1hoUnBDRkpwUzF4T0JsTTc4b29CRk9zZlZxY0RxT2s5cDE3eC1TMnY3U21HTTVzLXVFdWJhbGcyWHJaVmtRNWNyTWVPcXR4?oc=5",
       "source": "Yahoo",
+      "published_at": "2026-12-06T17:00:26+00:00"
+    },
+    {
+      "title": "A man dressed as Santa takes on a marathon piano playing challenge to break world record - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQamJfMlRrOW5sOXpQbVRYN0NNSDV4Szc3a2lCMTFDOXhhOXJDSzUzNTg1SllacXBWU0EyZjNWbHF4MzlCVHoyYXJmZERmWTRaRElxc3F4VEZFbUNSMG5sWDU4czNkeERrRnc2WmhqN0ZEZ0YycklMSjktTU9FWU1Ed2J6OFg3bTF5TlhQZDV1VkU2UnJjYjlzSENWU091SzRlYkxNT2dUU3E3c0VFLXlj0gG0AUFVX3lxTE5wR3JOTFZIeTAtdEpOYVFqdlNUY25rU2FQQTBjYVlldmR6UmpsdDlYeGthZ0diOFczX0VUaS1IZV9saXBwLVFRbzNBaGFWcVIyXzVBN1NieTNjUUNISDRrTi0taVhFMkduWFhhczlsS0JwM2ZsazZxbk9DUDhoT25JSTJ3b3JTM1YwLWZJVV9nX0FxOW1Xc2ZfUnlHOFBOQXVSZUtXQXBrWTI5OHlHdWppWWgyYQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-06T17:26:43+00:00"
+    },
+    {
+      "title": "UK pianist aims to break world record by playing for 144 hours over seven days - AP News",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORlZ5dkhwdFkyaGVLbjV3cjAxT0g5M3NUaXloWk5JRC1HbHpQY2x2dUluX2dHeWREVllITDNBd0Z1Q0VKeW8tS2hUdFVURWs4eGpKWUpYbFgxTFQtemFxVzI2alZiRW0zVFhnV2hhQlE0TmcyVFFRbU44OHN6a2FFNS1aR2JwbUhuY3hpcnc5WXRRcm85bzBwSHlTc0Q2a2pzQTBaUlZzV1pwZVEyTldLeEtCVkpjT1YwZnZ5NDExcVVUdHd4NDV0SnBqcnJyX2VxblE?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-06T18:55:00+00:00"
+    },
+    {
+      "title": "Video. Latest news bulletin | December 6th, 2026 – Midday - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ2R3ME9GYTA1YVJOMGZibDdXMFlLVkRPMTVrVXRId3BrNHVNTHRvczZDSTduY1BNd3lhSXY0RzIybWJTVDRmUTViWHBMMUNUbjJjMHF5Y1d1Tm5wQzhmSmdKaXk4QmFybUE2Tkxaa21CX0ZxYmRXd0VNdklNRlFNZHcyLW5XbFVuTFgyeEpwNUw?oc=5",
+      "source": "Euronews.com",
       "published_at": "2026-12-06T11:00:15+00:00"
+    },
+    {
+      "title": "Allendale church, Break for the World hosts holiday food distribution - WRDW",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQlI1V1BEQ0RIenFVa2NUMi02dmd3Y3ZNMG1ib1RrZFA2NWJpTlg3cWV0UVl1OEM3czNQYXFRaGoxZ3pBa1ZVUHlBeGhvMGNpUEN1cVRCUXd0M3U3VUs5NEdodGpOUGFtR21jQTNTVnFsc0Jja2ZOOUoyN2RRaElxdFJnMXpjb3ZUUUFodUpYS2M0Vk8xX0JxSdIBrAFBVV95cUxPTTRxTi0xTFExdUhiX254Tm5PT1E2TlRxVGhHdzBxbjdyU1h5WTBmUzJ0a1RqSEw0VkE4S0xiS1N3RE1ZbDF1WnFpVXNsZGs5cm9WUzBLNUhCSk15b3h1M04tNnpUNV85RzlRTWlUakZyMnJhZzBkMXdjU3VEZWpCU0UzVW9PeXNvMEhDOWNsRV9nLVZzNG1PaXBSYms4TUc0YXhkOXJOZ2xBaTJR?oc=5",
+      "source": "WRDW",
+      "published_at": "2026-12-06T09:49:42+00:00"
+    },
+    {
+      "title": "Golf leaderboards: PGA Tour, LPGA Tour, LIV Golf, DP World Tour, Ladies European Tour, major championships and more - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hWUw0UWhSdU1fMlF5SmdIUVdDNkNiS3duUlVoS21KMzhsVjVtczAxenNrWmxRZXFEVmVJLWlJRWNrTEx2bkZjcTVkNGFPZFAwaDNUQw?oc=5",
+      "source": "Sky Sports",
+      "published_at": "2026-12-06T20:08:24+00:00"
+    },
+    {
+      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
+      "source": "EnergyNow.com",
+      "published_at": "2026-12-06T13:11:34+00:00"
+    },
+    {
+      "title": "Israeli strike kills Hamas' military chief and 3 others in Gaza - WSLS",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2dNUzFReUlzdjJYdU52QzVCX1B6VGNlQVIxOHNPcFhMRC1RUjdlWHd4cHBtM04tTVJiRW1ISzVCVlhZSTk5bmVhV2I4OERkWEQ0eUp6NTVkdVdPNG1ua3ZUcVU4TEZwSmdOdUZFeWdEUHo3LVBjQUxua0Jtbl9zeURHS05wZ2JRME91enZ6R1BlQ0ZvT0Z2OGl4SGlKMjBEMzdV?oc=5",
+      "source": "WSLS",
+      "published_at": "2026-12-06T06:16:52+00:00"
+    },
+    {
+      "title": "Closest black hole to Earth uncovered in Gaia telescope's map of 2.8 billion Milky Way stars - Live Science",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbE5UZE5TRGJiTWJMRkhtbWtQRFNwcmdSdllDVFQxanlnNEUyeUdaTjNaUFNFV0hsclFCd3l6T29wcmhvaDVzd0JyNHFZcmlId0Q3WGtNblg4MmVvQVYtRk44WE1tUmNXdENPZk5Ma1ROYVNFTVg2NWJ4d3Z3ckVfWktZRDV3andDWGlsenFRQUFJOFM0Q3BTRy1SSVhDWlJnUWZ6aEdBeWdUcm5fX2Z6QXZDRnJubW5uZ1M2XzhwaW1lTEVZX2RUV2xJMVEwVnZ6bmN0dnlSV2JsTmc4TzhWRG9WRQ?oc=5",
+      "source": "Live Science",
+      "published_at": "2026-12-06T11:00:00+00:00"
+    },
+    {
+      "title": "School Assembly News Headlines (December 7): Top National, International News - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0hWZlV4WHYxdE91QlMxRVBraFZlWVFNeEFWemlzZXlQaWNWd2Vydk9xR0hyVC1jeGJINGZEUEFmcFB0YmxOTnMwTVMzZ3RKMXdxeERZT0poS09TWC16NVBpaXlkWFh5aDJ4SjBBeVEyTmZLMnpEOVBKWWRrcVRYT1kxeWhsYWFZb0NzRmVWb2YtVmxWalJOdElTeGJkQTFuc0dhQ3ZjRlZFdEI2MXR4ejI2b9IBuwFBVV95cUxNTTBSZG1lZ3E0OEV2TEM2LXFMUVdEcnIzX2h4YThyWU5oTWJoLVpEcWxMRWxNSHY2a2lqNnMwZEpaTkEza2RhM0ZrRmItV0hNbEdQOThhZzR0RzNnUWhnUmJ3S0xKbmxUZGRjbFFranR4RGR6eTRUcW1ITWpZN0ZRd1NVQ3F6NUlYOC1nY21LdTQydjRxSjhWRE5rNjZLdXlQSkxWVERLcGJTX3ZqeFFEdWlVUGlja1VUY25r?oc=5",
+      "source": "NDTV",
+      "published_at": "2026-12-06T14:16:01+00:00"
     },
     {
       "title": "Video. Latest news bulletin | December 6th, 2026 – Morning - Euronews.com",
@@ -15,16 +75,28 @@
       "published_at": "2026-12-06T06:00:32+00:00"
     },
     {
-      "title": "Allendale church, Break for the World hosts holiday food distribution - WRDW",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUFk0Q3BTOFJUbWZkUWpGS3ZUZkxGN0tXaVc1ODFab0lady0zZnpBU1gweXdTVEpyLW0zS1RUVkg5WVNGREpSNTI1M1hBcGdYOG1GczhETXJYYklIYTJUdlFCa0NGblZrSXFRM1ItZGMwdTF3Vl9KRzdOckdLTEZEcUZlc2NDeC0tRkhXU0k3MTJvUXd0NU9kMHZaNERhRUNj?oc=5",
-      "source": "WRDW",
-      "published_at": "2026-12-06T04:48:00+00:00"
+      "title": "2026 World Aquatics Swimming Championships: Kate Douglass wins eighth gold medal as U.S. breaks four more world records - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMFBjWHFHYWRrYk9kTi1TRXZzcWdVa0ZmQ0RLVDc0bGw4dHhIblpSNEtIVDdERGhIX1o0Rm5TSEFfSnFvN0pDSFAxVGpYNFF6alo4MmNsWk9hTFkzSWl0Tmh4OWNwdE1TOGpETy1ENHlIVmNSNnlzWnFmekVnZnhTS1pDYlZXLVJNTkJlYmdNRE5xMzV5U2xKeGxSVHI3SmNiOUhrWTlTeTQ1WnUtWlp4XzgxbVlYMnpKOWVZelRndDZ2TkdyV1FDWmkyZGFYeHVEUnN3SEl4cUJlYU5mZW1PX1VRRHdhemNVcGZfUDZQc0UzTTVwdlBHdXBOZDBYY0JUZU1R?oc=5",
+      "source": "Yahoo Sports",
+      "published_at": "2026-12-06T15:22:18+00:00"
     },
     {
-      "title": "What The World Was Like The Last Time Wake Forest Won An ACC Title - FOX Sports",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZk4wVlRRNXlqQ1V0ODBNY2dGV0I0NUowc3U3WURQaEs2aTBhaEszTUJvakVpN1NRS3pqbG5vNzVMTGI2cURhb2dwQ2NwSS1fMjRSdnE5NXMwUEhNaTlxNTU5aTU5UV9TWkZVNGJncHJWUkMyMnlSQ050aktvdGVvM2FXQWZvMUIyTURKZnN4ZDdnSlZMcnVV0gGXAUFVX3lxTE9LNk1TRFkwYVRsY1p4UlNVdm9BYlpoSEU2Ny14RmJCOFZOb1pzVDJIXzNSVE9tRmM4aVJ4SzQycGt2MnYydGFJX1FjRF8yVklxV0VBTjVZM1lBSHRVcGN4TTBYcHZmVklJOG5yS08tZjd3WHpiSTdJZm0xVW13N2NoakNiQ29zU1pvZkY3S3IyT29Tbm00b2s?oc=5",
-      "source": "FOX Sports",
-      "published_at": "2026-12-05T21:40:26+00:00"
+      "title": "World’s largest hot pot chain leaves Pacific Place as mall hosts holiday market, free NYE party - KIRO 7 News Seattle",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZWI5WVFnU2JxYTVxbEVPYTJRS1JzcHVoRDAzdXZCc0ZXTndnYnpMMmhVMmw2dzlUM1RpeTAtTEpYZzhrcXk1YWV2ZkpjOWp6MUZJenNmTUpjeG5nZXpMNGU5RENSdlRTUjh5RDZ5YlllYzRTN05aVDc4V21YUlVGZU12a2tyX3ZPWHZfZlJEN0lXZkJabDlMckp5SUxVNzJFakdrNmFndEUtZHFubzhEM1BWUWdVYXN0cHU1RFRCR2sxYjRPV09kOXRBQ2pxQnVvTVpIV1dNejVUOERoc0RESXJwcGowQdIB-gFBVV95cUxPSEpuaE5HR25JMXh6X3VlOWxnWTA4Mm9OZ3ZkMFkxMkVYQ2JKVmxueDRfcHg2VkgzR2F1LVdEVTBDRnZjZlMxSDFYU1RBLWxSTWJQcUFQYk5xTFd0V2d0cGhjVE1GV0lWMGJPakJzSDVEaHpENnNtN2hRS3NUYnlLdlNuZUUzOVEzTWxPeC1GaGNEeTlUa2RxN2sxMUUzSGNPdnRUMHNaNVBnX2ktOG5nUlJnR2p6NEZXdjIyLUdiNmQ2cU5wd3BVcjhEdGZzVFBJQWZoaTFpUHJVOTR4Wkx0YWd3M19YUEp2NG9XSGxFb1lfeXFuVmdYczF3?oc=5",
+      "source": "KIRO 7 News Seattle",
+      "published_at": "2026-12-06T17:31:04+00:00"
+    },
+    {
+      "title": "Marchand Magic, Douglass Dominance | About Last Night | World Aquatics Swimming Championships (25m) - World Aquatics",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOelZUUWFkRmdrQUdqZnNDS3h5Nkd4ZEQxYzJjc1ZlcEtrVTE5STBGdnMxaWMwV2djVjRXSUtmUEtCN2tyTTBkc2FiLUxncElUVXIwV3dqT0dXVXc1dWNHOGxmREZkY1JVblFYcE4yeFhld2NXWXFrdVBYR0JOS1hJVm5SM293bXBGZnpzVnhmZ1VMUzFxc1hsT2dtXzk3dklDa2JvVHktTzQ3R0xzRDhndFpVdWctSklDTXliWklOdmY4M1BqUmE5aFFiX0lTejhUa0NN?oc=5",
+      "source": "World Aquatics",
+      "published_at": "2026-12-06T00:28:10+00:00"
+    },
+    {
+      "title": "US sets four more world short-course records on dazzling night in Beijing - France 24",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcnlscEJ0NWpKZHdfbE44QkJSbGVQcHFCVHd6TjlTNWpmbGVyX1pmZjN1YXI1VEgtU19uZmlDRUZuajVqUDJjVC1CQXVzUk9rQzQwcEdDY1NrZkl1Y2xVRER2X0s0QVZsckl3YXN4WlhZY0RLdmdPMFlZZUx0X0xWT0M1MkpGZXlqZUVCZ2swUEhkNDYwbFBLLUJWbVJXQWRjX2F0a3dhRDRCVEl0YWp2LXVpbHFuVDctUWI0Nw?oc=5",
+      "source": "France 24",
+      "published_at": "2026-12-06T13:43:21+00:00"
     },
     {
       "title": "Top Selling Electric Vehicles in the World — 32% EV Share in November! - CleanTechnica",
@@ -33,16 +105,46 @@
       "published_at": "2026-12-06T03:00:02+00:00"
     },
     {
-      "title": "BREAKING: Nidal Hasan executed, marking first military execution since World War II | NewsNation - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQndBT0EydWVMcTNrUEZCR2NBOHFXMnVRNXFQc0VudTZjODVQSHFGQzc1c21BR01fbVNoXzNiQUNZU0FYTWtqT3VWSHM2QkRTLUZEM0RRTGVGc01KSzJmR1N1a3RRUkp0UjJlQzMzQUtwWGEyTGNNelYtUzhPSWZXZV9lZ1VYSzI3ZkhvZnhxSVdXbEl4VmZYZUFEWktTSG0zSjgzTGYzanRjNlcyVzB5ejM4ZWUzT0NIQlp2ZjNVazU2Q1FRNXhxQzNoM3pyQlRKSDJB0gHYAUFVX3lxTE9vMEQ2ODQ0SHJTZHM4NXBnekNhb0tIN196cFBxYWMyVkYxY2M1bk1XWWF3SlNNVTlZa08zLW5CWFM1VHd1bi1mcGhwU2JpUFdRanBpQW1sNTRpNXVRdXNNT1lKRVcta3JNYS1TX1VkS3UtNU1KYlVUdXZHdE9uMEJKRWwyaUVvcno4UXg1WjBiQ2tScWVvTTlvWmdlSjNlV3BqLUVuQkJRc0pFZ1lVOUh5WHVvcU5WZTBzdk8zQi1lWGN2VmEwam0yeVBQUXdNQ1pzZFVscHVpbA?oc=5",
-      "source": "The Hill",
-      "published_at": "2026-12-05T21:22:00+00:00"
+      "title": "2026 film festivals and markets calendar: latest dates - Screen Daily",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZkE0MTRabzdEUTJEbGxOQWd3dVVIS25BVlhYRlg5U2hXbGRQSk9ibi1iaUNLemwzMC1VRFhiRUN4VWZCajRMLXJlZU9sdkt4VG9PUXM0RUJBTnQweUszU0pGbzZxUlMwTDBIUXJkQjVPLW1kTjd6NHcwQUZLOWJ5dEZrMzdMMUx4SjFvQTZLVWRlb2xLVFEtbWtXWUk1UWtKeFNXYQ?oc=5",
+      "source": "Screen Daily",
+      "published_at": "2026-12-06T11:51:42+00:00"
     },
     {
-      "title": "Scottie Scheffler tied for lead at Hero World Challenge, Tiger Woods improves but still last - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORlZQV0FGOEZfR2hZMFBfaWJtb0lhbWZwOXE0b1VJTkhveDBKVjZGRHU4QXBRV2pYSmpTakZIazRGb3Y4WDBGREU5ZzlTOTRjcjkwbXlfQ1dMT0FLdnc1UXByZWVKWjRmcXV4ZksyaFVsVXBEV3pvZ1dwMnpyZ0pvZk9YSUd4WGZFdEVySzdiSWRNTkotMG8zWVVKcWZkaXdhYVI0dlRIeEk2alE?oc=5",
-      "source": "New York Post",
-      "published_at": "2026-12-06T03:31:00+00:00"
+      "title": "What The World Was Like The Last Time Wake Forest Won An ACC Title - FOX Sports",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZk4wVlRRNXlqQ1V0ODBNY2dGV0I0NUowc3U3WURQaEs2aTBhaEszTUJvakVpN1NRS3pqbG5vNzVMTGI2cURhb2dwQ2NwSS1fMjRSdnE5NXMwUEhNaTlxNTU5aTU5UV9TWkZVNGJncHJWUkMyMnlSQ050aktvdGVvM2FXQWZvMUIyTURKZnN4ZDdnSlZMcnVV0gGXAUFVX3lxTE9LNk1TRFkwYVRsY1p4UlNVdm9BYlpoSEU2Ny14RmJCOFZOb1pzVDJIXzNSVE9tRmM4aVJ4SzQycGt2MnYydGFJX1FjRF8yVklxV0VBTjVZM1lBSHRVcGN4TTBYcHZmVklJOG5yS08tZjd3WHpiSTdJZm0xVW13N2NoakNiQ29zU1pvZkY3S3IyT29Tbm00b2s?oc=5",
+      "source": "FOX Sports",
+      "published_at": "2026-12-05T21:40:26+00:00"
+    },
+    {
+      "title": "The most decorated winter Olympian wins record 115th World Cup race - Flashscore.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ1BZYzV6Q1ZzMkhwYnUycFo3SVpvNS1xUFRRNWRZWmtMVFN4eUFJc1NuNlhaZWtucVkwOTBwc09JTkxHMnY4ZEg5RWpFbWdjbzNJX0tvcllxRjFMLXlheTdQdlU2YUxkRHdCSVF5ckNUZUw3WWRjNC1wTXNvZGUySlFTa2d2RE41LW1TSUhfN0c4TU1MbG5hWkZNUTl4Z1BqamIwLUhYMkFzdXB0ckNCd1g2Yw?oc=5",
+      "source": "Flashscore.com",
+      "published_at": "2026-12-06T13:16:02+00:00"
+    },
+    {
+      "title": "Norway win biathlon World Cup relay in Hochfilzen as France take fifth after penalty loops - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42N2hfUk5WQTFFQ2M3d01pdEdtQXdUUnFmY2lHUFZRRFBEZ01sQXdrcXcybThYY3M3WjcyZW5wQ3ZNQTBCTmg1bl85cndWY3c?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-06T15:21:00+00:00"
+    },
+    {
+      "title": "Scheffler and Burns share the World Challenge lead with stars lined up behind them and Woods in last - AP News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUpFajZaR0htTWQ1bmloUVJLLUFPUnhNRHdUVGRtUk1SbEMyNkpsLTc5aUhqakJCV2JFaExfNnQxVklBU0JXUW9FODlodzY0aTBWaFMtaVRFbGJxbmlFUk1yOEdFNlRnZnlQSF9WbENaUEVoR0RNMk12SG9KanctSzZHeW5aa0FscUo3cE9BdzQyNk1Sa1hFMkZzczFzMkZzaTlWVG9CMzFuYmwxWW9N?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-05T23:13:00+00:00"
+    },
+    {
+      "title": "School assembly news headlines today- December 7: Top national, sports and world news curated for you - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFVTRTZNbWhCT3VyOEIwVU8tVTVJdzc2ZzUzREZXaEhxUURCaVRKNWFMb1dqNkl0dlZuR01xd3VJOTdZWnVDLXhhcDY5VXN4ZDhsbjFLRzR3QWR4Qjhpb1I2WTVITHBiWWF3M2VZb3lTZ21scG1BQTVwdnNBWUxqMVNDaWpGVW1rdGZBTFJXbkFNM0x2N2paYUhkRFRkb1VoUHQ1aGZwVlBhMHNwOUhVeFo2cThQSGk3ZFFGYkktODMxbmJxT2NUWVRqeFlnYXdDTjV3MnN6M3JuQXVPTTJXd1ZIQ2dEUQ?oc=5",
+      "source": "India Today",
+      "published_at": "2026-12-06T13:10:35+00:00"
+    },
+    {
+      "title": "USWNT schedule 2027: USA women's soccer games, dates, times, live stream and TV channel including World Cup - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUEk3SUJITm5uaU1UcnJpMV9zUGgzbHhYZVloMmNuMEpzcHJzQTdOTGdxN2gxN1FTMFJmWFRUV2pxenA5cXltQWlfOFRFYXFJdEttYU9weHo3M1QzS3dRanVreEdtcC10YUlNdll6dTZqUlQ5WklFVVJvVzV3SXJ0UWpqTnpVM1JLTE05YmlUVUxMbER3UDhiQVBwVTItbkFGdk5vZE84S1Y?oc=5",
+      "source": "Yahoo Sports",
+      "published_at": "2026-12-05T21:52:00+00:00"
     },
     {
       "title": "China's Guo makes history with back-to-back breaking world titles - Xinhua",
@@ -51,22 +153,28 @@
       "published_at": "2026-12-06T07:56:15+00:00"
     },
     {
-      "title": "The most decorated winter Olympian wins record 115th World Cup race - Flashscore.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ1BZYzV6Q1ZzMkhwYnUycFo3SVpvNS1xUFRRNWRZWmtMVFN4eUFJc1NuNlhaZWtucVkwOTBwc09JTkxHMnY4ZEg5RWpFbWdjbzNJX0tvcllxRjFMLXlheTdQdlU2YUxkRHdCSVF5ckNUZUw3WWRjNC1wTXNvZGUySlFTa2d2RE41LW1TSUhfN0c4TU1MbG5hWkZNUTl4Z1BqamIwLUhYMkFzdXB0ckNCd1g2Yw?oc=5",
-      "source": "Flashscore.com",
-      "published_at": "2026-12-06T12:59:10+00:00"
+      "title": "Marco Schwarz takes first World Cup downhill podium with second place in Beaver Creek - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MdXh5blVmZzFHMUhqTnRWejMtaVkyeWFYMlVlNnJzX0NxNXYyNjVFLUpsY1VfZUNKckg0VkVHQUdhaUgwaTByX1JMMkdYOWM?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-06T11:50:00+00:00"
     },
     {
-      "title": "Nedbank Golf Challenge LIVE! Latest scores, highlights as Justin Rose, Bryson DeChambeau chase DP World Tour win - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQc0pLZkt2eFhucnJvcEhZdGIzVG5zaFA1czNyZ2FNVkFNRFZudTRHTWloMWRNN3JFQkpZY21QeFZrMG9NYkRZRU03V0F3QXdrMzBMTktxUW1kaERGRnhQcWZ4a0txdFB1Wm50T1NmZGI4VDZQZUhlVXY0b0NnTGtpcjlYdGpRU2tYTWFhanpkbEN4M1VodnpQZVFmd3B1eGI4bGcyMHhPMVJQdXJ0OXEweXdMQkY0Y0xma0YzWnpRU1M5dU15YVNhWmVzd2pnZ1hGdzhqLThEb0tBNEZLekVldXB2UzhvaGRKbG1ObHdOUlk?oc=5",
+      "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
       "source": "Sky Sports",
-      "published_at": "2026-12-06T08:48:32+00:00"
+      "published_at": "2026-12-06T10:04:04+00:00"
     },
     {
-      "title": "Love-Powell 4th in season debut for US in World Cup bobsled, leading new American pilot lineup - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZEpLbkFNbnFXTHFSTW54b29nWkRYcENtQ1JNTFAzdmZxNGlJNzNBM0pobEN3X3Naa09mS2lObW5fbnBqczd5Nm04aGNlM0hBemlyUmZFSEFiZEpmaGNqZDJsSFBfenN6ZWJWS3ZHbHZIODM4dUZ4UDhyZ0hWN1lUZWk5Q3NxTkxESlJlcnNPTy1kd9IBlwFBVV95cUxORWN1LWdtYWRDamdHR2hUZE5JT1M1ajNfSXNQOEs4ZmhGZmhwS083TmJNUS0xWTNBR3BGY3ZnZFlaWEIzekFoMUJYdjVvYW45WC1xTHZHcDFCMHJvS1FJNVdmYmZwUmhHTzYxd2Mxakdjai0zQ2ozdTUyUzZzTnhoVHdrUk42SnZMN0V4T19hcmdfRS1yNl9J?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published_at": "2026-12-05T16:22:17+00:00"
+      "title": "Coetzé withdraws from final World Swimming Championships event - SABC News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcFNnVi0zdHBBemJsZ3BtRHZBY1Vjd3Z3c2ZuS1JKVUhtdWpnRzdmQXV0dWRMLWU1QXJIakJlMnd0dnJvbGMzQk1RaUkxeXVXbTRrVGZiWEJNYnYwQVB0RkJzX19EZUE4aU5nblNQZzBvaFpMX1dLUUQxY0ZjM0VGWFpkYm5XYmJEeW13a2NmOHVRSVZqU0Q0bXNaUmRRQQ?oc=5",
+      "source": "SABC News",
+      "published_at": "2026-12-06T14:11:42+00:00"
+    },
+    {
+      "title": "Israeli gunfire wounds 7 Palestinians in latest Gaza ceasefire violations - Yeni Şafak English",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUkhEU0JIaE8zaF9fV2lMd1lOM2s1WU0zU2VMc2xmT25KMXA2U1B2d0NLYUJ6UHJmNVRQR2tWaEtlTklHd3dGVkZmTEw2WFJCSFl4ZzQydWV1LW5GdHNGNGpkazF4TklWaUhyMXN6aFpXTUVrUHBMLVhlTzJORzRucWpiVGhTSkNHT1l0dDRVd2poR0xHOXRPLUlwS19TaVM4ZG0zYmlJWHlFYjNBSmRsU0FR?oc=5",
+      "source": "Yeni Şafak English",
+      "published_at": "2026-12-06T08:01:44+00:00"
     },
     {
       "title": "34 Women Break World Skydiving Record by Joining Hands in Midair at 165 MPH - Yahoo",
@@ -75,58 +183,16 @@
       "published_at": "2026-12-05T22:00:00+00:00"
     },
     {
-      "title": "Judd Trump to face new world No 1 Wu Yize in UK Championship final - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGhZTzdJZlJ3SlpEOWl2VzE0eU9aUlZqOXF6OUFHYWQzVm1sVDZTaWxRNWRUT2xvN3ZUZ3VSd1BDVUV1VXdDRDFLbDY0NjgxNEtyZkVNZE9HRjNPOWZEcUVOV1c4cHRaeEpmZUkyYVFmSWdRZUJfdmwzUVFGQk1sWmlSUUNFNG1fOE1oLUFRQ0N3QzMyV3Y0NXpTeEtOeEV4?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-12-05T18:03:00+00:00"
+      "title": "Iran war live: Gulf stock markets fall as Saudi-Houthi hostilities weigh on investor sentiment - Arabian Business",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+      "source": "Arabian Business",
+      "published_at": "2026-12-06T13:23:59+00:00"
     },
     {
-      "title": "Taiwan among top 10 world’s safest countries - Taipei Times",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZQzFOUFBySEFrV3A4RksxVHV0VmdXSUJ2SGk3RXBzU1hmVncwTHRCNlFDRHBxWlByQ2VaZ1RTZEctY3RmcXN3NFF5WVBNajlzUFFBaXcwUkc4LXZ1dDV2Q0FYd0s4YVF3WkFhSXU5T0d4c05PR1FHdmp3?oc=5",
-      "source": "Taipei Times",
-      "published_at": "2026-12-05T16:00:00+00:00"
-    },
-    {
-      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-      "source": "EnergyNow.com",
-      "published_at": "2026-12-05T17:09:24+00:00"
-    },
-    {
-      "title": "Bristol hot air balloonist breaks late husband's tally to reach 128 flights - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Fd29tc1BGRUljRXBBXzhRbHJIengtd1JUdW9FUkhEMTJROWV5bDZNeTFmS2RGMS1ha1cwQ0pxWlYxRnlzYlBxUFZSNU81ZzBrNkpDQ3hjM3Z1VlU?oc=5",
-      "source": "BBC",
-      "published_at": "2026-12-05T15:06:16+00:00"
-    },
-    {
-      "title": "US launches more strikes on Iran as standoff over Strait of Hormuz escalates - BreakingNews.ie",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUWw4bVRjckpmR19td3NLd2NBTVgzejVHNnBiUF96M1VvMXZ0YjBubVd1NUlBblBUbTZSSmxDemd0SDJDLUNQbnB2dXdsUDRHR3hQb3BQZVdzSFotQkNXcjJVVUI5UV9NTHVqbDJ2ZkdrbTBRTEtZbXFiSkdXSTZzcjNRZE03VF9US2c3VmJPU1lYT1pCT2dPaVJNUEZFTFVOM0NNYTRHbW9YUFU4MDIzaUpWZ1hYR3J4dEV3R2hTQkQ?oc=5",
-      "source": "BreakingNews.ie",
-      "published_at": "2026-12-06T01:14:50+00:00"
-    },
-    {
-      "title": "Odermatt wins 55th World Cup race in Beaver Creek downhill; Franzoni fourth - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAySm9ISW9HWTFZQmZWQlBBNWRNb0h5MU5VbjRXWS1iVjBlRXB4dkM2bzVQTk1BT005ZktPeGtCU2UtMy1YNklpb3RYX2VYbUU?oc=5",
+      "title": "Anze Lanisek wins Wisla Ski Jumping World Cup as Poland's Tomasiak takes 10th - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tRTNQRVFUOHJ1TmFLc2VlQmFRTDJxQ2JIR1VZaF9jS1ZWTXphZGNiY1VRVzlMLWFmWnQyTEZPb1FIWTYyenE0aXlfOGdudEk?oc=5",
       "source": "懂球帝",
-      "published_at": "2026-12-05T20:19:00+00:00"
-    },
-    {
-      "title": "B-Girl Royal defends Breaking World Championship in Paris - News.com.au",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHpLR09mRnFIU3RiMGtPZW5fQ1FJd1dVc0Z4NHhPeHh6dmxZajZSUmdFcVVqbE91OWl6Vk5xVVJHRXFmZ0lwTTdXVmFISXhfWlNoMVNJMjQ1cHlkTE1RTEpHVm9ZY20zQ2tjdTFpNVltX2lGbjZZMzFna3o0WERGVHFkWGduc0RXbzZFaVZ0TEhMN1BOS1BtWkMzd19BREVpcVpaSXJQb2NLN3liamp2QUVDZ0NXRXVMYjVGZWxfQXEySGvSAcgBQVVfeXFMTktWN2JSMUh6Z0ZyNnB6RFRCRllWdlZGMTRlenlTa0FQVTM2ME1PT3Z5RlNMT1phX29qYmJnRVkxZ0R1S3JTczMxLWpPc1dfS0hHb1M3RW56dDVqbHFWRFBpYjNIVmZNYV9uNm9zc3VGVnlSZngzNF9uVk15ZU15XzBwaVQ0Nm05U3FkOEdBQlNNRzM1VENNOWZuZ3hnT2kwdEhoS2liN1N4aXFrc2Y4aG1CcTlFT2UteEllRjdxMXJWUld0bllWNFk?oc=5",
-      "source": "News.com.au",
-      "published_at": "2026-12-06T02:41:58+00:00"
-    },
-    {
-      "title": "Raphael Haaser wins Beaver Creek super-G for first World Cup victory - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QeEpWdDlRckdOMlNKTWtCVlhrMHJQbXlrUVZNS3dtVExqbUFuSjR6b0UtQTRlbkFIaExCUERUT0dDNDVKWUlQYXVzMnlET0k?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-05T22:34:00+00:00"
-    },
-    {
-      "title": "F1 world champion to miss opening day of Abu Dhabi GP for 'personal reasons' - GPblog",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0JVQWNwODBBT0N6b3p6UnVOZU1EWEljRTJmUzF3VVdYVEFKLW9uTjd5VS02alNZeFoxdlRXSFlJa0xVN0psVXdGeFJ4SXBMa3dXWkIzLTNsVXZwZXNmQ0ZGakhXR2Z4bkVPcHpzWXJsQzVIN2IwUHVHV3dIcjAxT3Q4X3ZPUFJXYTdtWVJ5NVJzN3ZScWtYQ3BCTm1Ta3UyOFQ2aUh5alpFcmZwVjNXWkdRQkE?oc=5",
-      "source": "GPblog",
-      "published_at": "2026-12-06T01:47:25+00:00"
+      "published_at": "2026-12-06T06:19:00+00:00"
     },
     {
       "title": "India A's three-match T20 tour of Nepal postponed indefinitely over World Cup qualifier playoff - 懂球帝",
@@ -135,82 +201,16 @@
       "published_at": "2026-12-06T05:04:00+00:00"
     },
     {
-      "title": "Fir real! Couple decks their halls with record-breaking 650 Christmas trees - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdkc5VzVjdkpGemQ5WFZ3MFZfLUs0dkdRM1VJSWlBNTN3a2JHU0pCaWE3MkxNZnAwemhSaFRlNUhjV1NsUkoxdFNHdkhpMFJqNmNra2xaMzhWTU82MjJMYVFwNGRHd1Z4RE9fUUpxOHB4cmNZeUVPNUg4V0tReDNZUzRFdTN1Z0o4ZmdPZ1U3cUNNU1M1MGZkLS1URnI1Ukd5UEhJNUpFME93YnRF?oc=5",
-      "source": "New York Post",
-      "published_at": "2026-12-05T15:42:00+00:00"
+      "title": "Travis Head ranks 2023 World Cup final 137 against India as No. 1 career moment - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84ZlplQ0dRc3dRQ3BsNGZtOXBfQlE5dHFqbWVmcFMtYzlUSUtXNHJSd3dWRjhfb1NtTEVGUGV2TXZlR2gyQ3E3Z1EtdkMydFE?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-06T09:19:00+00:00"
     },
     {
       "title": "Nepal face Uganda in Kirtipur seeking first win of World Cup Qualifier Playoff - 懂球帝",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iQWpLbFlLVVBEQ2hHRmFuekFvWnhjSHh2UVl4NUw3R3BZTF84eGNibzZsby1FbzZWaXU0TUlGVjRBd2JfNkcycWZQbTRFTEk?oc=5",
       "source": "懂球帝",
       "published_at": "2026-12-06T05:04:00+00:00"
-    },
-    {
-      "title": "Poland's ski jumpers score just 27 points at Wisla World Cup, worst home result in nearly 20 years - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqWnJRV04zSnJLOUZQVmZnTncyajFPMkZWRUpJS3diX1ZGUWdza2hVMzA2MlNzbG5NSzhkYXA5VFo2QUhZRzJSNGtyNjNyXzA?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-05T20:32:00+00:00"
-    },
-    {
-      "title": "Moment: China’s B-Girl Royal dazzles in Paris to retain WDSF World Breaking Championship crown - News.com.au",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSEpkeEppN28yUkN6aG9KczFVNzU3em9TV1gtVWlYY183M2ZsdzZlOEFUZ2ctZGpkb1d1dGJaclBxcGpwVXJLQnpWLThTRV8zXzBfTGpVaUxvX2czV0FDbVpFRjNXOVVldFZzUkhrSmV5SXdIeGVNelhmWHdqdjVxMkRWZmhJMTdtYWVMWWZycGRVU1dIZmtmZFFTNjhsQ1k3Q052SHlMelplanFneVE5RWtYNHlWcEpKQ3RLN1M4V25vMjZiRE9DWXVVUmNMM29pendMQjIxSm1NRUpmS3BmT2N0WmZxZ3RuaUNkTTVEaVNBd9IB9wFBVV95cUxOZWJleXJvT0I2V1NhR0hGMkx5aUJublVSWTF3cUdZRHhRdjJYNlBRSEJjUTlRSkhEOWlTWjZnUXhLN0hleUdVQzRReDhJZTlmZTdocHBKMFZRbVlVaVFyQVFldkVoMWNtc0R3b1kyOGZGX0dGTTQtN1UzTzctOEtjZEpFTENvRklob3N4cGZUREE3dkt4Q1RHWXRObnlpV005U1RuTkVJakxicmZoTXE4djJ1eFpOQmJLUWJlXy0zUUNQdHpMNXQ1S1I4ZTkzNktVSVRxd1REM1I1MUxqSVUwcTVvVEhLYUJteXBIUVF4NkhFTzJRRU1z?oc=5",
-      "source": "News.com.au",
-      "published_at": "2026-12-06T02:09:28+00:00"
-    },
-    {
-      "title": "Maciej Maciusiak: Poland's morale dropping after worst home World Cup showing of 21st century - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2QnAxX0J0RXNoSzFOR2xfb29jWTlYajE1ZkJmWEI5WGtrbmQ0dVJyem9XMmd4TG1GUHRENmRfdDJpVk1Za3hPd2VhWjhQbFU?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-05T18:47:00+00:00"
-    },
-    {
-      "title": "Quincy Wilson Makes Noise Across the Track and Field World After Breaking Yet Another Record - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nal9TZGFTUl9ESHh0NzhwT2RtSTFKaTZ3Z1FnVDlhYmEzOUFuTmY1ZU15endrM3V1RUFoUmpMcWdLdU1VOWJaSWNvQ0l3VTlzYzlN?oc=5",
-      "source": "شبكة تواصل الإخبارية",
-      "published_at": "2026-12-06T00:46:42+00:00"
-    },
-    {
-      "title": "Kacper Tomasiak takes season-best 10th at Wisla ski jumping World Cup - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpTldzV1FqZkI2VXZfT001MkplRm0wX1NJQzFNN3ZtR0QyVE1CZWlLd3R5YUtTWG1CRFRaM0kxM25aNmIyYnllSnZ6NjcwLTA?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-05T17:04:00+00:00"
-    },
-    {
-      "title": "Anze Lanisek wins Ski Jumping World Cup in Wisla, calls Poland his second home - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84OFdMR2dEendiclNfVDZqTllqTFROdXBsaWQzTzJsRnFLbWNsRWlFa1hMandpRXp1bHliUlhLa2hCYTdrbVl5REtCRS11QXM?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-05T18:18:00+00:00"
-    },
-    {
-      "title": "Kacper Tomasiak only Pole in top 10 of Wisła World Cup trial round - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5keHFjaHE0UVdkNFE3S0xXVWl3U3g4UGtqVDc3WFoxeTl1a29wTDN3VGJ4ckk1dUY2dk55c3Z3QWhCQjNlV09NTTB1TGp3S00?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-05T15:05:00+00:00"
-    },
-    {
-      "title": "Zniszczoł: every Poland jumper wants to reach Tomasiak's level after Wisła World Cup - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yeDl1SGFkYlRRdTk0LXhpa0JvNXBENFRiNGh1dllFQS1DNDV2VXhVWTRNZlp0c3g3Q21iYjlpb2hlaUg3RFpKOXF0SzdOYmc?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-05T17:20:00+00:00"
-    },
-    {
-      "title": "Katrin Beierl wins first Bobsleigh World Cup in Innsbruck monobob - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Uak1qalBQbUo0alF0SWtrbk5GZkdXeDRzcFAxTV9NT0JFYjVyaEVDdFlLempNTFMzeHRReGsxUnNicTJRQ2RJUS16aGx4ZXM?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-05T16:05:00+00:00"
-    },
-    {
-      "title": "Anze Lanisek wins Ski Jumping World Cup in Wisła as leader Stephan Embacher finishes fifth - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BV0JEZzJoeXpDaFZlWnV2b3VORzJkS253Tk9nbEV3c1N5NkNvOGVhTU1tQUMwSDhrMmlkbDVzWnpMUURkd1RqRk9VeTBFWDQ?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-05T17:20:00+00:00"
-    },
-    {
-      "title": "Edvin Anger may skip Davos World Cup after broken pole exit in Trondheim sprint - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nZzNTU3QxaVBacWtaNmFWSWxkOXRKTG1IQ1ZYWEtHSE5lOHVEdWl3QlpxT2VQUTZDSm9rcUtpV0VtNjBMNm5DOGZyOGZ5ZjA?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-05T14:21:00+00:00"
     }
   ]
 }
