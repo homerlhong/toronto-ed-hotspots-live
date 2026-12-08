@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-07T12:48:14.502579+00:00",
+  "updated_at": "2026-12-08T02:43:53.003267+00:00",
   "source": "Google News RSS",
   "articles": [
+    {
+      "title": "Trump threatens removal of US troops from around the world if government shuts down - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzhKTHFPTDE2Wm1BcUtESUozZ2dRdFFoUnRnUk51SjRWV3RTSmNDbFV1d2NvaGtwV3JPeVhsN0hHUGZXc0kzZ1ZDeU5JVUgxRmxHQUJOVWhFYnJWczFYWkZFRzNjRGJGNGxqMnV2cldySzBZNjNJNzRwdnJyX05ibWo5bVFUUTNnQkx6aTRaaElDUlBHd1hRNk9xcElKUDh3eXU1ZTVLTdIBrAFBVV95cUxPcjJLaXRwUGlBVTI3RHE2a0swZmtwMU5FTldIX1BxbEdjUTJ3cUsxcmo2MXRwSlRRMU9kMFpXX1NfSUlYU0l6MVltQS1iTkctcnd4TUNsMmtWajh5dFpTOEx6YWFQNHlrbE5iRmJqNnpTRUljNE1NUHkzQlZrQ1I1d0ZXY1F3UVJWQUltVmZCX2RJdnRtRnpBRXdCd1JvdDFQUzdFVTBfYmllZGdr?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-07T21:43:37+00:00"
+    },
+    {
+      "title": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage - AP News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-08T00:26:00+00:00"
+    },
     {
       "title": "Breaking Ukraine’s Will - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tbEdCX1FMTkVnT1pTQzJwUFc5QjE4MzdjQnpnN0xqQ1FQT2dQamE1OUVhLS1kUzVnekY0eTEyTDZwQWsySnZMMHVTWm5jNUFYTTUxZmpqbjFPYjdWenU2UnVydS1xYU1hX3hfSnJReEtzazRtb0FsbWp1TQ?oc=5",
@@ -9,16 +21,52 @@
       "published_at": "2026-12-07T05:46:00+00:00"
     },
     {
-      "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-07T10:58:49+00:00"
-    },
-    {
       "title": "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGRFTmFSaFd1bXg0Q3BFUUJQZDd3MlBIbGlEZmFTV2FOMGcxMDNaSndMdU92WVA4RThSTW8xbXpuczZBd3UzSE4xQkNsQXp2RUdXNHh6Unh2dnRnMmhkNGJGV3lnOFdjeDF4djh3MmdydDNPZjFJYWtTUVZ1SHhOR1gyYTRaS2pKdThSdy00MUtNci1WTGd0NUJ5TzdLbUpMdkE?oc=5",
       "source": "The Guardian",
-      "published_at": "2026-12-07T11:53:00+00:00"
+      "published_at": "2026-12-07T19:26:00+00:00"
+    },
+    {
+      "title": "Breaking News - The New Republic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xSkpzYkpQeC1iNDJjbDNpdlRfYTh0SjFBdjVabWNwSElpWEdkMWpGVGVZQ1BiRXBHaHI5NXFYR0tRdTRYRFRNRVVWZkRQelRXTDZ6NUo3QXl2UW04UkV3?oc=5",
+      "source": "The New Republic",
+      "published_at": "2026-12-07T20:53:57+00:00"
+    },
+    {
+      "title": "Tracking the world’s last DC-8 - Flightradar24",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcEk5TmZ2M2tlWm5xYW5xTUFUN0JSX1lPT1BzRmxubk5Wa2tOblFobXI3VDFaVmE2a3VrdkhRVjUtODgyaW9hZWluQ0JmODdMRllWZ1VEQlBvV0RZUDJpZTljdTI0d2pKbUgxOGVWY1kzN0I4YjllX2NlOG5RY2Y3V0xXWEJKUQ?oc=5",
+      "source": "Flightradar24",
+      "published_at": "2026-12-07T21:40:17+00:00"
+    },
+    {
+      "title": "4 Current WHLers Named To Canada's 2027 World Juniors Team - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFo4YzNRWnZnd2t5SFNFUUotNUI1bGhjNjNOVnR3Y3N2X0hCZmQ5VjRscGdHbHg2a0JWTHEyOWJ2VnhkVXRxb1VMbzFCdUVzdTVTNks1b056UWpENEphYkM2cVNoMWJKRGs4MGNRNElBcGhoS2tnN0xDYVN4Ulo3c2FXOWxYdi0ydS1lc0Nn?oc=5",
+      "source": "Yahoo Sports",
+      "published_at": "2026-12-07T16:12:55+00:00"
+    },
+    {
+      "title": "A man dressed as Santa takes on a marathon piano playing challenge to break world record - Orange County Register",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLYS1Dd3RUMk1WLVNhV29tRFk1RmpMZ25NcGxKa21CbFdJOGR2ZEtCbk0wZkVMYTdUMGU4bktxWE91a1NodklYZ01iSl9RdVVER3NLXzMtVm9zZFA4b0gwXy1TZjR0WmRiM0Eta3JWek43WGZnbU8xaGpPOUdTTkE?oc=5",
+      "source": "Orange County Register",
+      "published_at": "2026-12-07T16:42:27+00:00"
+    },
+    {
+      "title": "China's breaking champ takes a spin in Paris world championships - CGTN",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObWpKN3ZHRlRVTEFseTFKb0ZGaXRDTmJMZHVqcmxCLVRYcWp6c0c4dWh1cHhhcm5tLUZra0dSemdNQWZYZlVyMFlJaDJ3RE1rX0hXZHZNeGUwRi15emlPeHZVbGVpaWN4U19rZTZkUWR2cHNFUUtxVHAtVUZCaXhUbmVkVk05WlhGajNhM2RYcXVyOFktNnh3MkNZcGY3WUhud1dtbTNvWWNpSmJuRng2YVlpRlFza0JzR09IclhYVFo?oc=5",
+      "source": "CGTN",
+      "published_at": "2026-12-07T13:40:48+00:00"
+    },
+    {
+      "title": "Top Columbus Blue Jackets Prospects Snubbed From Team Canada's World Junior Roster - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnAwbVA0VHRkLWh6OWU0ZVY2OTlpZlBETUl6MDRhMmpYZ3lTWjV6cXF3enJSbHZrUnl5X2FiVzA0OTh2XzVCbzg0WnBycTlPQmxIMXhRZGZVdlNJckxoSGw0T1UwNERQcnJtUm9LeUJOS09faEtLbktsU1RtNFZCb0JjOTZfZEdFZ1J2OTl6MDhQRVdU?oc=5",
+      "source": "Yahoo Sports",
+      "published_at": "2026-12-07T17:42:10+00:00"
+    },
+    {
+      "title": "Tiger Woods finishes distant last on golfing return at Hero World Challenge - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWUdubE5PcmNqTHpfcDJFT1F5WXlHbVRNZloxNzVYeElpMUxBX1RRTThya3VtMkpZRUVwaDhiZmZueWVWRDBKMks1aUFMOVA0ZTZhTUFIOEI1MDQxOTM5azYwOTNGX1htOFotNDJPc05iNHUwbFJzNzFBSmM5eWhwbEhuWjFTRmEzNGM0bFJJeC0?oc=5",
+      "source": "Yahoo Sports",
+      "published_at": "2026-12-07T08:26:52+00:00"
     },
     {
       "title": "Record-breaking haul in Beijing: 32 world marks fall at short-course swimming championships - Yahoo Sports",
@@ -27,112 +75,76 @@
       "published_at": "2026-12-07T10:51:24+00:00"
     },
     {
-      "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died - AP News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-07T10:44:00+00:00"
-    },
-    {
       "title": "Record-breaking haul in Beijing: 32 world marks fall at short-course swimming championships - The News-Enterprise",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQSWdMTm10eUxNUmF5XzhJVUg5eXlPdG0yRkQ2aTI0cGFlZHpaZ2toMUhlYnNReDFuRks3Mk16SUVrVk94dEtkWWVSRXByWXZZSG44N3VyRjN2QkhuZzZXMVBtVFFBaE5jZFdXT0VWdlhSTUx5NHpxNGpGN2RKY2lXeGg4SUgzOXNMS0JGUEEyY2pyVmx2ZXVUdC05UHk4Ynp0Z3NGS3VpX1RzNzZQNVR3dWF4RnlYTW13YVBPNThicWVUX2ttRk1lazJ4SjQwQ04xLV95VHM1ZEZBYk1LVWgzZzFzbnRmSnZpNzlFaHg4eEoya2Iwd1p1SjBBSlpxWEZwUFRfSWRrSWZoZEhEUGpzOFZMWThGXy1HTGRDYWF3?oc=5",
       "source": "The News-Enterprise",
       "published_at": "2026-12-07T10:51:24+00:00"
     },
     {
-      "title": "Tiger Woods closes with 75, finishes in last at Hero but still optimistic - ESPN",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb3lEUFFKZ0VmMlRiem5hSUtNalhmSE5wb0V0a1owdmhoS0xCYUt1Zk5JR1RnNlZTSU9FMFgwQ2xtQ3ZIYmY5bXFPWWloZ1QzVGs4a3JUSmxsbjFsNGYwWGlYSkF0bHJiRGpST2o2ekoxYVlKSEZWaEN3R2l4azA5aE1SQUMycUpuajVKYWpjR3RuVnlMR0VCZkhjeVN4ZVNO?oc=5",
-      "source": "ESPN",
-      "published_at": "2026-12-06T21:16:00+00:00"
+      "title": "Magic: The Gathering fan sets Guinness World Record after collecting more than 159,000 copies of same card - KRQE",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOTkwRFM0VWhXSFp3WkJIQ3M0SWxmbWY5WWZUZGRUYk15NzYzSEFnQ0RZSnZObkRTM2FQWFVxSng3Z091RTNhYmFBaDNnYlZjVEt1YWJyLUhiWmlLdDAxRk5Vb3dXRHc3Nkk0MGF5R3A3cUtTS0FienZkeGhNRHJyRWVsQkVNSEFPaHo1Q2k4NFlLLWhrdThETW9QRU1PaGNmUVdBTUF1VTFZNkYtMHJ2OEZHLTdtTEFWU1V0cVlPU1dfOUd2Rk54cEpveHNCVkFE0gHQAUFVX3lxTE85OTBEUzRVaFdIWndaQkhDczRJbGZtZjlZZlRkZFRiTXk3NjNIQWdDRFlKdk5uRFMzYVBYVXFKeDdnT3VFM2FiYUFoM2diVmNUS3VhYnItSGJaaUt0MDFGTlVvd1dEdzc2STQwYXlHcDdxS1NLQWJ6dmR4aE1EcnJFZWxCRU1IQU9oejVDaTg0WUstaGt1OERNb1BFTU9oY2ZRV0FNQXVVMVk2Ri0wcnY4RkctN21MQVZTVXRxWU9TV185R3ZGTnhwSm94c0JWQUQ?oc=5",
+      "source": "KRQE",
+      "published_at": "2026-12-07T14:31:57+00:00"
     },
     {
-      "title": "Record Breaking Night in Beijing Marks Most Successful Short Course Championship in History - World Aquatics",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3pFT0hudjQxNFlLM0kxSVoyTmdaQlZYX0FXUEN5YWJQdTVScE01TmFNYzlLNUV0N1NZY09YQTdYUW83SXBPcXkyT3RRT0doVHVVeDN1cy1BSF9CVkhNeTg4cVMxTFdrWVlsWnpYY2lqS0h4d2ViLURVelF1NlBzaUxFQ3VrOXpIeW5rLTZxVFRlOGlyVVp2cHY4SVRfQXdBNENJVmRtSGtCaGphVVBNYkpjVVpWU3JLTW9PQlpKSkNHUjFERXR2Umd3ZmxQMUk?oc=5",
-      "source": "World Aquatics",
-      "published_at": "2026-12-06T20:49:43+00:00"
+      "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSThqMkZyMnlmT3hjMTJVNEVieUhyWE9IdUF5OENxTzU2TTF6UEd6bm5PUHZFNGI2Ym4zbnVQbWRyOWhfUzNjVUcxSGYweFVBTGZDZmlNRmpxRHFEbTJYR3lNd19JQlE3clpybFlFXzZNTDZ6b09wUURWR3lOTGEycWhual94YW1fYUxJcTJCX2huNUxTTTYxeTJybmhCN1JjLWlLckI2ekdNdURJbV9ydGplU3hDeWx3dmdOSVA5VWFzUQ?oc=5",
+      "source": "New York Post",
+      "published_at": "2026-12-07T07:17:00+00:00"
     },
     {
-      "title": "'Perfect' Odermatt wins Beaver Creek GS to break Swiss record - International Ski and Snowboard Federation (FIS)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHJ2MXNCRVF4NGRxU2R3RlZfNVNhUlZaUEVmUUdRbGZXNXhGRUpUVjhlSmVNUXk4X2FiaC1YSlQ2RXpIVDAzNVV6dEpxdUQxMlY0RXAxaWhPaWRna0MzUkxuT3Z3c0p6ZVlobTkxRTdVTFNxQlRHZnRPQms2ZVh4RkVGT3FlSEZSYk44VXNNYkJ0TmxoMEc4OEtZOHN3eXV4aWVEeA?oc=5",
-      "source": "International Ski and Snowboard Federation (FIS)",
-      "published_at": "2026-12-06T22:28:10+00:00"
+      "title": "OHL Representation At The 2026 World Juniors - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPczNVUVBWSHM1T1J4cFlyYXVjVW0xSXpIbm8wTEVEYld1RVg1VGE3bFc0eVdvSnFXcnl2cEdnbTJMN1RhVGZ6aGhZZVVhNGlSMzFabjdDZUtnLU5lMUlkamMyYWduQlBhNi15RXlUM3J2MkU0SS1JaFFwQ0JBYURrazRXRmsxZEc1YmlmQ2xR?oc=5",
+      "source": "Yahoo",
+      "published_at": "2026-12-07T17:38:32+00:00"
     },
     {
-      "title": "Highlights of 2026 WDSF World Breaking & Hip-Hop Freestyle Championships - Xinhua",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrQXBYTjhRR25QYkxBSWlHNXhZOGV2S3FzX1BVSk1tMG42cmxMZ2JpV3Z1UnM3UU9lVGVpUEgzT09ZWjRET1JHMlNiY1dwclhYVUtHaDlTNnM5dmNhcHExNWd6V2R4QmpqTlMtSFRSN2NfdnVCX1FJVjZpS2Y?oc=5",
-      "source": "Xinhua",
-      "published_at": "2026-12-07T01:48:42+00:00"
-    },
-    {
-      "title": "‘Piece by piece': Tiger Woods happy with first start of his comeback despite finishing last - Golf Channel",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2RBQVhXd0dRb2c1WXFyb2h2U21TZ0dka3FIYUp6dVc0QUQ3cVQ2cmVaYXlSdUoybXAwdDRROFBkay04YmdxNWk1WGRLUEhBSFJob0ZIN0EwQTQwa0VvcVBqNHNzdUlBWF90WktTWmYzY1AycEtPckZLZW55a2kzQXNxQVZlTG14QWdyQndmLWVRcGhMMm9lX256cHRWdw?oc=5",
-      "source": "Golf Channel",
-      "published_at": "2026-12-06T21:09:37+00:00"
-    },
-    {
-      "title": "Tiger Woods finished last at the Hero World Challenge as Scottie Scheffler earned a third title in four years - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSEdjZEp4Qk1namFjbEVwWFNqcjZtUFJXNTM4d1QxcVVnZ2lkZldsS3E2c1ZjekIxTjZ2WjJHSGRaRXJzcVowYkdNTnh2RG54Umh1SGhSV3BWMEQyLXBzeXpRR2o0NDhNN3RpSDZCZjFNT2p3Q3dKSzdXZGpBMjNiN2VoMWVMX2ZkSzNSR0VYdERzYkxOdW92WkdIY0dwdjhreXpKdXRaZnVZbUN1dW9Ocm0xcVplSW9MbjRuVmxyX3pZWmNTTERPUjdaWERXZXB3YThHbGZZdURDTzJoNmkwZUR0dVZycU1haEVoOUVBdElBRm11elNGbA?oc=5",
-      "source": "Sky Sports",
-      "published_at": "2026-12-06T22:16:58+00:00"
-    },
-    {
-      "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVHh4RGZYc1J3U0JFb2lMUGkxWE9oZkpCMnBJQ1cxNTV1UWtJc2d3dHIxSDg0cFpoZnhRRVZqUFpmbDg1X2pBRnUtQkhhV2FvTlNMNlBySVM3V3pOMXJQd2czTjNNZklzX2g3N0xWZWVwWHA0NFVzRWczZHY3VTJqZGtsb3EzemlaSDNPZEUxUm15UjAtWlIwdw?oc=5",
-      "source": "The New York Times",
-      "published_at": "2026-12-06T15:05:08+00:00"
-    },
-    {
-      "title": "Hero World Challenge purse, payouts: Scottie Scheffler rolls to win in Bahamas, earns $1 million as Tiger Woods finishes in last - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSWNUSk10QWZyc3lBeUx2WlZIOVpYaEp2UFI3Z01jNUpRYmFaTlJVajRPbVloRVRJRUlBN1ppWW5KX1Y3QWF2cXY3c3pzTjN6UzlxQnhmRVJaa3NjTkZaZ3R5eF9nTEk2bl9PZHcwQjEtYlFYTTJrdE5QSjJEU1lwNEM4NU5OWVdCYVV0NnFJSkR1cEo4RzRnSzh0czliTFR4ZUROblRnWklSanNTazZ3OHVsLWlMZDczRGtJNndPVkwycktnMUZndlRNLWcyNjlxZm1HaEdpX2dlU2ZHMEhTdXpmbzE4UllYNEZQQS1yaWQ3N3F3NG84bXJ6RjVvX09YN1d4WXVZdGpBNHFhQkpVSnVNU0NJaGJVXzRR?oc=5",
+      "title": "‘Unbelievable,’ ‘Still Playing for the Lakers’ — NBA World Stunned As Thunder’s Alex Caruso Fumbles Wide-Open, Game-Tying Fast-Break Opportunity - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYnpZSE5VSk8tc3Y2LVRJaHZWd1ZMYlBEMkpOSGNIa2VWMVlSeGhqVGVHQ3JFT0VrTzd5VzZLczF2QWhLOVY0NEZ6ZW5jZ0VxUVotRldrX0FpbklIRHBpMDBKemxuaFgxMUplTWtYbm4taDJQWWZmUUJHRGo1RFFTdkpXMzFQMkRIcGpQVEdwMzRhZC16?oc=5",
       "source": "Yahoo Sports",
-      "published_at": "2026-12-06T21:29:15+00:00"
+      "published_at": "2026-12-07T05:54:00+00:00"
     },
     {
-      "title": "Scottie Scheffler uses 3 caddies to win, Tiger Woods finishes last at Hero World Challenge - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdE0xeG9iNm5FZGtjaFBvbkFoUE1IanNtaXptZ28yX3RlQ3FvSjdNMGxaY2R2eUxDWHg2RjZXVWRxNjlZeE5RRDFjeUxHZXh4X0JpMEFRVmFlSzk3S29mM0JoR1I0d25Jb285M0FucDF2SGZrXzZLYnEtWGhUOXBGUXQzZGdfbkNUTVlhcEU3NXd4R2dkYzVQSE4zWkxPajZjeEloRVVR?oc=5",
-      "source": "The New York Times",
-      "published_at": "2026-12-06T22:46:44+00:00"
+      "title": "Top Saudi And Iran Officials Spar In Rare Public Debate On War - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdlY5NjlaclNiWS00NXJjLWpQemxsZWg5WUtocDJRMF9kbjBHWWRzSmwtSW5wRGxIclNocG1XUHBYRnpiWUhYVDJiQi1rR3VhMHVlRzJYWFdIaFAwQjZjNzFMUnhHTmppLTNoTy1pQ0s0VUFZTmRIZVBNTEZFVTg5eWNKQ0lZcy1YYllSSFRWS3d1V3hPQnB3QlNjRTR0aU1HSENJZjln0gGuAUFVX3lxTFAweFBKV3pFMy14enhIT0JwTDlmWWNpMnBlcW1ua3Q5NHdpOTZSTWhfQUZENWpKRGU0Q01OWGNfRl8tZm84WWM0X2UzVFRpMFVQVjE0S2JFZmN2bHlOZ2d0b2dMYUR0ZnZkWkdRb25yWEloMEhoQXJPOVF4X1l3NV9lbktCTW1SMThUT05HcnVSZ1d1TUNvUnpGNTA3WkloYzBZbGZDUVNqdTJtWlJ3UQ?oc=5",
+      "source": "NDTV",
+      "published_at": "2026-12-07T05:19:36+00:00"
     },
     {
-      "title": "UK pianist aims to break world record by playing for 144 hours over seven days - AP News",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORlZ5dkhwdFkyaGVLbjV3cjAxT0g5M3NUaXloWk5JRC1HbHpQY2x2dUluX2dHeWREVllITDNBd0Z1Q0VKeW8tS2hUdFVURWs4eGpKWUpYbFgxTFQtemFxVzI2alZiRW0zVFhnV2hhQlE0TmcyVFFRbU44OHN6a2FFNS1aR2JwbUhuY3hpcnc5WXRRcm85bzBwSHlTc0Q2a2pzQTBaUlZzV1pwZVEyTldLeEtCVkpjT1YwZnZ5NDExcVVUdHd4NDV0SnBqcnJyX2VxblE?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-06T18:55:00+00:00"
-    },
-    {
-      "title": "The world just had its first month above 2C. Reinsurers are about to cut prices anyway - Insurance Business",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVE55V2VaUExfUFd4VjZ0dDVtNlRxTWZoSlRHS2JFOFZxODQ2QUR4eHp6Tzg3OVNqV2VlZmdWTFVUZERhRWpLZTU1YnRaWlJxeVUxVVFQQUpHZTBqTEEzZGxBNloxOF9VTTVtV3daclBhb0ZWN2g2QVNiaVlLSjN2c0JnYzV5V0lHRlJZYmR5OURxZXh6UFZzNzBnVEVMLS0xdHpGd0NKOE54SGZPOEJsbHRLd2pHNWJ5TnZ1U0JDVEFCeFhWRTBHWEgzWFJwQWYtTHVkLWNQRVJsT1pLRGFHc0hMOGpPUmRmazkxVWhR?oc=5",
-      "source": "Insurance Business",
-      "published_at": "2026-12-07T01:24:09+00:00"
-    },
-    {
-      "title": "Marco Odermatt wins at Beaver Creek to reach 55 World Cup victories, equalling Vreni Schneider - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OaEZ3Z18ybGVZTTlrZ0Fsa0F6Z01YWExPMTBEV3dic3o0SUxzeEpEb3Z6NGxVMlBERWR2RHg2b01rV0N1UUF3cXRMam9lMm8?oc=5",
+      "title": "Bulgaria's 3:2 win over United States named in Volleyball World's top 10 most memorable matches - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PRlFjVGVvdUFIOE10WWJwV010aUIxai1leUNKRjFic0VBcGZ0S2lPUFh3QkYybElJUzJBU09ROE5wRXppeEx6LWdFQ0ZaeVE?oc=5",
       "source": "懂球帝",
-      "published_at": "2026-12-07T06:51:00+00:00"
+      "published_at": "2026-12-07T18:47:00+00:00"
     },
     {
-      "title": "A man dressed as Santa takes on a marathon piano playing challenge to break world record - WRAL",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOG1ib1lhRzh4V09FY2hQNDZQUTYxWTIzZl9hc1ZnanIwc05kMHNGNjNTMFliUGk2V0ZkLTVsYXByVmdIUEFrYS10N2JxOE5PT1hhNlYwVlRoZEJxUExRbFNFcFpjZndYYTl0RnRVb3l3ZzhJUGdWZUZlMG1faGt3V0JVOWFxR3FzeTU1Y2dIdFg0bmRZdUY3VjYycGQxTWV1Znp2NmpMNnVGT05femtIazVuVG1HTS0zZEQ5aWdDMWdEZw?oc=5",
-      "source": "WRAL",
-      "published_at": "2026-12-06T14:50:26+00:00"
+      "title": "School assembly news headlines today- December 8: Top national, sports and world news curated for you - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa3VFa3RNLUlhT3RKd3pxYzJEby04YkpNdWI0dDAwM1lqNThhTGREamhNbFlUT0ZTWHRGOXo2YVEzSDZyMDRJWmxpRjRpWmlWemN3VnNBVjZiSmpZN2Z3N01OaXZWc1hGYWQ0V210TnJqa3dfWDZoVVFvNHRRckpFcXh6VlFJV1NNY1IxQk5TN1N1eE1qLVhEbmlfd2ZhYWphTk8xVnY5TVRrWndUM2QyZ281cGU0Vk5TYVdVSlhrSE1sYjBFRWMyN1BWNlNpZ3N2Vm9yVV96c0FNdEZTUzQ0eWV3a2tzdw?oc=5",
+      "source": "India Today",
+      "published_at": "2026-12-07T12:18:53+00:00"
     },
     {
-      "title": "Local 10 World News @6:30 PM - WPLG Local 10",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa1RnenpjRkZ5U09YR3VVX1VKNjBwU3RxZFVybHhrZUMzenh2VG1tbTZKLWg4ODI5UGpBZWhXNlRUbUQ5SFdSb2t0cnluaFpDZ3oteXVBYTZHYmZ5STdwcUlRekhBY24yaGdQRDZyVXFxSjQtTHVoSEgtVXR2LVZtMWVxbG9Idw?oc=5",
-      "source": "WPLG Local 10",
-      "published_at": "2026-12-07T00:15:56+00:00"
-    },
-    {
-      "title": "Raphael Haaser wins first World Cup super-G at Beaver Creek, edging Marco Odermatt by 0.17s - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHV0JVcUNHVXFQbUlRTG1oMWxmZTBxSlAxbnNhcWhyWWM0ZV85YzNjVWdUQVV1bDd6bmZKUUZ0MUg4d3BuMzRFOW5ZVExkYVk?oc=5",
+      "title": "Tiger Woods returns last at Hero World Challenge with 75, cites shoe feel - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnYlRUbDhuNlJQVjhIOGxLUHNYOV9qdnVZRFRKbmFsTVVkNEdDeHZLWjlBUG03Y1ZsQ29HSmtnMU8xWEhmTTNuNVdQMTJjVUk?oc=5",
       "source": "懂球帝",
-      "published_at": "2026-12-07T04:03:00+00:00"
+      "published_at": "2026-12-07T09:19:00+00:00"
     },
     {
-      "title": "Scottie Scheffler Announces Sudden Decision Just Before Hero World Challenge Final Round - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONDN1Q1Juem11UWhtTXVsSElxOHVobmpuWXFfWUQ2VzNZdHFxcm1jamRTZlFIanl2SE5KbHZWdzVUSDBiaHZpYXRsRk9uOVRZUzM5SlRDYXN3eXhlMXItdGlrVFN0dW1FR0kwM2hTbVlqMUFZcWRCM3FlNmtEMVlMaWRYYURVUVdZVVhINEw5cmR3U2YtcGtVR2RUTTBkdw?oc=5",
-      "source": "Yahoo Sports",
-      "published_at": "2026-12-06T15:08:32+00:00"
+      "title": "School Assembly News Headlines (December 8): Top National, International, Education News - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1VKWW12VEtJVkE4cjlVc0RrUkJEYm9zbG8wUGFfTTFMWm5QUDdhekJ5ajdBV3lRYUxGUzhmWFd3QzZrRGpybmxsZ0lGTFZXRXhPRHNVclNzYUl0Q281ekpTdkVZM2pSbHlqenVKRkliVkJVRjBMeTh2MmctUWpqMkU5dGxvUUdaVEFVMGZQUllvOXYtendTVUNheVAtUk9UT2FPdl9iZXRxejQ4MC1zZVljaHplaXNfZ1d6WUtHaUfSAcgBQVVfeXFMTnFMN242N3pXTmJ1WmROVk4xU0ozeHFwRGtvQVZHSkktZkNmZTBFS1RGemsxd1JrQlc4ekZidDVTSkk5NnZaX1RhcTZlN1B6ck1FQ3d0V2xNYnJMNVg5UUEyR0Z4dVkxanF3S0Q3REpuTlJwb3dORUxGc19TVmd4RWFxTldjRVlQOWk0RTVNbzBSVXJmaU9vSUlVOXg1YWpqQmwxbTZuaUJFR3B1bU5vd1lkZmVYMW56SFhMZEpiaFlJX2VOVVdHZmo?oc=5",
+      "source": "NDTV",
+      "published_at": "2026-12-07T14:35:27+00:00"
+    },
+    {
+      "title": "David Popovici nominated in BTA's Balkan Top 10 for 2026 after World Aquatics snub - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XYTdKVXloV09BTElsSUctVi1PcWktbGZLWktNR3FoeHUtUUNlQTJFb25rLXlodEpIa2FMcVFrUWxkNVlGcVg2U3J0dndSNWs?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-07T12:05:00+00:00"
+    },
+    {
+      "title": "School assembly news headlines for December 8, 2026: Top 12 national, international, sports and business news - Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZXJKa1ZKbllLMnNjVGw4YVhaQ0ZUZEhBd1FxSVFld3NLY3hlLXI5cnRPYm1hc3BVWUlDYnJWeUJ5a2dtd2FUV0xxM3FaaXpibHFDa3k2ZVExSU9oaWFUcUNRaS1uNEJ1cFUxaWRBVENtN2hqd3hLeFh3eWdCWDRtQlExOC14N0NIN0llVENfOVFsUnJIYVdMTkxid21HWElKeDRhS1hpb0pwS01hbXhrTFNkRWpZM1JwOHBOSldzdzF4dl9ZV0ExSTJrcjlEek9fa3dORTJaLXNIMV9ZdWVNRmZ3QV9NbUZrbXpwaUxCR2lnT2NZVThsbHE2TQ?oc=5",
+      "source": "Education Times",
+      "published_at": "2026-12-07T12:29:00+00:00"
     },
     {
       "title": "Odermatt wins 56th World Cup race to become Switzerland's record winner - 懂球帝",
@@ -141,76 +153,10 @@
       "published_at": "2026-12-07T03:47:00+00:00"
     },
     {
-      "title": "Hero World Challenge, final round: Tiger Woods finishes last as Scottie Scheffler wins third title in four years in The Bahamas - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdml2anN5QllxOGo1bkpXRU16NDFWazgwbUktRWl4OVg1UWd2bDR0QTZHdGktWTR1bnVYelBkUDV1TkJsZlp1aF9PQ2VVXy1uYlg1OUxBVVB0eVFoVll1VGp0WmFKeHJYNWNmMG9VN0RDeWRiU2EyaXBkcGJRZmdrMGJoeFhfSHZjXzdXbFBPMDNGTWR3cUpSZlI3RzVycmNSRldLYmV6WnMwUXJYX3NnbTdheUthODlhUjA4c3hCR19hTlktMzM2YnZVUW5RXzItRUZObDM4WE1Wb3cwajhBYVNORXVKNUtoVXA1QXV5TlBNOXRIb1BV?oc=5",
-      "source": "Sky Sports",
-      "published_at": "2026-12-06T15:31:07+00:00"
-    },
-    {
-      "title": "Odermatt beats Pinheiro Braathen at Beaver Creek for record 56th World Cup win - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83Q3E4TjJTeHZOMzlnbklOdW4xVnZvVnB6X1VJQ2ZRd1Uxa29RcFQ0Mnl0TXRDUmJDTmNJNE9jTDNyVDRMb0d6Ui1HcWFsakE?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-06T23:02:00+00:00"
-    },
-    {
-      "title": "Tiger Woods finishes last on return at Hero World Challenge, says he wants to climb again - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0teWIwX191aHFOLV9sVDFMTDBIR1JOUmViRHFyYVlPcjI1bjJYdmp4Ym9OUmY2X1Nwb3F5a2Y4OE1XQk9LY1FxY3RJZ0ZyTEk?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-06T23:17:00+00:00"
-    },
-    {
-      "title": "School Assembly News Headlines (December 7): Top National, International News - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0hWZlV4WHYxdE91QlMxRVBraFZlWVFNeEFWemlzZXlQaWNWd2Vydk9xR0hyVC1jeGJINGZEUEFmcFB0YmxOTnMwTVMzZ3RKMXdxeERZT0poS09TWC16NVBpaXlkWFh5aDJ4SjBBeVEyTmZLMnpEOVBKWWRrcVRYT1kxeWhsYWFZb0NzRmVWb2YtVmxWalJOdElTeGJkQTFuc0dhQ3ZjRlZFdEI2MXR4ejI2b9IBuwFBVV95cUxNTTBSZG1lZ3E0OEV2TEM2LXFMUVdEcnIzX2h4YThyWU5oTWJoLVpEcWxMRWxNSHY2a2lqNnMwZEpaTkEza2RhM0ZrRmItV0hNbEdQOThhZzR0RzNnUWhnUmJ3S0xKbmxUZGRjbFFranR4RGR6eTRUcW1ITWpZN0ZRd1NVQ3F6NUlYOC1nY21LdTQydjRxSjhWRE5rNjZLdXlQSkxWVERLcGJTX3ZqeFFEdWlVUGlja1VUY25r?oc=5",
-      "source": "NDTV",
-      "published_at": "2026-12-06T14:16:01+00:00"
-    },
-    {
-      "title": "Océane Michelon takes World Cup overall lead in yellow after fifth in Hochfilzen pursuit - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53d0Q0LUxWZXV4elVULVEzekRwenNVQWFMeHpXYzhBMS15TGI3XzJMYy03NmNBVjhqRjJNSk1FSTNpYnJ6UWdWTi1PZUJpVEU?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-06T15:21:00+00:00"
-    },
-    {
-      "title": "Top 10 scrum-halves in rugby: Antoine Dupont returns to the top of the world game while All Black nine follows - Planet Rugby",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Udzl5U01yY211MVRRU0dmYWRaUGVybEdKdkJtMnJwY0cxN1NDS0NjLVA3SWxybzNaMUxZZS1Oa251WC02dVhDUGVmR3pfUEl3OWhuT2pQNWd3ZFA2bjNJaTBmSHZZRnpqTlAyZzlWcHZ0MzQ?oc=5",
-      "source": "Planet Rugby",
-      "published_at": "2026-12-07T09:19:15+00:00"
-    },
-    {
-      "title": "Nagelsmann watches Biathlon World Cup relay in Hochfilzen with wife Lena - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YWG1wTFN4bWFXdmhIY2lKUGtQbnlIQ2c0aDZNR2RBT2FYcDgwYktFY3BrVTVBREFUYmZ1WWN6aHNzX281SlVNZzkxUlhCdWM?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-06T16:21:00+00:00"
-    },
-    {
-      "title": "The most decorated winter Olympian wins record 115th World Cup race - Flashscore.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ1BZYzV6Q1ZzMkhwYnUycFo3SVpvNS1xUFRRNWRZWmtMVFN4eUFJc1NuNlhaZWtucVkwOTBwc09JTkxHMnY4ZEg5RWpFbWdjbzNJX0tvcllxRjFMLXlheTdQdlU2YUxkRHdCSVF5ckNUZUw3WWRjNC1wTXNvZGUySlFTa2d2RE41LW1TSUhfN0c4TU1MbG5hWkZNUTl4Z1BqamIwLUhYMkFzdXB0ckNCd1g2Yw?oc=5",
-      "source": "Flashscore.com",
-      "published_at": "2026-12-06T13:16:02+00:00"
-    },
-    {
-      "title": "Metodej Jilek sets 10,000m world record of 12:23.47 at ISU World Cup in Heerenveen - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zVzliMXFjN1dPRGF2TGZEWjJ6RU9BMHNDdFA5ZC1BdnkzNmRSeng0YW51SlRQRFFjRHFIeE1KZmROLTE0VkZWZjd2TEdZeXM?oc=5",
-      "source": "懂球帝",
-      "published_at": "2026-12-06T14:51:00+00:00"
-    },
-    {
-      "title": "School assembly news headlines today- December 7: Top national, sports and world news curated for you - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaFVTRTZNbWhCT3VyOEIwVU8tVTVJdzc2ZzUzREZXaEhxUURCaVRKNWFMb1dqNkl0dlZuR01xd3VJOTdZWnVDLXhhcDY5VXN4ZDhsbjFLRzR3QWR4Qjhpb1I2WTVITHBiWWF3M2VZb3lTZ21scG1BQTVwdnNBWUxqMVNDaWpGVW1rdGZBTFJXbkFNM0x2N2paYUhkRFRkb1VoUHQ1aGZwVlBhMHNwOUhVeFo2cThQSGk3ZFFGYkktODMxbmJxT2NUWVRqeFlnYXdDTjV3MnN6M3JuQXVPTTJXd1ZIQ2dEUQ?oc=5",
-      "source": "India Today",
-      "published_at": "2026-12-06T13:10:35+00:00"
-    },
-    {
-      "title": "Coetzé withdraws from final World Swimming Championships event - SABC News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcFNnVi0zdHBBemJsZ3BtRHZBY1Vjd3Z3c2ZuS1JKVUhtdWpnRzdmQXV0dWRMLWU1QXJIakJlMnd0dnJvbGMzQk1RaUkxeXVXbTRrVGZiWEJNYnYwQVB0RkJzX19EZUE4aU5nblNQZzBvaFpMX1dLUUQxY0ZjM0VGWFpkYm5XYmJEeW13a2NmOHVRSVZqU0Q0bXNaUmRRQQ?oc=5",
+      "title": "Body discovered on Malibongwe Drive - SABC News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lbWl4VlZNaWNBcmZFeWl5QmFZT2JqYUs0RWhBQ3dWa0FSMkI5UzY5Uk9TX2Q2OVBJRmhxNHdTOU83TjdLNnltUlFia2JIZEtXS2ZKRDRxNE9kUXZ6QjZwV1ZDcUFZMEtTWmZZcmVoNzg5eU1jSjNtYTl3?oc=5",
       "source": "SABC News",
-      "published_at": "2026-12-06T14:11:42+00:00"
-    },
-    {
-      "title": "School assembly news headlines for December 7, 2026: Top national, international, sports and business news - Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZmtZaVdYMzNHMjdqSUhybVd6ZmkyRVY3MXl4dUp0ZnYzRFVwMWxzVkViMHgtZEFXZXVHMzBYYW1oem9XWXBHdXNQX3pjcHQ3SmtGVV9vQWZLU1p4YTdCWDQzN1BnRmpCZHBKZWk4eUtNXzRzTXpyYVBveWZBSGNzRXl6cFdJZnZSVDJDNEFOcU5samszdUxoQ0lZRHdNOEVvdlc4dDJCTWVORFo3VzVxZ1hNVlE1Z0hjREpzcDAwS2xqZVVXR2ZqSnNidThNbFlxVEN0VkktUUc1dmJIbV9fT1ZJN0R1aXZfRlU0c1J5LUJYZVVsbU9r?oc=5",
-      "source": "Education Times",
-      "published_at": "2026-12-06T18:46:00+00:00"
+      "published_at": "2026-12-07T14:22:24+00:00"
     }
   ]
 }
