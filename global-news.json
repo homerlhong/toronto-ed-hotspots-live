@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-10T02:07:05.872000+00:00",
+  "updated_at": "2026-12-10T17:04:28.646811+00:00",
   "source": "Google News RSS",
   "articles": [
+    {
+      "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUw3SUEybEJXUnlmRlQzd0JmUHpPbVRZTVZxTk1YWjZtSU9Hc3ZVVmlkQ3RmOUw4YUNSMkhPUlhlcjl2NFJHQlh5VWNzX3FqejJOdjZ2d2sxdkJFdXNfQ0ZrV3hqOVJCWFBPR1NYd2FLNXM3VHhZeHB6b1N0WUxaYk9sOHFKREhITEZLazJkeXJZZXM?oc=5",
+      "source": "The New York Times",
+      "published_at": "2026-12-10T05:01:07+00:00"
+    },
+    {
+      "title": "Which US airline is the best? A new ranking may surprise you - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdVpYMWN2U2duVVJPOUQwYUpjeFExdk94ZXM3X3piTC0zeVdlR3ZZN2lpdE5SYW5PRl92U19XUXdLY3YzWEExSnNoVDltTk9iRFljOU8yOWJnSlJfankzaV9CNDFlV3NpRFN0QWNlQy1kRXljdmFNN2JhNzBXUUt5WS1QWE1kVXJLRTVZWVpjMjNWeGZxa1ZGRUFmMXJCX2RIMi1yTF9WMU1OYTZJQmc?oc=5",
+      "source": "USA Today",
+      "published_at": "2026-12-10T15:11:00+00:00"
+    },
+    {
+      "title": "BREAKING: Canucks Recall Braeden Cootes + Canada's World Junior Roster Reveal - myfoxzone.com",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQdVFIYnZtYUtuVWNYMW84Wm53Y3VEcjBaYTR4bmh5ZG1xbG1VcmxXQmFlZUk3bFY1TzhFM2U2WHdsWGpod2hJcmxhLV93WFRXaE9yaTNnMTlxNG9CQTJOb2dfbTlfbU8xS3A3Ukt0bFJ1aV9FZy1uQmNlQ0dMdEZxMmI2dUNQaERKNm54SFNKSnNhRndmTG9aS3BWaEhCN21wUTJrYUFVVi1fNVB1WjB0S2lkaHIzeVd5V1RlRHBGODlvX0tGVGJlTEU3VHNZSTY1TnNmTVpxRFhXcmR6ejdqWVpFcnk0UE4zMUREb0phUzF6b1NQMlJfRlZ0QUhpdlowVXMwRk5TdTlMcUlIVjBFdzVtWDR2b0lv?oc=5",
+      "source": "myfoxzone.com",
+      "published_at": "2026-12-10T14:05:11+00:00"
+    },
+    {
+      "title": "World Cup, Gemini top Google Taiwan search - Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5va2llbGplOEgwUWZTV2oxRmZ3c1p0UWZfLTA2UFBST1ZPUUpSb0RZMDNhZWN6dHB6NkZmRXZIM0pYcVlmWXVDaTZ0bDlseU1wb0xHSmJNMmlfYW16UkRvQUxKUnVtMThuajA3WU1fTWZFOG41QU5QS2Rn?oc=5",
+      "source": "Taipei Times",
+      "published_at": "2026-12-10T03:37:50+00:00"
+    },
+    {
+      "title": "Ranked: The World’s Most Indebted Countries Today – Visual Capitalist - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVBLUnhhLUEyNkx5Z0FJTWR6V1NtN2dJUnFvNnNmSENvSENWeVItMnU0ckFPVUZQU3l5VnhjemVTdVFFN196dVpGbzM1VkdZT3NKMG9pY3hDMHZ5YXBpUzU3bFF5eUE4a1pXbEgzSV9ZME9YQVRCNVRjakNIYTFlUFpHTjJOSTVDX2NtMmpONmNVV1FnczB6clpWZmg?oc=5",
+      "source": "EnergyNow.com",
+      "published_at": "2026-12-10T07:30:04+00:00"
+    },
     {
       "title": "The Iran War Faded From the Headlines. On the Ground, It’s Widening - U.S. News & World Report",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMzd6OUdqSUNaMkxKUmRxR1lwaGg0WHh6X1F1VWRGZmo5Q3NQWmFmOVhYLVZ0NHRQZ1ZuU1N2dHN3bnlXakJrdXM1Z09vTkJ4Yk5LMktTRFZ4ZFJ4dmVTcTV4ZXdvWk05OUtzVUsxYWVodjY1cWh5VlpvSUg2cUxOdm1JRjh6TEVidmNBaUVjNGlabnNkWVBsb005NGRPTm03dXRIWjVYMlVWSHpZYTQzQw?oc=5",
@@ -9,34 +39,76 @@
       "published_at": "2026-12-09T18:42:58+00:00"
     },
     {
-      "title": "Iran can challenge US blockade, but can it break it? - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uc2VJSV9HYzVQdEVJR2dLYU10Q2xPRmtjNlcwY1NtV1ZXQ0xySnRGNE5sSnp2Njl3U1liU3lLQ0VzVU41WlYxOENCVGJXME42ZEE?oc=5",
-      "source": "Iran International",
-      "published_at": "2026-12-09T14:49:40+00:00"
+      "title": "Ester Ledecká opens 2026/27 alpine World Cup season with Beaver Creek downhill on 11 December - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QMzlTaHBKb2pBdmpVbll3WHJoTWR5VVZHWUtjX1BKbTRBQURrSDlNeFZ3MFhOdnlXSktKVUtWME9oRWFlTE9VSWkyNlZUcWs?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-10T11:34:00+00:00"
     },
     {
-      "title": "And the top chemical discovery of 2026 as voted for by you is… - Chemistry World",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPekY0bVI4SHlvbExaUURrMm9aMXp5MTh0czVZSk1qaEh3QjFENzhXQUt4SUQyTnVnYUVZMnhienVmM29uQnZ5WGY3cF9YU0NKNjFaME1YbjVOdE91ZVpVVkR0WldqcjBrUlU0cTFRSHRXVlNseVJkd1A4c2dPZnh6ZzVYaUM0ak43ZExwWDFXTVBsbS1nR2U1aHlaZFlocnRDMkFYaGRWXy1lWndIQUVieTlCZw?oc=5",
-      "source": "Chemistry World",
-      "published_at": "2026-12-09T11:31:03+00:00"
+      "title": "Oceania Cruises® Unveils 2028 and 2029 Around the World Voyages - Breaking Travel News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMUU3RTdvcFlReVZ2SEFqemNxQjFYQ3A5ZllSTERqR2tPMkFKYWJqM2JqTlQ2aDNiZGdKb1VJN0NDeDktb3kwRnFwSVIxb0JjTDVncVV4RFBUajFYd3h5dVVjaFJvSzk4S3dRQ0tMOXhnTnZJSlpiLUpDMTJ6RzFLUnlHR1h4MFQ5US1TZklIU1kwZ1hDQzVhSVM2enl0X0ZGSzIzdUx4UFZ1UmxJR29RNQ?oc=5",
+      "source": "Breaking Travel News",
+      "published_at": "2026-12-10T02:43:25+00:00"
     },
     {
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5",
+      "title": "2027 'virtually certain' to be world's hottest on record, says Met Office - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBadVZPS3ozYVJ0cFRIR0NrUi1VcVFjVV82Wmdnc0RWV2VTVlJZZEFjNS15dFpIVkRHOEtrcGREU2wzb3pEUmNKQ0ZUeWx4WEw3NTl0ajdhdnA2U2VjT05n?oc=5",
       "source": "BBC",
-      "published_at": "2026-12-09T13:08:04+00:00"
+      "published_at": "2026-12-10T00:31:09+00:00"
     },
     {
-      "title": "Ranked: The World’s Most Indebted Countries Today – Visual Capitalist - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVBLUnhhLUEyNkx5Z0FJTWR6V1NtN2dJUnFvNnNmSENvSENWeVItMnU0ckFPVUZQU3l5VnhjemVTdVFFN196dVpGbzM1VkdZT3NKMG9pY3hDMHZ5YXBpUzU3bFF5eUE4a1pXbEgzSV9ZME9YQVRCNVRjakNIYTFlUFpHTjJOSTVDX2NtMmpONmNVV1FnczB6clpWZmg?oc=5",
+      "title": "Saltire Rare Malt Takes World Whiskies Awards Win To Top Off 2026 - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXFGYURYSk14TVItdEUxYmpraHo3Um1UcmJNamlHUTZwU2x2UEhkeVR0NXpoRG1EeE1RNW50Y1lqYWN4d1JyaGdmM3RQWlE5ZUF4YkRzUlZXbEhxV1ZqcEdDeEYxdXdpWk8yaHdhVXowRFZCTDBOdmt6cEVIY1JYLUVoeDFudF9jRVVGelNvQVBJdHBWZzZIekt4ZnlJMmNVbXVaU21xckhmZw?oc=5",
+      "source": "The Whiskey Wash",
+      "published_at": "2026-12-09T17:20:53+00:00"
+    },
+    {
+      "title": "NDTV 24x7 Live TV US Edition : Watch USA Live News & Headlines – NDTV.com - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MRHBKTFdqbFdJRjhyUmYwdk04VjhoaHluaktzUG0tN3M1c0lkYjRSMUZNUHdVb1ZENmFPZlV3Rjg0bTA4Q19MdjdCam9TNXl1UEh3TGNHc1NESXc?oc=5",
+      "source": "NDTV",
+      "published_at": "2026-12-09T22:11:00+00:00"
+    },
+    {
+      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
       "source": "EnergyNow.com",
-      "published_at": "2026-12-09T17:11:22+00:00"
+      "published_at": "2026-12-10T03:34:47+00:00"
     },
     {
-      "title": "World Cup, Gemini top Google Taiwan search - Taipei Times",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5va2llbGplOEgwUWZTV2oxRmZ3c1p0UWZfLTA2UFBST1ZPUUpSb0RZMDNhZWN6dHB6NkZmRXZIM0pYcVlmWXVDaTZ0bDlseU1wb0xHSmJNMmlfYW16UkRvQUxKUnVtMThuajA3WU1fTWZFOG41QU5QS2Rn?oc=5",
-      "source": "Taipei Times",
-      "published_at": "2026-12-09T16:00:00+00:00"
+      "title": "Cornelia Hütter opens final season in Beaver Creek with World Cup overall title in mind - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGdGsydFlNblB0MG1RQ1RzZnI0RHJST09ZUnhyZzhHUS1jY0lPSy1XUkRVR2lna2w2aHVFRVgzS2VySlFMenlJTGRPSDBIQVE?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-10T05:19:00+00:00"
+    },
+    {
+      "title": "RANKED: Who Uses the World’s Coal? – Visual Capitalist - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc05xOG5wSDZrei1pdmpTbXRFaW1Cc0ZXRzVUTjlxclA2MVdvcm4tdTNEMElhY3h6MEc3UzdwYmZaYWRvXzQ0ZVpremJWdDF0QVpNZ29HZGJIM25obXZoYl9RWGo3b2NiLTZLWkthTEZYYXBfU1U4Y3ZHN1BXYXRtSkROTENpYjQ?oc=5",
+      "source": "EnergyNow.com",
+      "published_at": "2026-12-10T03:03:46+00:00"
+    },
+    {
+      "title": "Océane Michelon and Eric Perrot lead France at Biathlon World Cup in Le Grand-Bornand - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtRTAwNmJ5UWYxdlNEOXFORDhKTHBVbDdEYndwRkFLWkI1NUJxZlFFVnk5bzh5TTFCUE52Ym95N1B4REVXc1NDU1pERFZDNUU?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-10T06:49:00+00:00"
+    },
+    {
+      "title": "TRT World: Hussam Ayloush Discusses the Current Civil Unrest in Lebanon - CAIR California",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMklwRlotaU1LVUpldkNtaWFXSlVQMjM2WTZQOTRQU1BRS1hFRkRiaHFwemxEdGNFRGs1ZmNYb0lsdTlJQWs3TEJqTlJBSC1IWHRvejk4UmJZRlVQWGgxLU1iV01ZN3pISnk4X3FMdGZVQzloR3hTRTVZMHVZNUp2MVRtZW1taTBSMFA4YVdTdUQyWGtuWS0tN1h1el8?oc=5",
+      "source": "CAIR California",
+      "published_at": "2026-12-09T23:00:35+00:00"
+    },
+    {
+      "title": "School assembly news headlines today- December 11 : Top national, sports and world news curated for you - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUzlyTVFqbzF0WmMzTGVMUTZadzdfeVAxSVdXRERJX2h3NFNiOFJBOE1VSm5JV2F1bnJUMzh5SlJNTmZCbHJaLVRVQnhlRTRwRGZ3Ny1ZMmFLclJjUnF4SmR6ZWhQRVZjU2hJaGRqbVR4cGJiZ0tFVmczVWJBOVBqcjlWNzJhcW1HbF9ENEJ2UTQ0Z3ozeUtQMmswQ0pya1Z0SzBDRkJXRG44UGZ2NHZ0OVZpRUNic3RSLWlJM1liTE5mRjhIVVQtQkhwS3B1WFVrclk1ZU9tWXF6c0pWdGNRTFdtUEVBWWM?oc=5",
+      "source": "India Today",
+      "published_at": "2026-12-10T12:44:30+00:00"
+    },
+    {
+      "title": "Trump administration moves to ban Canadian companies from bidding on U.S. federal contracts - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQWZwS1VaTUItOFQ5cWZaVHYycjY2VWU1MjFzN0FTNDY3cFVyS1ZDUEpONTl5TmJJMVNxREZDSVlHMUJXc2dRLTZ4S2FHX2EyZmc2Ym1SNkZDZjlFY01iSkpNdXlUMmpNdExEWFRoV2xFVzBkc0pXQk1xU2pqTmxHcDdKeVRtbXhFb3dXQmlNTG5uLWJZM1l6UndldV9DNTl0MXdTX25tMnFlODBwR19fVnlBbUJ4T0ZOTGZMbnhR?oc=5",
+      "source": "CTV News",
+      "published_at": "2026-12-09T22:35:41+00:00"
     },
     {
       "title": "Vail’s Tess Johnson leads Team USA into 2026-27 World Cup mogul season - AspenTimes.com",
@@ -45,142 +117,40 @@
       "published_at": "2026-12-09T20:04:42+00:00"
     },
     {
-      "title": "Pedro Sanchez sworn in as new Spanish prime minister - Yeni Safak English",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSU9YcVgyUmJfZXF0OTlsaVkxTlltVFdVX1RLZ3hJaFVKY2QwbFFQa1Yyck51TDNhNmtCWE00NXN5ZWZoYkxhck9FYTRXc3NaMG9pV3l6QXZkLXFJR2JzamMxTDVJVk5xOGlBZHZUWE1sektKZVdHX3RpV3B6UmJxdnZRY2NWc1lFaFpwRy1IeXNFakJudVE?oc=5",
-      "source": "Yeni Safak English",
-      "published_at": "2026-12-10T00:20:45+00:00"
+      "title": "OPINION | The AI transition buffer - SABC News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QNmcyS0xBTElXcXdzTFE0Ym9aRHZwMEgyc2M0bklrUHlGZUN6N2xNTkZtc0RCcGhpRTFyR3JQUUg1UjZMZXo4Yi1kWWd5RmVpcHRhWjItYkNXT2NTXzM5QThldndKVC02ajhEbXZYMTdXUGJPbVE?oc=5",
+      "source": "SABC News",
+      "published_at": "2026-12-10T10:49:05+00:00"
     },
     {
-      "title": "Which US airline is the best? A new ranking may surprise you - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdVpYMWN2U2duVVJPOUQwYUpjeFExdk94ZXM3X3piTC0zeVdlR3ZZN2lpdE5SYW5PRl92U19XUXdLY3YzWEExSnNoVDltTk9iRFljOU8yOWJnSlJfankzaV9CNDFlV3NpRFN0QWNlQy1kRXljdmFNN2JhNzBXUUt5WS1QWE1kVXJLRTVZWVpjMjNWeGZxa1ZGRUFmMXJCX2RIMi1yTF9WMU1OYTZJQmc?oc=5",
-      "source": "USA Today",
-      "published_at": "2026-12-09T20:28:00+00:00"
+      "title": "Latest India and World News Live Updates: PM Modi departs for Czech Republic, Trump threatens Iran with fresh strikes, and more - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwRzFTQVVDbnY3UV9ZdG1xbzNaTXZ6Q1gwQXdxd190Qk10VzdyUzJQRk9sS1RYM1pIbzl3dEJqSmRsS2wtaFJjdDBUVmxPV2pWNy1F?oc=5",
+      "source": "شبكة تواصل الإخبارية",
+      "published_at": "2026-12-10T06:17:28+00:00"
     },
     {
-      "title": "Google Year in Search 2026: FIFA World Cup, Dolly Parton and Bad Bunny top most-searched trends - LiveNOW from FOX",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNTRsenMtNDNwMy03UDBlV3ZLUGJtTEw5U3VxTXlKSmJYTENCeTJKNTJaX01OTWJQeXNwWUM1aGs5OW9nSTExOHdtbzdKVmZuSzhyamdMa2Z4SUtmb0tabVRZNDNPbVZkQXVIakI4ZV9VMGZ4eW1NYThBMVI3SEpQZ1dFRHdJb3ZmRUZlNG44ZXM4c0tpX19xekN6b1pZSERoMExGUXpUX1hHSndEMGU0S3h2cF82OVI0YUHSAb8BQVVfeXFMTnBfT3JoaHBHMlNzOTVrb01Rc09iWEQxYnFFVkxQdi13bFZrSE44LXdfdW4zeldkbXhDbkdyWDkyb05wbUV1eklIUE1ZRUFWU0pGZzlmZXlGRzE0cTYyWkhSbGRJWF9Ea0YwdnhRNTJKSzFxcTl3LWljcmJ6UVJXb1RTQXhsdWJYVHhERVdqN1QzaVNlY3lIcVk4OUtiSGNSLWMxMDgtWmY5Q1dKRC1pZEE3OExtSFpLUjd5UHFCaVE?oc=5",
-      "source": "LiveNOW from FOX",
-      "published_at": "2026-12-09T12:37:38+00:00"
+      "title": "Türkiye to host all billiards world and European championships in 2027, says Ersan Ercan - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pa0t6OU9adXN2QTgtcWR0ajFZT2pjRF9sQWxvUjdac2swNTN1VXFZMXpKbHFUdFlGZ0pjZ25YSjZ1SXhQMEFpQXRmQjN1bVE?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-10T02:18:00+00:00"
     },
     {
-      "title": "Anthropic tightens Claude rules to prevent breaking real-world encryption - Baltimore Sun",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdlVOcURiajNTTG1HTmVaRU1FWkNqYWRteWxUb3FNckhMUUFSeDQtQnA1N3pldTBXWHdFQlFYdVFPUllXanpoZWtPLUktX1Jwcno0RC1tR081aTQtcmIzb1o4ZTRMOFN0VmVKc1JJcnFHMUUtb1I2V0VPWTctSTN6anhsZHhoQ2tLNmxRamM4TXA3dHR1QldpZTVvZ2RfMEVmZU9fMDJQLVZmOXNzTUJSeDFqUWs?oc=5",
-      "source": "Baltimore Sun",
-      "published_at": "2026-12-09T15:46:53+00:00"
+      "title": "TikTok and FIFA extend content deal to 2027 Women's World Cup in Brazil - News4JAX",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDF2NkFpb2FEZjM5cklrY2tGWFV2QjA2aktlRFQ3amI2a3BQaWtoYVlVZGlKd3paNllhRWZzQUhDX1BmV05NUmdBZEJDTFVWTGtnMnNjRWFUQVdJOExyVFRqQnFJS20teE43d3paNjM0OEVybE50RFBPYmo4N2VTVzdYZ3REdXR6UnRleXVnSEtEWFdqSG1yWjJBNUI5R3lKc0t2dEV0TllhS01FTG5sRVNpSjk?oc=5",
+      "source": "News4JAX",
+      "published_at": "2026-12-10T15:26:24+00:00"
     },
     {
-      "title": "Out of this world: North Reading Fire Department patch returns after nearly a year in space - Boston 25 News",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcHhkREVUTWRfQURNcDlaQ1d6Z0hOMFdNTDlrbE1NV3d0WS1VMEpyRnd3bHNUcG54QU9HT29wekpyR290M3dqejkxT05jbENUejJCT0cyVlQ5T2MzUWFldzlsLXZWdXVEeUhCNnpPVElSMlFNVWhkVHgtOXRTeEdHSml6WnZaN0hCZl9wYnk0YWNoM3JSMWlmQk9zMm5fTFkwR1JZc1ZzUHoyeXBlRzV0YldfSEhrZ1A2UVB5RTExcXpQRk1oVWVrSkcxZ2ZueE9IbGg3aGdtdFR2QzFHTHBxcUZVWmpDbThCdHc?oc=5",
-      "source": "Boston 25 News",
-      "published_at": "2026-12-09T17:08:46+00:00"
-    },
-    {
-      "title": "Trump relaxes into his lame-duck era with record-breaking Christmas vacation plans at Mar-a-Lago - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXhMU3RERllOZE83R3FwdGQwRHNROVlkLXc5czJpZE9xcEtQbUdKLUZ6MFg1bExESG9ZWkl4b05xNFBsc3RXcHBEUk91d0ZVeHFDTWx6cWYyMWFFNDRXYnZLbktMVVBNcWxiclNFdlBtQ0R2U3J3TGRObmZvYVVYTFFGU3pHRnd4VURydDN3YXd0dEZ5Z1lHTDlZaEtOYTFHQWFoVkJtZkJZNXVCVEFQTA?oc=5",
-      "source": "The Independent",
-      "published_at": "2026-12-09T14:48:00+00:00"
-    },
-    {
-      "title": "Women's World Cup: One in five women unpaid at recent international tournaments - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1md3l6ajhjMXgwWGZFQ1J3VDZBQmpObDZyY0tXR1dFUFhMdzh4MkIwcmFaTU8zZ1NYZnBzZlA4cTZQeUtiSUx3cXcxT1RPam9qeC1Mam4weWxuU1VJMGJ5S29LYTJqbTU4?oc=5",
-      "source": "BBC",
-      "published_at": "2026-12-09T17:01:50+00:00"
-    },
-    {
-      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-      "source": "EnergyNow.com",
-      "published_at": "2026-12-09T17:19:24+00:00"
-    },
-    {
-      "title": "Trump calls for world's lowest US interest rates ahead of Fed decision | World Economy News - Yeni Safak English",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObTcyal9VcGJGcGpBLWhobHJkTWNKcXI2UVFyaXdJTWl3cDI4bUU3ZHF3NGNfVDVsSnJqZU41TXRsOUZyUXRQa3hrZkpkM0V6QmpBeEd3T0dldENoaUpMX0M2VkZFeGxQSGxSUmhQbUJKWEtwYV9pc0VfdmdySWNTYVdsSU1ObnAtUmtOM20tQW1WenZsb0Nmek1mNU1udWpZX19wWFlwTVU5ZGJheWNZ?oc=5",
-      "source": "Yeni Safak English",
-      "published_at": "2026-12-09T11:15:03+00:00"
-    },
-    {
-      "title": "Eastern Coatings Show 2027 Calls for Papers - Coatings World",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc0RON2lOQWMwdTBRakRpaXQzSFYyeUc1WTJWVWhzOFQ1N3JtUGNzMXpwcTVjZFVrQWFNenc2T0ZIajlKeGFrczlfUGFjYWVDSUFSU3B3YlBRRGt6T0ctVWt2cmdmcnpueVhoUmtQR3o1SGFWbFF5dkZWV0xVaXZSRFZpcllhSGFLSGZMaGJ6Nlp4Zw?oc=5",
+      "title": "Gemini Names Anah Goryl Director of Enterprise Color - Coatings World",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa1FqOG9KQm5mY2N2c1dXYVVNREJyYlV6dW51emNSVkt0UEp1T05XSDNISVB5WHFXcDQ1Sld6R1hRdmhRbENHbE9lXzhlTk0yQ0lMTjA1NmRRWjQ2S21vTzJZQ0ZRWjZwbEQ3UnBfMWR3bV9KU3k1bXpYSm9CeEdTNVlmRHd3dk91S1FSY2ZHQXYwTUtqTDJnb1F3ekFGdw?oc=5",
       "source": "Coatings World",
-      "published_at": "2026-12-09T14:06:00+00:00"
+      "published_at": "2026-12-10T14:50:39+00:00"
     },
     {
-      "title": "Four Atlantic Health hospitals earn top recognition for maternity care from U.S. News & World Report - WRNJ Radio",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaXFWVm5FM0dtc0ZqeVBzZEVTbWt6bzl3TkhKUEdLUEJtbjZUU2lEYnRwUURxdDdOYjJYNkhLeVUwV1hrSVVHWnJpY1FtRElWN1N5XzBCZC1LbDV0cXZ3dFEtQUl6Y0p0TmFUYkRtOGtUR0dreWd1eFU1elM5NWpQcXFpdFh3aDhnc20zWTViWEZWRXdKMUdqRENOS3FKSDUzTWhkczZ1QzRyc1V0T3dZd1JQS2E3MElPblplSQ?oc=5",
-      "source": "WRNJ Radio",
-      "published_at": "2026-12-09T12:16:57+00:00"
-    },
-    {
-      "title": "Princess Diana's 'revenge' dress sells for world breaking fee - Sky News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTzl1aC11ZzByWWdtRVpMUW5sM2pBUmc4UnNSZHMxRXh1ckFTVEtHUXVNclBJbE5xOWFnenc0aGY5SzhwZ0lDN1E3bjVKU1RTWlVTXzBqRWVaYlFCZDlZX0YyRERGSC04MmQ0M2lLamFac3Y2OFpaX29ndU82UWxiMUttRDJBTjRaUXoyTlFVVy0tOFZyZHBrN1ZR?oc=5",
-      "source": "Sky News",
-      "published_at": "2026-12-09T16:51:15+00:00"
-    },
-    {
-      "title": "Inside the Oktogon: Roman Opałka's world record-breaking art for sale - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUpxeTlFQ0lwSXd2SVpLcjdkTkVpYWtjOWNJODdLbGx3N3hmNEsySGNFc1I5T084T2JXcG41SVA1QWdDeVl0WVl5cHRJTnA3UGtkZlljZHpBN01HRWFZRFh2VzZEcEJxQXVQYVNwc0dNOVQwV1JxT0RwSkhGdUkzOC1TTHYySTN6V25XYk1fdU02RW1DUndIRUljbXl3MjkxQ2d1cU1yclJVRVNaOVV3d29MSUlPOEN1b29EcQ?oc=5",
-      "source": "Euronews.com",
-      "published_at": "2026-12-09T10:44:42+00:00"
-    },
-    {
-      "title": "Zelenskyy urges US-European ‘unity’ as Trump warns of aid cuts - Yeni Safak English",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNHhRVjB0bUQxbzJJZnBILVVwVHVSNEhHYTR2ZU5Wd0NpQlFnclZoUXNyc1laVkZUN2N6MmV0MFFpdTZqUDh4U3Rhb0VubGg5Uy1qVEVqVDRET25maDJmSHlzVGtJdG9qZk5qV1pMYVlzTTBzQWktLWlkM0lwYl93Tkp2QzV0MksybGhDWGtRb1NyajAtYkhvSmU5M2o0OXFl?oc=5",
-      "source": "Yeni Safak English",
-      "published_at": "2026-12-09T07:51:27+00:00"
-    },
-    {
-      "title": "Iran government and schools shutdown over 'gas shortage and flu outbreak' - Sky News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMHFkdEVicFBSMXV1dWZYSXJQQi0yOWtBR0ZWWXd1UjRZeWZLMkE4c0RpM3c1UERsN0JXMHJQVWllVm80aG4zd1M1WExjRDBfaHl2UjN3WFpvdjYzYkMtZjR4Q2ZfOHFOaTZBVGktOEJJYlhyejRyeGdYY2M0aW1hckJ3bUktN0liS3FhYmxBdUJtUGFyOTF5b1VLQXZvS3dqVG42VGpkN2xvaE0?oc=5",
-      "source": "Sky News",
-      "published_at": "2026-12-09T18:12:33+00:00"
-    },
-    {
-      "title": "Sheboygan Paint Company Expands Regional Sales Team - Coatings World",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVcwYWtrOC1pWTRqbm56bEIwallpTjJ0V1FMeXVaMnlYZV9vaE5BVVV6WnBvNWpjOGxOQW1Mc2ZnZzBKNm9SYnA4ZHBlTlRzY0JmZkpFTEZBOW5vNFk0RXR2eXdlcTFreGxnSDBmTG02MkpwREpCV0UwYUZjUW9HM3ZDUjFKTUF5WDBrZ1l5ZHJLOVRRa3g3QWxsTkw?oc=5",
+      "title": "Great Lakes Coatings Conference Announces 2027 Speakers - Coatings World",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0M5bjJ3SUprNGVEczFFeTlDOVdpS2RKLXlqUm9jUzN0b2ltNmxkeDFWN3hMOGZlWHlwbEZIdEZLekkzU3B0cGJqTWg0VFpmWVFuMXJtczRSZndZRGsyd3lWaktBa1dHVzRfNVFWMHJYVzBXLU5JNDMtMzNMVnJhZHFxSXhIZ2RGamdNLUZQM09Pd3VHd2VzT2lESjBaY196Rnc?oc=5",
       "source": "Coatings World",
-      "published_at": "2026-12-09T14:36:26+00:00"
-    },
-    {
-      "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcFRyUjRDQ2pIVTNMZFNweWM1N2NPN2l6V0hDXzFLaHlySXhXQ0hJY2RUVEozcUpXcnktblE2NHI0T1c1NWotSG9XTHViUU5YbnVmX1BnRmt6U1FhYnQ4d1g4ckw4ck41SzRtanBjSHF2MlBTX3ZDOE1VYlgzVmwyd2pRVzJweTI4bm15SlZieVN6TWgyYVpaMUxUVmRhM012Y1lVNGw1VWp5UkU?oc=5",
-      "source": "The Guardian",
-      "published_at": "2026-12-09T03:08:00+00:00"
-    },
-    {
-      "title": "Latest news bulletin | December 9th, 2026 – Morning - Yahoo News Singapore",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNYmJGUmJvWHJoRXp0ZmwwVko0bkp0Nk1ORG10TnB1YjQwRzNLQUozcGQzZWZKci1KNFJjNzA0U1VHUGlOajRtTUlITXVLVHBBeV9iMFZ5Y0lmZ1FhTGY4OTlZNFdZMURlRlpiV2NJcHl5WlNjY1RQSVVSbjJMU2c?oc=5",
-      "source": "Yahoo News Singapore",
-      "published_at": "2026-12-09T06:00:00+00:00"
-    },
-    {
-      "title": "Arkema Achieves Highest CDP Rating & EcoVadis Gold - Coatings World",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNekNrTGdTTGRuZ2E0MGs0dlNESnU4SzVnaDloTjRYajVoeXh1VG1rb3BFdjE5TjRlZ1UxX2Rpa1kyNGZLQ3ZvQkp2TWN3NFVHVUlDa29xaXgyeWxvYU1Ea1dIMWtYWjVJcGc1S0ZhZ2pHejhFXzE4amJQM1RIMERIU0RBOVJYTHBEZXV3LWdxQncxQl9oVGdVZA?oc=5",
-      "source": "Coatings World",
-      "published_at": "2026-12-09T14:04:00+00:00"
-    },
-    {
-      "title": "UPDATED DAILY: 2026 Wrangler NFR Round Results and Averages - Tri-State Livestock News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmRQTDVVd3BhWUYtLWhJOVJJWFMxVElsMWh3Q3pNMWtJNldvTmJ0dXhENU5scERydk85d2VyeGNTZ0ZqT0tMOXQxOV9PcjFwdU51QlFMV2p2aHJWM09xX1FaaVljamRnMGxPNUNDYUt1ejh4UWlDTmRGLW5RY1kwclBqVmd5d0E?oc=5",
-      "source": "Tri-State Livestock News",
-      "published_at": "2026-12-09T16:16:35+00:00"
-    },
-    {
-      "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix - PC Gamer",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTQ3cndOTjBrcGhKRXRRLWluR1lhQi1rX0pDYWNiaElpNGVJUFhIM2JYVkJIX1ZNMEJWaDdOdlplRzdQQkstbFBuSThOUHBaYS1YVVF5aUlacy1iSFVtbEl0ZkNiX1JTZVpKaEIwcmh5RzVXWE84RXY0NWdOT1lQX2VVNU5LTEJCUHVuMTl4Q28xRGVRLUVGOXI1emIyY3dhSldaX3liemxXV1ZnM2J5NGYwUlhidmlGNmtEcGtkZS1LdWxBNlJYZUZR?oc=5",
-      "source": "PC Gamer",
-      "published_at": "2026-12-09T11:28:40+00:00"
-    },
-    {
-      "title": "From AI to the World Cup: what were Hong Kong’s top Google searches of 2026? - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZEtSc3RtNFB1MDQ2aV9VT2JmRXZBZUJyT01ya2M3YlVGTmRPYm5UbUFnN0p5YXI1T2ItWHlUUnVqckUwR3Rqb0xaR1FZaVhSR0IwUUhTZWZPaUNYRy1zUUplZEItRndzdWstd0NiRWdwa2FRZXU3VUpFZ0k1WDktQjJUTXo2QnFWamkzTkFRYUEwZUhLMDZkQW90b1llMXQxOFHSAaIBQVVfeXFMT0tQSDM3T1pwT2ljSkV4Vy12ZjREdlRERGIxbUxoVjlRLW9qM0pENmdPSE1POFZmMm9GS2FpV0pSYlhTZGlSX0txLVkzUmJnT1c3ekY3ZU1hcUZRREVIQThIYk1hc3BHVjFJUGRDVURnaHFfVnhQZDgwVmhUT29haUdlcHJ2dmdXSjY4OUR4bkFSaERrZXBCV1FXcW5HaHFZdjZB?oc=5",
-      "source": "South China Morning Post",
-      "published_at": "2026-12-09T08:01:05+00:00"
-    },
-    {
-      "title": "Puerto Rico beat South Africa to open record-breaking WBSC Baseball5 World Cup in San Juan - World Baseball Softball Confederation (WBSC)",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZTlCRklMVkhkaWFwUmNoVGdRWU9MbWp5WWE0dER1UmtJXzUycTN2V0JWYk9WTExSZC1sWTRVYWV0TGRyb2lrM3o4OHBqSTlRd2lxWXRvNWY0cG9kaS1YanVHdnNxOF9ja3JhczdLVC1URWEwOXNyNjlXZG9ad2xhSnV0NUZYNWVLcmpPTXZIaXExZU5HU2Fuem94bGlIUWJITVJJME41YmpoTExtWktpT2I5dVJ2QVgwU2IyUTd0S01aSTVyblVqWW9UUWtkWFJWSGo1QWJlMWIyRGdsa09FQmk4RklGOVVzVmFz?oc=5",
-      "source": "World Baseball Softball Confederation (WBSC)",
-      "published_at": "2026-12-09T08:39:34+00:00"
+      "published_at": "2026-12-10T14:13:00+00:00"
     },
     {
       "title": "NEC Red Rockets beat Alianza Lima 3-2 in first tie-break of 2026 Women's Club World Championship - 懂球帝",
@@ -189,16 +159,16 @@
       "published_at": "2026-12-09T22:03:00+00:00"
     },
     {
-      "title": "Trump administration moves to ban Canadian companies from bidding on U.S. federal contracts - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQWZwS1VaTUItOFQ5cWZaVHYycjY2VWU1MjFzN0FTNDY3cFVyS1ZDUEpONTl5TmJJMVNxREZDSVlHMUJXc2dRLTZ4S2FHX2EyZmc2Ym1SNkZDZjlFY01iSkpNdXlUMmpNdExEWFRoV2xFVzBkc0pXQk1xU2pqTmxHcDdKeVRtbXhFb3dXQmlNTG5uLWJZM1l6UndldV9DNTl0MXdTX25tMnFlODBwR19fVnlBbUJ4T0ZOTGZMbnhR?oc=5",
-      "source": "CTV News",
-      "published_at": "2026-12-09T20:47:29+00:00"
+      "title": "Drahovský double helps Slovakia beat Estonia 5:1 in Futsal World Cup qualifying - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iNEgwZExjQU04bkU2YThuVjhZRkp5TTJnT1k3aHpTWWg5cFNqQUdtZGlBcHY2cDRjZzlqWEFDeUZzMk84YTVyckI2SzBmeW8?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-09T19:32:00+00:00"
     },
     {
-      "title": "Advancing the Agentic World: Huawei Showcases Latest Innovations at GITEX GLOBAL 2026 - Japan Wire by Kyodo News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RNUg5cmtIN3FxWTdpY1dOcnlpZmZ3Nk11VzFIeTZ2S1VXLU9yeEEzYkxkeDE1TzJ6enZDMnhDWXpvTDVjbnJ3YUVQWkNrMmlLajdYZkVVSVZldw?oc=5",
-      "source": "Japan Wire by Kyodo News",
-      "published_at": "2026-12-09T07:22:00+00:00"
+      "title": "Iran government and schools shutdown over 'gas shortage and flu outbreak' - Sky News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMHFkdEVicFBSMXV1dWZYSXJQQi0yOWtBR0ZWWXd1UjRZeWZLMkE4c0RpM3c1UERsN0JXMHJQVWllVm80aG4zd1M1WExjRDBfaHl2UjN3WFpvdjYzYkMtZjR4Q2ZfOHFOaTZBVGktOEJJYlhyejRyeGdYY2M0aW1hckJ3bUktN0liS3FhYmxBdUJtUGFyOTF5b1VLQXZvS3dqVG42VGpkN2xvaE0?oc=5",
+      "source": "Sky News",
+      "published_at": "2026-12-09T18:12:33+00:00"
     },
     {
       "title": "US Congress proposes banning cadets from flying T-7 trainer — Breaking Defense - UA.NEWS",
@@ -207,10 +177,40 @@
       "published_at": "2026-12-09T22:03:34+00:00"
     },
     {
+      "title": "Canucks GM Updates: Cootes to Stay in the NHL After World Juniors, Injury Timelines - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaUZISGNjc1M3S1NsNjZrRkw5cE9VQkdzaFEzZk9UaE5CWnhQVlZIREtyaThHWHNZY250dUk5ZXI0Z3kxdE4wSWdMSGI2bHVYTEtoTFhWRVNHSDIyWTV3WW5UZkFYRV9URVZEZkFCeXRnSmM4X2ExWWx5aWVCY1BWenROMFdaelllYjY0?oc=5",
+      "source": "Yahoo Sports",
+      "published_at": "2026-12-09T21:25:27+00:00"
+    },
+    {
       "title": "US completes Project Pericles space warfare plan — Breaking Defense - UA.NEWS",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdU9fdjVJdEhWZHhSM2pwZDZ4SmtwR3FRRExnYUtGY19vUV9ISVBxc2VJdjFYWmRrYS1BOUxoMHNUZ2JfVGdmVmFMUUNNV1lmaklJLUtOQkE3YmFWMHJVTEFEQzlpcXBCLU5OeGlnblFxQmxIOVVvbE1tcWEwU1NHc0lsckJtUFRnRlBUWDRYWWhZUlBhN21CX0hiWlBEdTVNQ0Z3TGlGSGFUT1N2ZlpDMk1R?oc=5",
       "source": "UA.NEWS",
       "published_at": "2026-12-09T17:54:21+00:00"
+    },
+    {
+      "title": "Russian Rostec Enters the World’s Top Three Arms Makers for the First Time, SIPRI Says - Eurasia Business News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVTNPVlcycTNpRF9Bcld2b29XMy0wUGxqc0NzN1gyNzBpNW9BXzJvbXF4aG9NNnB4NENOSU1DelF6akFsVGxaVG0yOTJPOHl3WVZrSmVOanplQnBENUxGQlRVWE1KUDRhZmJUcEpMUm9ZdkgyZ25UOHQ0cVRLQlloN0V4Y2FGbTEtbGxXd3k0dEN5UTFFT3NfZENJVXFreWFmOGJKeDZFWjRUN1FVWFloeFR3NDdERElsQmV0d3hUdXpZVy1uVzRV?oc=5",
+      "source": "Eurasia Business News",
+      "published_at": "2026-12-09T20:06:17+00:00"
+    },
+    {
+      "title": "The End Of The World Looks Rather Appealing In AfterZero: The Last Drive - TheXboxHub",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlE4REpIb2xDU2tuR0k5WXNBeUZyR1ptdFBlX01rTHFJeVlYeXgzUVlzOUdYQ3c3Z1hEVG1BeFNBVEdLMUNXVkVkTlVFaWlGYU5OQ0tLSmRnaGJpNXJING9VUGV6ZndQQ3BPcUI1MDMxMHo5VUkzM3NNVjI0TE51blpMREVqRHRndjNGM2NGTXJyMWJCQng4SzJuQzNoUEFN?oc=5",
+      "source": "TheXboxHub",
+      "published_at": "2026-12-10T13:17:20+00:00"
+    },
+    {
+      "title": "UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo - News4JAX",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2J0WFJSVWZneWZzUUNOaFJqSkJYcS11YzhQUFhSelZma2poXzI5Q2lqeVZiSjl1NERQMmRKYzh5c3pfaUQzbnNyOGhXVlYxVjdITkx0Q0tWV2ZFX1FqQnJiX0VKQnI1YWFyVkFnYzBqcmFDMXlYS0d4d2JhYWR6OHNhU2xaTlVQYzFNZmlhV09IbGkxLU1PdUF5cUhsZy15c0ZZZU5ZZDloRjRkemMxbzVzREFVWHljdG9nVDNPQ0YyUQ?oc=5",
+      "source": "News4JAX",
+      "published_at": "2026-12-09T20:23:09+00:00"
+    },
+    {
+      "title": "BREAKING: UCLA Water Polo Star Ryder Dodd Reveals Heart Condition; Cleared to Play - Swimming World",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYUFNUmVGSVFSc1dZcWhWYTVvY2RfT0RaeU5GcDB6ZDFLSXZmUDdRcDNwSkU0WEU0ZkFMMU9KTHFUOGxrRDJIZDVxT2J4WTIzSlozTFAtYmI1aEJYR0wtSzQ2TUtyWWN3d3VnQVVzQ2tXdWEwbkt0ZENIZHNwQXd3di1sT0NLdEFRckpxUDM5cTJnOGdMVGhmUGRrUTNGcVh4ekE?oc=5",
+      "source": "Swimming World",
+      "published_at": "2026-12-10T01:14:00+00:00"
     }
   ]
 }
