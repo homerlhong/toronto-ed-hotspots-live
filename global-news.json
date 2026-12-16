@@ -1,12 +1,42 @@
 {
-  "updated_at": "2026-12-16T14:41:53.200602+00:00",
+  "updated_at": "2026-12-16T22:27:58.827970+00:00",
   "source": "Google News RSS",
   "articles": [
+    {
+      "title": "Video. Latest news bulletin | December 16th, 2026 – Evening - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUm9tYlFpOFRvNjZaYkR1cGVlVFJuSk9oeVBSdzR4ZnlDTm94TlIxbWJIZG5iQ2NSbXZnVHYtbV9DZkJQTTNaLVBYdGdQaXlwd1d4QnQxVExwX2xianMxcllXbHc4TkRxRWcwZWE3aXRHbnRxNFJrVWNLQ0kyc3RBYTI0a0xQUEVoSEdmUHVjSWV4WG8?oc=5",
+      "source": "Euronews.com",
+      "published_at": "2026-12-16T17:00:26+00:00"
+    },
     {
       "title": "Why Modern Wars Last So Long - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrWDFnTEJ5WkFEU0dtU2ZTeTdfMDNZNGhHbWRVSHNpY01BeW50WUVLWEstcldVc1ZvcXkxSUFPOS1KX0FLN0JvTDZnVW9Fc0ZuQWVOVHk4QlZkUGo2VWt1ajB4Z3dyMzJCR0lpNGZjZ1hRbkZJMjVDSFRheFQ3Tnc?oc=5",
       "source": "The New York Times",
       "published_at": "2026-12-16T05:03:57+00:00"
+    },
+    {
+      "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026 - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXlfUjg0N3hRa2RkNXN5Smh2MXpTN2Q4LXZsOW1HVE1JeWdrM211dXZ3TG1jRkQ5aU5kS1E4dkllQnl5LVp6ZER2Vk9ncXI0T2NlNjEwcWFCUWJGMFBQMzRxMFFaWTUwUWF1enFGX1ZNWEZMRzFOQUZvNnZPV0RLMzl0RGxHYlhDVXd1TUpNd2pDWXQyN0lkMG9fUXg?oc=5",
+      "source": "ESPN",
+      "published_at": "2026-12-16T11:46:00+00:00"
+    },
+    {
+      "title": "Latest news bulletin | December 16th, 2026 – Evening - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGFBYmtteGtWelhLSS10TWVaM3IwMTJXN3pSZWI2Sk1Eekp6bVpGYUMtbUlwanRqeDF6bTNDbUs5VHNTVWpxZU1jOXIwTTJNUUFiR2J5OW5QUTU1Q0NwWWpRZy1VRkhadnVlQzhMZThpY09WcTlSWE8wZy1JNFZ2OTJyTGJ2cnpLdUQ5SWNnUWRFUmtZakE?oc=5",
+      "source": "Yahoo",
+      "published_at": "2026-12-16T17:00:26+00:00"
+    },
+    {
+      "title": "Interview: Local man attempting to break world record for grappler grip pull-ups - KREM",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYUFqdnYxUXg5QzR4ZEtuaExCLXNwQTF2NVRzU0d1bG5zaUE1SUxNQVJNTGdKWW9IemktTTVVU01ZQUlfTjZ0aG03QktuSERBS1N3c0ZYUmM4R08xMHZmVE1VeXpwYVZoVkFaNFZZV3lmT0k3UjhNZm5RU0k4UTlNbVpZWVM4TzRUMEtkb3NMSmZkaGJqbkdpUG5hSjBvNHhkTTQ1Yk42SFljem9wandXVjJJWUNicGhyMHpJWm1wTE1vTXhReGN0anA4bUZ5LURxM0lZRXpKcE0xZFVrbG5kajRJaktiNXBxd0RiREdUUQ?oc=5",
+      "source": "KREM",
+      "published_at": "2026-12-16T13:52:00+00:00"
+    },
+    {
+      "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
+      "source": "NDTV",
+      "published_at": "2026-12-16T21:04:10+00:00"
     },
     {
       "title": "See the world in vertical: Top photos by AP photojournalists - AP News",
@@ -15,76 +45,10 @@
       "published_at": "2026-12-16T01:27:00+00:00"
     },
     {
-      "title": "WATCH: Trump signs declaration with leaders from Armenia, Azerbaijan and others at G20 - PBS",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEZCUW5xVE4wSlVReEhEZ0dRUFhTZHVwbHRmd0hZTjFydDVHS1d4VkZTOG4zLTNpTlpHNHA2dy04Y3hWZWpiUVVkcVhJbDNuZ2Z6T0ktMHhQekRFWkt2WHp0WHRNV1VFSVZTWEw4Mk9RZE83cmlTQm5uNnJnMk8wbnk5cmp1ckJYTV9wZ1BYTkJHb2JlYmlqX2JkWWV4dkNVd1ZXeUFnOC1XeDBZVi1xOTFtUUprN0pQeU5j?oc=5",
-      "source": "PBS",
-      "published_at": "2026-12-15T16:39:33+00:00"
-    },
-    {
-      "title": "Interview: Local man attempting to break world record for grappler grip pull-ups - krem.com",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYUFqdnYxUXg5QzR4ZEtuaExCLXNwQTF2NVRzU0d1bG5zaUE1SUxNQVJNTGdKWW9IemktTTVVU01ZQUlfTjZ0aG03QktuSERBS1N3c0ZYUmM4R08xMHZmVE1VeXpwYVZoVkFaNFZZV3lmT0k3UjhNZm5RU0k4UTlNbVpZWVM4TzRUMEtkb3NMSmZkaGJqbkdpUG5hSjBvNHhkTTQ1Yk42SFljem9wandXVjJJWUNicGhyMHpJWm1wTE1vTXhReGN0anA4bUZ5LURxM0lZRXpKcE0xZFVrbG5kajRJaktiNXBxd0RiREdUUQ?oc=5",
-      "source": "krem.com",
-      "published_at": "2026-12-16T13:52:00+00:00"
-    },
-    {
-      "title": "In Iran, bad economic news is a security threat - Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMQTFmQmxCRVpZVG1WNjJERVNFRUdEUmhfaG1vaEMzNm9ZT3Z1ejNTS3NTQzdZNXBYSWdkNGk5YW1TZHpPQkhQQ1dOUW9rb2xqT3c?oc=5",
-      "source": "Iran International",
-      "published_at": "2026-12-16T07:43:04+00:00"
-    },
-    {
-      "title": "President Trump holds news conference at G20 summit - Central Oregon Daily",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYXQ0V280REQ5YkhESFI0Vmg1ZGlGWjJNdkQtNUMzcjJhODhkVW10Q2NXRUpGX1pHeW42Ml9RNkp4Nms5SHFMa3BOZjFZWGJDbGRZcDgyYUprWFZOU3U1RGRwRW5pTWx4X0d4SXBNZXl4ZFloRU9FRU9PemRtX1d0X2V1NnI0QUZ5M2U3RWJ3Z01mbmMxNmVJSF9RWWFOUHE1bG0wTEhlY1huZVc1dTVESXFVNU0wSTNKS2dzTnU5eXl6WkM4VE01WXAwa2ptOGhpRmRRcUpLelBJNmlpYnJTNWJBT0pWUTg?oc=5",
-      "source": "Central Oregon Daily",
-      "published_at": "2026-12-16T01:19:42+00:00"
-    },
-    {
-      "title": "Iran Ranks Third Among World’s Top Freestyle Wrestling Teams in 2026 - WANA News Agency",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU183WFJUcTFwMmRkRE16WXQ2VkU1ZlNrQmlWUW5WeUJGWU9MMGMwM0FMTjdVU1ZmZUxDLVhXcFVvRWJQWmlUZ1Z4M200dmxjTVJ1Y0xTSUFjVzRJc2lFN2xPR0QwQWJzdjV0TXRhUVJqSk9OdjRYb1JoNUduN0FNUWxhV0VlWlJiN0lycDUyemU?oc=5",
-      "source": "WANA News Agency",
-      "published_at": "2026-12-16T09:12:07+00:00"
-    },
-    {
-      "title": "FIFA agrees formula for Club World Cup solidarity payments with top clubs receiving up to $892k - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDFhRDNBMjU5cVFITFd6Z3VSZm9DbzkweGltdU1zaXAzVUxweE1DdmtBVUJrR2hkMS1DVDdTSzFVN0ZLallRajhHeW1oR0FQcjRxX0hGamFtRW82a2YwOVhDeEZ5bjNKa2JEWXJQMzBtSDI1XzkySXVzZTR0U24xZm1ITGN6SUJKSklNdnhuWnN2VVh3NFE?oc=5",
-      "source": "The New York Times",
-      "published_at": "2026-12-16T13:58:52+00:00"
-    },
-    {
-      "title": "World stocks fall after losses in major technology stocks deepen on Wall St - KSAT",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSDRjZ1Y0ZHZaTEZaZkVpRzZYaV9EWE1JcVAtdFdXaE45bVdNazJIblVOSU9EY0RpTGFJU3BKd2FOalAxZ0hJTXM1VzNZNkw5SDA0NGZJZVNPZjJ5V3l4RXh4dzhQbERzU0FfcFRPMzE0dXpORWp0QW5uVGkxYXhyaXp0cFNGeXFnRzZ1MWJIRHVNc1I4b2pVZ1JnX1ExZ3d2SWVNV2ZwMnBIOURZTWlnSkpBaDFoTjVHU19WTHd2MA?oc=5",
-      "source": "KSAT",
-      "published_at": "2026-12-16T07:29:52+00:00"
-    },
-    {
-      "title": "Latest news bulletin | December 16th, 2026 – Morning - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcmN0bVNTSFRKbkxfaW5EdER0VXpuRjRmYnpQSGprY0o2WHRjZUxLSGFCX0duMGVFS2RRTWlLZzkwcE9MUnFlSmdnc185Tlo0aFdWTWtLb0N0TEhCZUliOVZNSV9vZl9UejBQamhvbUlMYmduVnJ6ODNpR2lZNllsV2M5TnFwMllzYzVfSnZzYWtlc0t2UFE?oc=5",
-      "source": "Yahoo",
-      "published_at": "2026-12-16T06:00:00+00:00"
-    },
-    {
-      "title": "Nvidia CEO had affairs with more foreign nationals: Report - Central Oregon Daily",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSEIxVXhrNDRhUUJFaHdDSi1EMldZQUducWhjdFVvRklSZUdjSGxTN0UwZU82VkZVMTJFVXg4cWNVM3JuekJXS2h4TkZ1dkFxR04zNW91SEZOQzNUeml0aUhaZ1ZRNFFkOHlQUFk4VVZfendiZmRwdXZWVmtoVkM1ekhGV2hJMEFRM0lDY0gyTlFYOEZqcmhLcThrbkNWN3RNT1pwNG01TDJSSWoxNDNJS1YxdnFmUWYySmxtVjFOTWlaM2lqU1p4OUpnM19Za2hHWTJhT0pYOE0wZTZveWpqTXpsVmtsaU5GZlg3b2dFRQ?oc=5",
-      "source": "Central Oregon Daily",
-      "published_at": "2026-12-16T11:28:19+00:00"
-    },
-    {
-      "title": "LIVE: ABC News Live - Tuesday, December 15 - Central Oregon Daily",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcFNKZEZtR1ZVeXpHSUtwazJ3RHFkc0lRV3ctTmhOcVdOZkZTV2lnTHc4UTBGZlRBX3BJalJmS19JNzB5OFA1VzMwRjFHbmZncmNSVFRub1laeVNVMjROdDh3RzRsMmNpMW1kdmx5RWhuWXpKbHJhQkl1WmF4WC10bnY3Vk5BT2V0amFBSUd6UnVuTHN1Z3hOc0hCbDV3c0VMUERqNkRTbDBoTHVhbDhzNlV1MmpLb1Y5d1JrY0dydmgwVlhJYjhjWE5nV3VrYk1fcW84R0l1ZTE?oc=5",
-      "source": "Central Oregon Daily",
-      "published_at": "2026-12-16T04:28:59+00:00"
-    },
-    {
-      "title": "NWSL releases 2027 schedule: Early start, Women’s World Cup break, more midweek matches - The Athletic - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNTg0OVJiQ2xFYTFKQjE1SG5vZGtMTG5nUm40RUlPTV8wNFJGLVRNQVZKaGxvUnYzWGRGWFZ4b1U1UU5LeFl3ZFo3VzdVQUhieWF1LS1HTmR3VFRyM19MWXd1Z184WGVsZ1JhT184Z1U0WF9rZldpbzJsT0xVOE9QUlN5NkQ3ZmY5TlpLSmxYQ09Sbld2ZkxFSy1nUWJNLVl0SlRoRw?oc=5",
-      "source": "The New York Times",
-      "published_at": "2026-12-15T18:14:41+00:00"
-    },
-    {
-      "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQlc2QUJhS3EtcG50TS1RUFVRdHJFbzYxV1Z1TE8tUGduTlB0Tmpyb2JMS1FQaE9kRXJXZGtuQmM0V0g2UUprUFU3MEtNNHl0R1ZEdXVwSW0xUFVOWVhfZ25rVGRJYmlsVy1WTWZsOWJlbGpRU1Mydmx2VVBReUNiUm8wdWE3SzdKbGZUeHZzWnpLOG16dzg3SkFRdHRBRVRqcGfSAacBQVVfeXFMT20wMUpvb1hVSG1yeGc1ZHNZbko4cU5yYWZhREoweFFRZF95ajJjUG9OX0dfQ1g0MWFWR1Y3QlVVVDZuVkU0V0YtWUJNRXVOT2VOTDhBdURiOHlVcTJRNzNQSHhvR0lZeldiRVp2eTY2YkRITEQtR3psakVSZjI2MjY1YkFGY0g1VDNneTB3R0pOMXJwNFpXWlgtRHVMbTl1UkI3VHZBclk?oc=5",
-      "source": "Fox News",
-      "published_at": "2026-12-16T00:35:55+00:00"
+      "title": "Coronavirus disease (COVID-19) - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0k4dk1ibzhUQ2sxSzdjR2NkRmxnU0RfUHkwb0cwSG1Hd0hjWTV0Ukp6SU9mTDlZd2cwbDRFZHBEeEtvUHFabTFHQ1BpcndrYjZNdlpBWFRaSUo2NDN0T3FNdEVPODZheklnMDJjZUE3T2tDSjZTTXNyRmxaVUlFVkl2OFhmQQ?oc=5",
+      "source": "World Health Organization (WHO)",
+      "published_at": "2026-12-16T17:53:55+00:00"
     },
     {
       "title": "Iran says steps underway to break US naval blockade - Hürriyet Daily News",
@@ -93,58 +57,34 @@
       "published_at": "2026-12-16T09:00:30+00:00"
     },
     {
-      "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU3hIdUNKRWlocllMRUhFTVFpZHVEenFpRGJCNy01TGJqdUJZb3RHV1JGdkpqOUhycm5rZjhEWUlodHdYQlYyUEhJSXh4Z3kyRmFYaVBMaWY0WWlqZTZ4Y1lMazJ3SXc0MVZrV2RtQXdrb1kzZ0h4SHFyMGdrQlkzQnk2Xy1rVk9ka1NOOU9DeDdoQU1qbU5MM21ha3lyNHdjREVIaE1jNzVCaU15NW9UcGZ1VDU5VWIzRHIwdy1JWUJqS3VObWw0?oc=5",
-      "source": "CoinDesk",
-      "published_at": "2026-12-15T17:35:46+00:00"
+      "title": "Ranked: The World’s Most Indebted Countries Today – Visual Capitalist - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVBLUnhhLUEyNkx5Z0FJTWR6V1NtN2dJUnFvNnNmSENvSENWeVItMnU0ckFPVUZQU3l5VnhjemVTdVFFN196dVpGbzM1VkdZT3NKMG9pY3hDMHZ5YXBpUzU3bFF5eUE4a1pXbEgzSV9ZME9YQVRCNVRjakNIYTFlUFpHTjJOSTVDX2NtMmpONmNVV1FnczB6clpWZmg?oc=5",
+      "source": "EnergyNow.com",
+      "published_at": "2026-12-16T14:04:04+00:00"
     },
     {
-      "title": "Nightline Full Broadcast - Tuesday, December 15, 2026 - Central Oregon Daily",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMTFocDJfc2MzbURyYU1nbDA4NFMyajNXem5IdjlyNEduRVZDTlJYaVNoSzNrajNQeC1oWkNLVkhCVUZLWDVPTzVfUm0zeWZ0dWp4ei1RdWlDZ0NrRHJhM015eGVDaVZUd2wtWEdJNjJiQXR4S25jb1cwSzNsTkRZdF8ta2tQWFpyZ2pEZXM0T3lCRzdpNFdzWDF5cDF5ejNRdGR1eXJkaFZ4NjJHWVJQTU5xd2wySlQybVlUcHZ3Qms3d3VVeGw1VDVGR2xTZXJpY2h4RmxKSmhjSjdIS0pSQVgyVDZlaGs?oc=5",
-      "source": "Central Oregon Daily",
-      "published_at": "2026-12-16T10:00:00+00:00"
+      "title": "USA vs. The World: It’s the NBA All-Star Game format and also our official foreign policy - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wZ1h0VjJrTVBuQmt0d3JrT3hYSWNaU25SdkxLNDJEdmU4MFRSc1p2OXJPSXhrenRNNkNJaXNhUjZEODBNMUNRYTVoaVFIZWRHVF9ZVUlKMjhEZ3I5X2R4VDVVZDJRUkNyd0VERW9fRzlJREkyNEhtZjBkaDFWV3c?oc=5",
+      "source": "Yahoo Sports",
+      "published_at": "2026-12-16T10:49:00+00:00"
     },
     {
-      "title": "Top Tours: Stevie Wonder Charts With Ticket Sales From World Tour - Pollstar News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcWVrWU5aZlloQUFNdkw1M2tnRUtiaDc4YmdYT2JJV2FoS3B4Uk5rZlAxWVpDSzBFUDdQRmU2SHIybnM1WmMtNkFWVGpZcDJUb0lRZzRZVE1Hc0FCOEt0VlNUX2o5LW02cm5rNzdaRWVoY1RnVTNDOGZwUGd6d2RTTEtJVVFYd1pLMFUxNU1SSWEtWEhSQU04TzJDVzhNSzVvZFIzTQ?oc=5",
-      "source": "Pollstar News",
-      "published_at": "2026-12-15T18:24:56+00:00"
+      "title": "Iran Ranks Third Among World’s Top Freestyle Wrestling Teams in 2026 - WANA News Agency",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU183WFJUcTFwMmRkRE16WXQ2VkU1ZlNrQmlWUW5WeUJGWU9MMGMwM0FMTjdVU1ZmZUxDLVhXcFVvRWJQWmlUZ1Z4M200dmxjTVJ1Y0xTSUFjVzRJc2lFN2xPR0QwQWJzdjV0TXRhUVJqSk9OdjRYb1JoNUduN0FNUWxhV0VlWlJiN0lycDUyemU?oc=5",
+      "source": "WANA News Agency",
+      "published_at": "2026-12-16T09:12:07+00:00"
     },
     {
-      "title": "India's top court asks for Air India crash report to be submitted privately - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdllWUzNQVUE4MVpHMWt3TmZSUDZGd2k4eEQ4YWhJUzJOUUszYnBfZ1EzdFdwcTc5OGVMQWp2MjNLNzNZZzJsck4yLXZuT0hvMDNyVF9NdzF6SEE5R01DY2JZQ0puZHlrQ2lpcHBCck8wZnpNcTJuTk9XSlp1d203cmRUcU1wa3JpLWdyTU1rZHFKRTc3aW9NbGdzUDg3bEhtMFE0SmpZeWJTRTBKOWxWMURn?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-15T21:29:47+00:00"
+      "title": "FIFA details Club World Cup solidarity fund: Top clubs to get $880K each - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWZOZW1kbHVzNWNXRFBwVUlDSjFFZkR0TXYyZDJVQzl1dzAyT1llUkIwVV9XTUVZR09pdHExN2RRZHhlbC1UYUttSFkxX0VEVjdFQWRwZ01SbTNva200bjZ6T2ZFSzFua0FsUUlEdnlEQzctX2JrM0Z1M3hHNlZMeDd5ZnE4R0R6SnYzN2N1c1dIQWduWHNSbXJid3g?oc=5",
+      "source": "ESPN",
+      "published_at": "2026-12-16T18:11:00+00:00"
     },
     {
-      "title": "See the world in vertical: Top photos by AP photojournalists - The Killeen Daily Herald",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbnZIb2dRakNOMXM5bjk0T0xGTVNhR2tkNUhlaFBMOE4tLW9uYmpianc3eUp4a09fUWJ1MkhkV2d6dTBkXy1Bb1d3UVNzcElLRjlKSHZfZFJCa0ZUMzBoQTR5R2lwSmlWcUNPX3VmY2ZEcE5zMFVhOWdOdzB3U2xuaWVQSGh1NnZlM0l5MVYtU01pay1ubFUwU3czdVhKOWQ1OHF6anN1c0JNX2JLZHlGUU5XUl80QnNXN1g3WDFUOEc0V0E0TlpURmJlMUtudVowOXpnVmhwSnk?oc=5",
-      "source": "The Killeen Daily Herald",
-      "published_at": "2026-12-16T01:27:31+00:00"
-    },
-    {
-      "title": "Bay FC releases schedule with big opening homestand, long World Cup break - The Mercury News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGM1NklDOTB0d0FrMW1aY0hrQXZVUWJuejAzeU55WkcxY1VFeDIyTmtCd21GRXFkTV9PdWl3aS1aaUFWbUZobzlNTzRSZFlhcW51aFI1eERNS3VnWnp0NVF4dVBBMXJLUjNmYmEtQW9KaFRnMTByVVNOd2VCZ09nSERZTnA3b0c0X2hGVGJoYVZ0RFdxRmJBVjFad2EwWnBzYm9EUUtNUHoycnVKcGtjOXZn?oc=5",
-      "source": "The Mercury News",
-      "published_at": "2026-12-15T23:03:36+00:00"
-    },
-    {
-      "title": "See the world in vertical: Top photos by AP photojournalists - WV News",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeGc5ZHBaTmtTRWUxbjYtU3ptaTkwN256em5rbmczeFRXVzFBa0w2NUNSSkZLdHk0RXA2Z3Y3Sk9kNkRYZU5kcTlheUp3N2QtX2g3WllMZmtFeWgtNWFpTG1KOEFiYXhlTnBkeXJOcWhleS1NcWs2M05xTDRtblB5N3RMSjR1OUtQdG80RGhpbjVRdDJzZnB4UGFYQTM5UnM3dVBLYXZhb1ExRnQyR1BwcFdsSzN4OHY5R2RFQW5QajVmTTJVRGliRTRxN3VhVGFTbkF0QjZmZkY5NWxX?oc=5",
-      "source": "WV News",
-      "published_at": "2026-12-16T01:27:31+00:00"
-    },
-    {
-      "title": "Scottie Scheffler crowned PGA Tour's Player of the Year for 2026 as world No 1 edges out Rory McIlroy to win fifth-straight award - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeTRuaUVWQ3RtR3AtQTdqRjhqWndiMzFTMm9FWEdlUmU2c1lrV1lTcDA5NnY0Q2o4SGFqQXR6LVREYmtkUDlDQm9aYkNFUFJKRUhwcEFVb2RCRXZFeWUzVWVWX3ZCaWdOcmtNT3d6NlhLbUp4eXlHQ3dudVBHYzBHUkxfS0RQeUx3ODE1a05CRXVTV0trc0J4QkY4aGxfOEcxVU5tNmtnN3J1SWxOV0swSmxuZTZUeXB4TmpaT3J4eVEtN05oVVZrWWRjR25qV0xrSzR2Y1NNTmpKQTE1Wnd1NDN5WllLM1BwMVNObGg5V2lOOHFXaGEtWU5PUmFPODFpdC1j?oc=5",
-      "source": "Sky Sports",
-      "published_at": "2026-12-16T14:24:00+00:00"
-    },
-    {
-      "title": "NIPSEA Group Appoints Subash Gaijes Selvaraj as President - Coatings World",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMndsTXZhYXJtYjFYcXhzZE0zM1dObmwwSkZHTTdtV2U0cmpSM1RtMDMySDBneTg5OG9yZEZoS1lZOENhNXNaWnlybWFHZmx2emNtdUdJazhlS1dwcmJwQ0FIa1NVUk9YVDJyaVBoVXFkLU5laFNXOFJmWGRIN1o4OFpDV2FmUEVnY0F2LVZTVy1qekY2Z2REcTRLa1FKZzZFVTY5UA?oc=5",
-      "source": "Coatings World",
-      "published_at": "2026-12-16T14:28:37+00:00"
+      "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUnJ1SmxKVmZBV2d1YnN0RlM5VGRYQS12Mk9jRnZFNUp6WUpNb1hrQ1NxOU0xSURuYmFXVWV0LVozOVdPVnNHZEkwNHVkd01QQ3k3RHVZdHBxc29BaVdqeTRQbm1OR3M0bEVrbjcwcG5JSkdlalZmRXV6aUoteTM0b1h2Rkx1cmN3cHY2c2ItbDk3YXNhYVBuZ0paNUJLSEhaMzR6dNIBqgFBVV95cUxNdUlteGt4dGY1MVhVeHllR3o3VUwtYnhGWmdEdl9Yc0d6QWZKN191MTZMSEU0R3gxNW5SdF84cUlicTU4TnRzV2Y2MEhNcF95MTg2OUNkb1JZcGdSWGhJQWoyTTRFVUFYa3JkeGhEQ3VHeUtQbEJBOWdudHkzV2dYMVZGNV80VmRvQy1McFpaZHVMMGllT3kyYVhFVjNiS1dzT0hGYW9rOW1mZw?oc=5",
+      "source": "Fox News",
+      "published_at": "2026-12-16T01:58:26+00:00"
     },
     {
       "title": "The China mega-bridge set to break 5 world records just passed a milestone - South China Morning Post",
@@ -153,22 +93,58 @@
       "published_at": "2026-12-16T08:05:02+00:00"
     },
     {
-      "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 15, 2026 - Central Oregon Daily",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNmNVeHlvcWg5UkxkWnRwOExXcUV4S2ZBeXYybU9iZWYtb2p0Qk4wLUNhN3lJRjlEelQwOFRTNGlEUmVDel9tMC02Y3RaSXhyeF9PS21YZndzR1F4WW5mRTVRaUljNWpHbDFUZkpOamFFWnpoSUl5LUVUZ2xDaU1ERi1Uc2gwcjVfUHpXblMzQU1naDg4TUVCREplYkxNR3E2dVoxcGpoYV9FVDdPZFN1Q0wtTXhXcll2eGpfUW9oemxhdE5DUkNTTDRvSFJqMXZmWUpWRGk5SVhXdzA1NHJ6VGdNZVUwdlBTWXF0MF9XMmR0dVlOTVM5RWQtWjU?oc=5",
+      "title": "Russia, China, US command the spotlight at the G20 summit - Central Oregon Daily",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcnFhaURJYnBTMVJQanljWmduVmVTX0RXS2d0N05UUGdZdTNTNWE3UUJZR0FQbnE2bmlhcnNCRW05bHFDUUxhR2JXd05RUmdYb2VlTHV1U29VaWJxdWxLT1ZsdjNqWUhDYnYyWEZiY0lESkMtd1drcUg4US1VN0VXSl9MOFFoVHFBR2FZSmJoc1BvYi1wZUpIMGNiYmlmejIwX2VZSE5iaV9nRFVlaTZYRC1sWXNBZS1NYWpDV1JzRzMzeWZzWk9WYTJtM2pEUEtWRFJGRHgwQl9oekI0b2drdU5fWWpDcVI4RkNHNQ?oc=5",
       "source": "Central Oregon Daily",
-      "published_at": "2026-12-16T03:00:16+00:00"
+      "published_at": "2026-12-16T15:30:12+00:00"
     },
     {
-      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-      "source": "EnergyNow.com",
-      "published_at": "2026-12-15T23:49:49+00:00"
+      "title": "FIFA agrees formula for Club World Cup solidarity payments, top clubs to receive up to $892k - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDFhRDNBMjU5cVFITFd6Z3VSZm9DbzkweGltdU1zaXAzVUxweE1DdmtBVUJrR2hkMS1DVDdTSzFVN0ZLallRajhHeW1oR0FQcjRxX0hGamFtRW82a2YwOVhDeEZ5bjNKa2JEWXJQMzBtSDI1XzkySXVzZTR0U24xZm1ITGN6SUJKSklNdnhuWnN2VVh3NFE?oc=5",
+      "source": "The New York Times",
+      "published_at": "2026-12-16T15:45:18+00:00"
     },
     {
-      "title": "See the world in vertical: Top photos by AP photojournalists - WINK News - Southwest Florida",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWUJaOUo0LXVmRVRJUDJzN2FGOWhOMC1qejB0THJpNDFIYVF1SmktckFaTWxrb2V6eWxVSVE3UHREZVJOTGE2RFF6eWF1Y25CbzByelBCUzFMdk5ua0ttY3pFU0o3bmFma1hJYmc2bFRJT2xwNXRzOFp5aTdsb2pYbHlIU3N5MEZFSGU4dFFPekpmcmVkQ3R3RkxrUTczdzgtMnMwM1o2LTRqQ0VZUXY4V1REcWFIbGQyV2ZsLU5SLW5ITjZYVnNoNHJVR01neUlEUFlxRVF1d21yZWU2RGhabE1NRGxoaXE0?oc=5",
-      "source": "WINK News - Southwest Florida",
-      "published_at": "2026-12-16T01:27:31+00:00"
+      "title": "School assembly headlines for December 17: Check latest India, international, business and sports news - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOEpTZzQ1TkVIcDhQT09RclQxQ3o0TFRNaGNLU1JGbnpQQS02bWp5RXAtNTh6bWZWWG9CbUg5bl9wRVBNWFgzNjl5NVIyT3RCVU1xVl9TaEJNay1lZkRnYTRpSFItZzVxQmRTbndQMU1zZTZydHJhVzA5VG50Z3pBM19qaEJVRGU5X1JhQmZuQVoxWWxpM0VkRlF4ZGVJaTdMMTF4eHA4dnE3Y1BaeUtXRTB4XzdZRkZ3S0loUHpFUG5YUXFTUFk1RW1ESUpMWnBPTlltT1FjSE1UUzZ2Wm11TDRCTW93Tm1IeGVVWG1qQnJCMDNuRHNmQmpqN3lPcW_SAYQCQVVfeXFMTmJmSlFMTkZnTmpVSXJKd1RjaXFnR2VISWZ4ZmNHZzdhaEhCaTFKVWNBTTNuNUcxTzB2S2xxSzZ2b2d0aWdGT3VjUk04Vjh0U0puZjZ4U0txYTBoX2hVc001SHEzZWZpVVZIMkZTY0JqOVJnRjR1QmM5djlpSVlET3dXQmJndmhRdnBnbjlmdkNOc1NsbUhveFFQRElPWno1Nzh6dkhLY19iU3hvVmZUYUttS1VJM2RsbUxMalN5NzZwbUNCeG52SG1hQ2pmSnhIbUxtQkltWU1peXBlb2N5dncta3MwRkREOHloZXFnOHRZc25Qamc5Um1WYmN5Y0p0eEsxWUg?oc=5",
+      "source": "The Economic Times",
+      "published_at": "2026-12-16T11:51:58+00:00"
+    },
+    {
+      "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets - PDC",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOXy1RYjhPNXlFZVVGcmx1MDc3eGcxeUREaTVoSGQtT2M3emtncEN6M0UxT1lwYnV4cGI3ZmV5Y3Y2Rl9hZ3NZMnNSTHNWX09PdTBYSkZZWlpiS1BLM2RhU3dKcllMTHRUM1RKYmpudlRSam9BUEhobi0xUXYzTTBoZFFGWm9QX19lSDNJRldncnl3LXktT2FNeTJVQThQdGlueUZyN0FR?oc=5",
+      "source": "PDC",
+      "published_at": "2026-12-16T20:40:54+00:00"
+    },
+    {
+      "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQlc2QUJhS3EtcG50TS1RUFVRdHJFbzYxV1Z1TE8tUGduTlB0Tmpyb2JMS1FQaE9kRXJXZGtuQmM0V0g2UUprUFU3MEtNNHl0R1ZEdXVwSW0xUFVOWVhfZ25rVGRJYmlsVy1WTWZsOWJlbGpRU1Mydmx2VVBReUNiUm8wdWE3SzdKbGZUeHZzWnpLOG16dzg3SkFRdHRBRVRqcGfSAacBQVVfeXFMT20wMUpvb1hVSG1yeGc1ZHNZbko4cU5yYWZhREoweFFRZF95ajJjUG9OX0dfQ1g0MWFWR1Y3QlVVVDZuVkU0V0YtWUJNRXVOT2VOTDhBdURiOHlVcTJRNzNQSHhvR0lZeldiRVp2eTY2YkRITEQtR3psakVSZjI2MjY1YkFGY0g1VDNneTB3R0pOMXJwNFpXWlgtRHVMbTl1UkI3VHZBclk?oc=5",
+      "source": "Fox News",
+      "published_at": "2026-12-16T00:35:55+00:00"
+    },
+    {
+      "title": "Guterres warns of rising conflict, disregard for international law - SABC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmpZVC1nYUhMLUd5WmtrNTN3OFNfam9qZmo1eExHNDhwZHF6UmxRVUlHY2hHakF2MGVYY0kzaTVnZThBR1Vfa2NtUXZ5cGp3U3dJOFFpaW4wM3lqVzAyblRyYm5uVVFmTk5iY1hLNDRqNV9YREhaN1BqNGpQZmQ2am9vVnVHTnVySi1oeFloSlljUllKZzJvbnRkNnNUaXlUZ1E?oc=5",
+      "source": "SABC News",
+      "published_at": "2026-12-16T17:06:14+00:00"
+    },
+    {
+      "title": "FIFA shuts down plan for 64-team 2030 World Cup with entry quotas agreed for 48 - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ2hyOENlbC12OExnWVBqM0k5WTBDUG1KUEFjM05zSkl5YWw3R3JFMTFWdm5qTkhMVzl2X2VuS19MZ3lfMkRBblVORC1mdnZoel85LWp1bW9YQ243aWJBUzhFdW1uT0gySHpCMkFieXY2WWFydHlSV0ZxdEJGT29Jd1NrbHd2QQ?oc=5",
+      "source": "Yahoo Sports",
+      "published_at": "2026-12-16T15:12:09+00:00"
+    },
+    {
+      "title": "Nvidia CEO had affairs with more foreign nationals: Report - Central Oregon Daily",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSEIxVXhrNDRhUUJFaHdDSi1EMldZQUducWhjdFVvRklSZUdjSGxTN0UwZU82VkZVMTJFVXg4cWNVM3JuekJXS2h4TkZ1dkFxR04zNW91SEZOQzNUeml0aUhaZ1ZRNFFkOHlQUFk4VVZfendiZmRwdXZWVmtoVkM1ekhGV2hJMEFRM0lDY0gyTlFYOEZqcmhLcThrbkNWN3RNT1pwNG01TDJSSWoxNDNJS1YxdnFmUWYySmxtVjFOTWlaM2lqU1p4OUpnM19Za2hHWTJhT0pYOE0wZTZveWpqTXpsVmtsaU5GZlg3b2dFRQ?oc=5",
+      "source": "Central Oregon Daily",
+      "published_at": "2026-12-16T11:28:19+00:00"
+    },
+    {
+      "title": "Bay FC releases schedule with big opening homestand, long World Cup break - The Mercury News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGM1NklDOTB0d0FrMW1aY0hrQXZVUWJuejAzeU55WkcxY1VFeDIyTmtCd21GRXFkTV9PdWl3aS1aaUFWbUZobzlNTzRSZFlhcW51aFI1eERNS3VnWnp0NVF4dVBBMXJLUjNmYmEtQW9KaFRnMTByVVNOd2VCZ09nSERZTnA3b0c0X2hGVGJoYVZ0RFdxRmJBVjFad2EwWnBzYm9EUUtNUHoycnVKcGtjOXZn?oc=5",
+      "source": "The Mercury News",
+      "published_at": "2026-12-15T23:03:36+00:00"
     },
     {
       "title": "Anguilla named world’s No. 1 luxury island destination at 2026 World Travel Awards - Breaking Travel News",
@@ -177,28 +153,28 @@
       "published_at": "2026-12-16T01:21:13+00:00"
     },
     {
-      "title": "Two Iranian women scientists among world’s top 100 female researchers - Tehran Times",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGlUZFdpVE9oWVBFR1R0NksxUVp4TzVrWExaN255eGlWemw1RzA2dFFkY0M4RFVBX2RfY0VQZzVPWGJtLU13T0pfZTZJVTc5ODltTHNDYno1bGhidThQSmhSd3NfQnpWX1FsMzJTVnZBSktqd1c3Q2JEMXY2YV80S2E4bnU3RGxCU1NUY2R3QlFodjhfYWJYZXlpdFM1YWtxNFdTQ1p2eEZxRlI5Ymc?oc=5",
-      "source": "Tehran Times",
-      "published_at": "2026-12-16T11:37:19+00:00"
-    },
-    {
-      "title": "RANKED: The World’s Largest Oil Importers – Visual Capitalist - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTlp0ZnpnbmFEMTg3QXJlamFfZjhaejIxeG11eU9oY2VEaGJkLVVIN1FBN29UT0RsR2picDE2WkY1bjJyak9BUGpiLXJKeXREY1pOUjB2N2dFLWpHY3ZPTWhMR25HejJpbHprM241TWEzUnpxS0NfNFB0Z183OVVncUltd25TUW16a1RoQlp6UnRFZw?oc=5",
+      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
       "source": "EnergyNow.com",
-      "published_at": "2026-12-15T23:02:17+00:00"
+      "published_at": "2026-12-15T23:49:49+00:00"
     },
     {
-      "title": "U.S. is not inviting IMF, World Bank heads to G20 - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YUC1QV2tJbkVOTm1vSWNHeFowNUFuSkpXck1nUTlHTExiZ0NlazBIOHNmLVNWZ3BXLWYwaEJCcEdEQTNodmtsR3J0ZEJnSHBYNnZlMW9zdzJZZmdRNVE?oc=5",
-      "source": "朝日新聞",
-      "published_at": "2026-12-16T06:19:04+00:00"
+      "title": "School assembly news headlines today- December 17: Top national, sports and world news curated for you - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNXl3RDlSd2JKMVFPRmM5dTdEVG04RUE2NEwyYjFyMjIwbDg2N042aklpTzJfX19PcllMR2wwVmFFQ0dEWkRrTVVTX1JQQlVsSWhMQ2ZOakFTV01qY0J4Y3Azbm92ZlMtUnFwOVU5Y1ZVVkdmYTdFdEplVUoxUkotNi1keU5vU0FKUmNWNHVCR3Jyajl3elppd0wtWXZiZW5uaGVTUmhETk0xZVlCSUd3VmQyb2RUTEhMbnJMNEc4MHJCRUNFenpIbjIxaHVhNTRHUnBkSHA5eVhTQV9YNzZ0Zzdvb2tTU0U?oc=5",
+      "source": "India Today",
+      "published_at": "2026-12-16T11:06:43+00:00"
     },
     {
-      "title": "World Darts Championship 2027: Schedule, fixtures, results and order of play from Alexandra Palace as Luke Littler defends title - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWFlRZ3dXQjZRRm42RWtNcGVqZ185eFdydkRxYWU5dHpZT18wbkN2c3ZkVGRpbHRUZVZQUWtGTmZYd0ZEQzBZZy1ZQjNmSm9qNFhVUjdZMVpjSGhxdjVTbTd0ZlljZmlpMlphWEpUaGtUNkJWMmhDcTFDV3ZmUGNGLXdHdzQ0RnpCeFMwc1ZWLTdOc2JMaHhtNWlfN1VOaFN6Z3BqeHVaYWVtNXhPSEtsOTFHMXl6Q0pHVzJ6TDZPcFBvTVNPNHVtV0w0YVVfUGxNT0ZFZ0hvTTFWcV9LcnhuUmZLTVRaRS12QmU3dXIxZXN2VFZPUFc3b1BwSC1rNmZ0?oc=5",
-      "source": "Sky Sports",
-      "published_at": "2026-12-16T12:57:51+00:00"
+      "title": "See the world in vertical: Top photos by AP photojournalists - The Killeen Daily Herald",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbnZIb2dRakNOMXM5bjk0T0xGTVNhR2tkNUhlaFBMOE4tLW9uYmpianc3eUp4a09fUWJ1MkhkV2d6dTBkXy1Bb1d3UVNzcElLRjlKSHZfZFJCa0ZUMzBoQTR5R2lwSmlWcUNPX3VmY2ZEcE5zMFVhOWdOdzB3U2xuaWVQSGh1NnZlM0l5MVYtU01pay1ubFUwU3czdVhKOWQ1OHF6anN1c0JNX2JLZHlGUU5XUl80QnNXN1g3WDFUOEc0V0E0TlpURmJlMUtudVowOXpnVmhwSnk?oc=5",
+      "source": "The Killeen Daily Herald",
+      "published_at": "2026-12-16T01:27:31+00:00"
+    },
+    {
+      "title": "Claire Dix’s ‘Into Thin Air’ & ‘The Last Days Of Rabbit Hayes’ Set For 2027 Dublin International Film Festival - Deadline",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVm8xSkpHUVRrV2J1b0pHMTItbXpPNEFsSm8xYXlaeGFLaE02dGc2ejdBemtCMjdLS1BhT293dnFkdVA5WWRhSER5clU1aHNnVzQ2Zk53NnJJU2h3dGZWNlNScEZ2UFFta2gweHRMX3B5TllQS0x4WFNlbjFqYlJWQkxlank1S09EYkJNMzBJcTAzODdWSmc?oc=5",
+      "source": "Deadline",
+      "published_at": "2026-12-16T16:26:00+00:00"
     },
     {
       "title": "Ali Meat Slaughterhouse Owner Arrested On 14 Charges In Florida Animal Cruelty Case - World Animal News",
@@ -207,10 +183,34 @@
       "published_at": "2026-12-15T23:44:40+00:00"
     },
     {
-      "title": "Women's World Cup draw set to take place in Rio as attention turns to growth of the sport - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV3Jxajhoc200X1Z6bklDUTJLMHhodDhhSUUtYjdJeVNYR0MxckJwNmV1S2I4U0ZYRFMxazZZUFdBNUxERERvSmNONVJRd2VxX3Jvd3BuV1FzeXhjNm9NRjUxNFZBZHRCVVZ2T1ZNc2tfZWxtU3lvNFAzbDJTakVwY2otOHpYNlotT2VIZ0VEeVl4aU1FWm9v0gGcAUFVX3lxTE16R1FYbWgyOEdhR1BQNThxeFFmRkFlZEJrOU1WTUlOaW1iZHFpWXBoOXRUd0Y5V0h5VUpOdlFPTzc4RnBiNzZWbDU2NzNORWs4MzZhNm5IN3hPTWhvb1lvQ1c3d0hrUTFCSnhWbTVNZDBQZXZIdGROcGRPZEh1dENoY2FzdEFxMGVCbDczem1BeS1jTC0xLWI4YW1IeA?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published_at": "2026-12-15T15:02:51+00:00"
+      "title": "Gian van Veen: World Darts Championship at Alexandra Palace changed my life last year - 'there's plenty more in tank' - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRld4U0l6QkIxdndoSzJNT1AzcThIWTlzZXA2WV9OUHhxOXlNZzZWU0VkMGctMjFla1d3NFVwWEhnMmxtQm1pMGhSS3BpRVM1UzF5NmlIVHo5bVlybjlnd2owZDJCbUduR2czUGlfTThvVDh6TS01ZEF4M1JxWk4yZXNueHV1T0lKVV80amVpYzJBT0IzeGZOZThhYnFxZ2c2TkgxWjQyU2JNcEFxbkMwTjVNWG1ES24zREJhZmlIaHdfdWpfdFd3SXBKOUpwMDY4X1l6ZWFjRXBoYWdrQkVaNVJuMXZyMlpVQ2JTRUdn?oc=5",
+      "source": "Sky Sports",
+      "published_at": "2026-12-16T06:52:48+00:00"
+    },
+    {
+      "title": "See the world in vertical: Top photos by AP photojournalists - WV News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeGc5ZHBaTmtTRWUxbjYtU3ptaTkwN256em5rbmczeFRXVzFBa0w2NUNSSkZLdHk0RXA2Z3Y3Sk9kNkRYZU5kcTlheUp3N2QtX2g3WllMZmtFeWgtNWFpTG1KOEFiYXhlTnBkeXJOcWhleS1NcWs2M05xTDRtblB5N3RMSjR1OUtQdG80RGhpbjVRdDJzZnB4UGFYQTM5UnM3dVBLYXZhb1ExRnQyR1BwcFdsSzN4OHY5R2RFQW5QajVmTTJVRGliRTRxN3VhVGFTbkF0QjZmZkY5NWxX?oc=5",
+      "source": "WV News",
+      "published_at": "2026-12-16T01:27:31+00:00"
+    },
+    {
+      "title": "Pennsylvania woman, 116, named world’s oldest living person - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTERLSW9xcmtUY3ZoQjhOX25SWjlNQkdSTWRuTnNyY2plR3BSX2JKSnQxYlhTemJmd3hSV3N4WlVZa25xVEZsSkEtLWJma0F4ODdzZ3NxT1YyLURBR1NMaF9VSGNFS2w4X0RQdWUzWXh2TUFxcmZrWXBrQWk2dktPMUR4ZGh0NzF1Y2dSc0lFM0JCdDhaQ2NZZjM3WEhZcXd2?oc=5",
+      "source": "The Washington Post",
+      "published_at": "2026-12-16T16:46:59+00:00"
+    },
+    {
+      "title": "Iran announces operations to break US naval blockade — Jerusalem Post - UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYy0wRHV1cjhMOG9YZ3BXdThuNHFmc3p6ZUhzcGduT1lMSnZVdXVsM3J2WVNkRG5HbWJJSEJGWnpZWTlTdElBUlp2eVRWN2RVUDczQmdXeVNwMW5YenplUVBsTndHeGw2WXFsWk90NmxaOEJ6NEh3TFZnUk5MR250TzlRalY1aVdVZTdXVEhCUVEtWkZrd252dVZSS3dqdGl0bVhlZjZVZmN1MW8?oc=5",
+      "source": "UA.NEWS",
+      "published_at": "2026-12-16T09:00:20+00:00"
+    },
+    {
+      "title": "See the world in vertical: Top photos by AP photojournalists - WINK News - Southwest Florida",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWUJaOUo0LXVmRVRJUDJzN2FGOWhOMC1qejB0THJpNDFIYVF1SmktckFaTWxrb2V6eWxVSVE3UHREZVJOTGE2RFF6eWF1Y25CbzByelBCUzFMdk5ua0ttY3pFU0o3bmFma1hJYmc2bFRJT2xwNXRzOFp5aTdsb2pYbHlIU3N5MEZFSGU4dFFPekpmcmVkQ3R3RkxrUTczdzgtMnMwM1o2LTRqQ0VZUXY4V1REcWFIbGQyV2ZsLU5SLW5ITjZYVnNoNHJVR01neUlEUFlxRVF1d21yZWU2RGhabE1NRGxoaXE0?oc=5",
+      "source": "WINK News - Southwest Florida",
+      "published_at": "2026-12-16T01:27:31+00:00"
     }
   ]
 }
