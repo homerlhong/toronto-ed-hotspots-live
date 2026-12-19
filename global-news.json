@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:21:12.124618+00:00",
+  "updated_at": "2026-12-19T15:58:56.060350+00:00",
   "source": "Google News RSS",
   "articles": [
     {
@@ -15,16 +15,16 @@
       "published_at": "2026-12-19T08:30:00+00:00"
     },
     {
-      "title": "Latest news bulletin | December 19th, 2026 – Morning - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbnJNYnVHYmFFdEV5SlkyZDN2dGNmamNPczA3LUY0QW1rSHJ3ZnBwN2NILUF4WUdxQTFSc3lHekdiTnk2N1JvM1lkRnVHTjRtdFpheF81bU5mNWRwRVR0X3RHSVJrTFZXeHBTOGljRE1mbWVDU01KZUdaMHRpZXRzQnZ1aEx6MDJ3cV9JZnlRWkVrdEszRWc?oc=5",
-      "source": "Yahoo",
-      "published_at": "2026-12-19T06:00:00+00:00"
+      "title": "Weekly Recap: NIPSEA & Valspar Top This Week’s Stories - Coatings World",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTTdpX2VwclR0bFc2R25zR1p2OVgzcEtrblB4bC11cWlIWmdJWDJKTHVHZVJBdVhuWWlQdF9UX1JFYWEtNFpwU0FaVDk4dVdqejhvaU9lZ05Za29KRm1Dd0pIWmZHaGg5M3Q3anNzY1d0YjYtWnNLb0ltQWkyMUowOWcyLU9NRlpmdWVfeWQ2aG1nTjhIRU1ZVjdVOA?oc=5",
+      "source": "Coatings World",
+      "published_at": "2026-12-19T13:08:08+00:00"
     },
     {
-      "title": "Could Netflix US World Cup deal change sports rights landscape? - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tdTdvckIySVdKNUJxM1gyWE9pRzBYTDF0XzdPcWtCdHo1WHd6S1pGbGxiNk43RWYyM202VDVwQ3ZzTnhoQ1A1UFNDWVh1YXpOY0dzRjNSYzFxWlA1dVJsSHZwTXh0RE5i?oc=5",
-      "source": "BBC",
-      "published_at": "2026-12-18T18:24:59+00:00"
+      "title": "Latest news bulletin | December 19th, 2026 – Midday - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNFQwd1daUl9YUGlsLTlhRXp0dnNtWEdwTW00M1hEcW9OZFpWUlNfNDkxbEJEbzNMVmcyVGd3VzN5QmNYR3NZczlreFFmTkhSSWhGSmc4ejNLUFR4eGNLQWdNN2w5dWhXeDdFeVBvVkJ6eDFJSFZBLTl3OFJvRFhaeG5LQzM3bkUxeGd5a0ItYWRuV3UtVGc?oc=5",
+      "source": "Yahoo",
+      "published_at": "2026-12-19T11:00:15+00:00"
     },
     {
       "title": "Westland man breaks record for world's largest rubber band ball - The Detroit News",
@@ -33,22 +33,40 @@
       "published_at": "2026-12-19T05:02:00+00:00"
     },
     {
-      "title": "OpenAI’s Latest Model Sees the World Around You, Screams - Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTV9MLXpCUzBpd05NczBQYTA4X1ZIRW8tT2FaY0JTVkZIUTZ0N2F0RzNfNThBT1VXWk1Ub3F5QWg4TUNMUklqVlFJU3dfZUJuT3MwVUFSYTNGODBXcWREQ2xBcTl4X1FkcFQtOGhtUG5MWEpqMndlOWhxazhSRFVaNHRiV0h0eDBSLXY1emNn?oc=5",
-      "source": "Gizmodo",
-      "published_at": "2026-12-18T22:10:54+00:00"
+      "title": "Could Netflix US World Cup deal change sports rights landscape? - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tdTdvckIySVdKNUJxM1gyWE9pRzBYTDF0XzdPcWtCdHo1WHd6S1pGbGxiNk43RWYyM202VDVwQ3ZzTnhoQ1A1UFNDWVh1YXpOY0dzRjNSYzFxWlA1dVJsSHZwTXh0RE5i?oc=5",
+      "source": "BBC",
+      "published_at": "2026-12-18T18:24:59+00:00"
+    },
+    {
+      "title": "'World's most luxurious plane': Trump unveils Qatari-donated 747 Air Force One - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3E2dEh1TWxoTDlOR1d5NnEyaHJXblpOZFhfRDdncFBBVGEtbTAtbXZld0VLdDJSYmZ3bnRPZVZtV215MEQ2dDhfZXBZV1lRSGRmcGZ0dHlPZnFWYnkwYVBWMmpFeklvZ2hmX1RjQnRHMDhSNjlqTy1PX0haTDEyMDZzRXZFeEpVY21FOGh5cXVmSmFkTkVvZjRSa9IBoAFBVV95cUxNckZKRUFXbE5EWktFV21FQ1VuWmJ0OFRUWmFHSDRaQnMxUl9uNDV1bkw5Ni1RajJ0RFdKWUdQTzhtWWhqSG10MEF1YTZ2UDZlWU1OZXNXV01IWW1Ea3YxeGNHdWlYZVpNUVFoVUh1ZS0yZV90WVF6T0tXbHZWcTFkMllxZERCQVgxN19tNGJQeWhRb09ld3U1X19tS2RKOGdK?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-19T11:10:49+00:00"
+    },
+    {
+      "title": "2026 film festivals and markets calendar: latest dates - Screen Daily",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZkE0MTRabzdEUTJEbGxOQWd3dVVIS25BVlhYRlg5U2hXbGRQSk9ibi1iaUNLemwzMC1VRFhiRUN4VWZCajRMLXJlZU9sdkt4VG9PUXM0RUJBTnQweUszU0pGbzZxUlMwTDBIUXJkQjVPLW1kTjd6NHcwQUZLOWJ5dEZrMzdMMUx4SjFvQTZLVWRlb2xLVFEtbWtXWUk1UWtKeFNXYQ?oc=5",
+      "source": "Screen Daily",
+      "published_at": "2026-12-19T10:48:22+00:00"
+    },
+    {
+      "title": "Will US and International Sanctions on Iran be Lifted? - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRlJzOTF2ZThSem9JTmk3QmtuZWh2UjZGNEttS2FMZjRPSE53bXIyWDVhdWlXV3pXR3hxQ3FSWC02QktDTTBlblgyaTFzblJnMlJaZ0JoRHhDVk1CRm1jRzEwZjU1SlA2aXZQVzVfald5SUJnMnJ5REllOU1XZ3BrU2c5Zkplb2R2MEdpcA?oc=5",
+      "source": "EnergyNow.com",
+      "published_at": "2026-12-18T22:41:50+00:00"
+    },
+    {
+      "title": "American Airlines Is Only U.S. Carrier To Rank Among World’s Top 10 Airlines In 2026 - VVNG",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdFFFeFEyZURyMk1mYVBSVWxQYnloTEh4NHVwU3E0dm9UV1ZGQlBTZzdoZmpPN2V3Z29XZUZRWVd1bWt0WVFzV1g4TGFRRmJveUZRdHBqNVpJaXRJWV9za1BBalR3ckw4QXdTbVgyU2JpbjZVRVhaclpUb3VWeHpDWk5RRHdnRFJiREEtWkRVZER4MTFGREYzb2N2NlZJYnFIRU9GZnBMYw?oc=5",
+      "source": "VVNG",
+      "published_at": "2026-12-19T01:14:07+00:00"
     },
     {
       "title": "What were the strangest world records in 2026? - NewsNation",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMmxpY20zR0lKUjd0LXBzSG1HR2IyejR6dmxpX2VYMDBNNFBreG5YSjJEc1R6MVZTOWU3V0QyMFJ6RlVZVkhobWdVOGZGLXZub2NxeXA4NU4zY0NTdnpmeWF3aWpKWnNhSHNNekFnYlNrUzIxSnBnZTN4NFlfQ3c5X9IBhgFBVV95cUxOcU55VTdpWTdnZ2preFlKbFF0bkxFUEU3VTg2QzFRUWM4d3JsT21odFFsRDB4bEF0b0dvSWtyRFY0VXo3WWxvVk16WnlaVDVvUkdrNFJmMTI4RFczMUhENWdFb1ZuSS1zR2VmREJtV2l1aHhQOU1BUzBPbUxoRlJraHZrNjd3QQ?oc=5",
       "source": "NewsNation",
       "published_at": "2026-12-18T20:06:37+00:00"
-    },
-    {
-      "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
-      "source": "NDTV",
-      "published_at": "2026-12-18T22:30:00+00:00"
     },
     {
       "title": "Ranked: The World’s Most Indebted Countries Today – Visual Capitalist - EnergyNow.com",
@@ -63,40 +81,34 @@
       "published_at": "2026-12-18T22:57:21+00:00"
     },
     {
+      "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
+      "source": "NDTV",
+      "published_at": "2026-12-18T20:05:00+00:00"
+    },
+    {
+      "title": "World Darts Championship 2027: Schedule, fixtures, results and order of play from Alexandra Palace as Luke Littler defends title - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWFlRZ3dXQjZRRm42RWtNcGVqZ185eFdydkRxYWU5dHpZT18wbkN2c3ZkVGRpbHRUZVZQUWtGTmZYd0ZEQzBZZy1ZQjNmSm9qNFhVUjdZMVpjSGhxdjVTbTd0ZlljZmlpMlphWEpUaGtUNkJWMmhDcTFDV3ZmUGNGLXdHdzQ0RnpCeFMwc1ZWLTdOc2JMaHhtNWlfN1VOaFN6Z3BqeHVaYWVtNXhPSEtsOTFHMXl6Q0pHVzJ6TDZPcFBvTVNPNHVtV0w0YVVfUGxNT0ZFZ0hvTTFWcV9LcnhuUmZLTVRaRS12QmU3dXIxZXN2VFZPUFc3b1BwSC1rNmZ0?oc=5",
+      "source": "Sky Sports",
+      "published_at": "2026-12-19T10:57:33+00:00"
+    },
+    {
       "title": "Explainer: Japan's latest earthquake advisory - NHKニュース",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94RERacE05R2tYSzZqNjdSV0w4emt0U0ZZZGxwTnNnOFJXX19RN2VyR3dpeUtSVzg0MDdaVXdvUHh4QlBjVXM2WWNoekFMLXlScl9wdmtSXzRydDZVQmJBREd0aw?oc=5",
       "source": "NHKニュース",
       "published_at": "2026-12-18T20:21:50+00:00"
     },
     {
-      "title": "Carboline Launches New Single-Leg Novolac Epoxy Lining - Coatings World",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGhHUTJpUnk3OUcwNFJHQVM0TEpqOTJHRUtMRXh3TEh3aGtmRjZzbUNFWTN0akVvS2t0U0pCSnFLd3B4b0JOSTZ1RjU1XzFDcUNpbjA2clphS2xLZW5sZURDc3FHNE1RS080UHFZSVRyZ1hCaWtkR2xQQ2JmWTdtNnlYVUFwOWs1anM3UU5LYXY1ZjJkbzVIYVUwRG9XNlBa?oc=5",
-      "source": "Coatings World",
-      "published_at": "2026-12-18T14:07:00+00:00"
+      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
+      "source": "EnergyNow.com",
+      "published_at": "2026-12-18T22:19:50+00:00"
     },
     {
       "title": "Ranked: The World’s Largest Oil Stockpiles – Visual Capitalist - EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUGxzS19ndlFwcWF2RnFsTWhQMXh4aktCSEdDdXllam4wOFVRUHk2QXh1N3BDT3JzNWd3U0V2S2RCM0JWcndiVE1WTE5oUHVkVlk5QlNKQnUzQlJpQTlJblBnMHlfenc0a2l1Z21BRDJNVFI3QXFfRHN3UkptY25jRlhONmdOUUlkc3JaSmI4QkgxenM?oc=5",
       "source": "EnergyNow.com",
       "published_at": "2026-12-18T22:21:23+00:00"
-    },
-    {
-      "title": "World Darts Championship 2027: Schedule, fixtures, results and order of play from Alexandra Palace as Luke Littler defends title - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWFlRZ3dXQjZRRm42RWtNcGVqZ185eFdydkRxYWU5dHpZT18wbkN2c3ZkVGRpbHRUZVZQUWtGTmZYd0ZEQzBZZy1ZQjNmSm9qNFhVUjdZMVpjSGhxdjVTbTd0ZlljZmlpMlphWEpUaGtUNkJWMmhDcTFDV3ZmUGNGLXdHdzQ0RnpCeFMwc1ZWLTdOc2JMaHhtNWlfN1VOaFN6Z3BqeHVaYWVtNXhPSEtsOTFHMXl6Q0pHVzJ6TDZPcFBvTVNPNHVtV0w0YVVfUGxNT0ZFZ0hvTTFWcV9LcnhuUmZLTVRaRS12QmU3dXIxZXN2VFZPUFc3b1BwSC1rNmZ0?oc=5",
-      "source": "Sky Sports",
-      "published_at": "2026-12-19T07:56:24+00:00"
-    },
-    {
-      "title": "American Airlines Is Only U.S. Carrier To Rank Among World’s Top 10 Airlines In 2026 - VVNG",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdFFFeFEyZURyMk1mYVBSVWxQYnloTEh4NHVwU3E0dm9UV1ZGQlBTZzdoZmpPN2V3Z29XZUZRWVd1bWt0WVFzV1g4TGFRRmJveUZRdHBqNVpJaXRJWV9za1BBalR3ckw4QXdTbVgyU2JpbjZVRVhaclpUb3VWeHpDWk5RRHdnRFJiREEtWkRVZER4MTFGREYzb2N2NlZJYnFIRU9GZnBMYw?oc=5",
-      "source": "VVNG",
-      "published_at": "2026-12-19T01:14:07+00:00"
-    },
-    {
-      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-      "source": "EnergyNow.com",
-      "published_at": "2026-12-18T22:03:02+00:00"
     },
     {
       "title": "WoW: Forever Hotfixes - December 18, 2026 — World of Warcraft — Blizzard News - Blizzard News",
@@ -111,40 +123,22 @@
       "published_at": "2026-12-19T03:22:16+00:00"
     },
     {
-      "title": "School assembly news headlines today- December 19: Top national, sports and world news curated for you - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZ09Gem9oTkhETV9FNGgtR0ZyWGdSUGdpTmhfNWtKWUoydVE1dl9NNHZkWVh2OGZVUGtIcmJwOG9yaUVvTXJ5RWhBWWM3VkZNbkNWellfcWRHVWkyU2xEZUpLZi11d0UzSU9qUkxuNmtXUUFHTTFtSUxES09jTnhuaUU5Q0RleTIwSTh5dFdrLTVXMjFXSkRPTldqSGFjSnpFTnlMQXBYYUtfUDNPakExNDI2NVI2akRxa2gzY3ZReHZoZmpGaWhTVTF6NVpsbnJWb3lDZ0wta3J6aTEwQVk3MFZiSFZPRXc?oc=5",
-      "source": "India Today",
-      "published_at": "2026-12-18T14:12:42+00:00"
+      "title": "Hoteles Estelar and Marriott International Announce Landmark Agreement - Breaking Travel News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGRJaVgyQVNIemlUeUtFVUduNjdRbmpVeXFsMnpCaC0tcjBFME9lMkxWVUxQQzc2LVVPeVZzSWJWUEZ6X1dMMEdmZ21ya3BER0RQd0NJZmp5bEVJeDlpa1RMMGxHOGY4UVhad0Zqd2F1Y2VIU0VZamlNVE9rUnIwTDBNcnF0cmVreVlKNktkQnRwT1NpNWxQaWpLdnhvYU1WMTBQT0R2SHdrY2dzMzhCUEJrbjF0MV9KSU9F?oc=5",
+      "source": "Breaking Travel News",
+      "published_at": "2026-12-19T08:32:56+00:00"
     },
     {
       "title": "NDTV 24x7 Live TV US Edition : Watch USA Live News & Headlines – NDTV.com - NDTV",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MRHBKTFdqbFdJRjhyUmYwdk04VjhoaHluaktzUG0tN3M1c0lkYjRSMUZNUHdVb1ZENmFPZlV3Rjg0bTA4Q19MdjdCam9TNXl1UEh3TGNHc1NESXc?oc=5",
       "source": "NDTV",
-      "published_at": "2026-12-18T15:37:45+00:00"
+      "published_at": "2026-12-18T19:53:00+00:00"
     },
     {
-      "title": "World Darts Championship: Brendan Dolan loses sudden-death thriller to Ryuta Arihara - BreakingNews.ie",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUVNHYS1wSXVMMUhOUG5CSWVqdmhjb0c2c1JETVJfRkFmR0FDY0hnZzZpMmFab1ZpN3dTeFJtM3FfVWdFS1BBRGgyUUg1QzhIc1VrQ3lLN1pPei1RT25EczgtclJaX0hQUXlIaTR4bnA2dzJ6RjJVV2RFWFlLN252VHNMZkFPRzdQTXV2MGRQb1dHajdCb2lISUNrNW4yQ3QtR19HcnhEQVBaQnBTam05M2FmNUxYYU1SUG9FdU4wYXpoZjBNLXZTdmR4S3pnQQ?oc=5",
-      "source": "BreakingNews.ie",
-      "published_at": "2026-12-18T17:46:05+00:00"
-    },
-    {
-      "title": "School assembly news headlines for December 19, 2026: Top National, International, Sports and Business news - Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbmdLTy1rU0VSOFZzeU9xNEZaeHZEaGN6M2E3aVJpdlZORHJfQWhzdnRZR0E0Rl9MS043VlBwRllxUVdBY3dxTWtBQnJ6UlFDdWpOZlJtMno0UnZQaEIyU2EzZlU4NjNoLWpZT3YxWVJ5OXZrc0hZc0ZXOHZjcjdieFRXQ3A2TjlIWWE3VW16djZMNzJRbHo4N0tNVm1QUlRnYTdzejZxblY2R293Zm1DUTRvMWhhNDhucXJkTGswUldGdTE1akI1Zk5pdkJpd2tpRjNGdVRoekhicmVhTi14emU3VTlDMVQ0Sk5NS2YxUU9wYTVjUmZFZdIB_gFBVV95cUxQTXduRU9DcmRVVU41MGpoNTJOc2laZHNVWG9ycW1Dei1DcHhjUnVvMFZWbUlqUER4NUFjd3B3UTBTLWR2QXFiUkszTlZxWWJYUXZYM2hZVnU4dEhfd2pJM3lTdVhvTGZncEFuMEwtTmE1ZFQwMmE2aEIxQmYtbm90SjBtVnBKdi05TFM5M25Pc21hNlJwMGxadm41aXpsQ01PTGlpUmlHRW1aRUVzcDlqMjBWR1dwMGV6VnBLd1hSSUFxeXZvcE52R1JqWGFfOTRrU0EyMG5wVGZSbmhFTUw5dHcyLVdHS1RmcHZ1ZkdtR3J5WVRFU0EwQkszTElldw?oc=5",
-      "source": "Education Times",
-      "published_at": "2026-12-18T12:08:00+00:00"
-    },
-    {
-      "title": "World Darts Championship: Gerwyn Price stunned by Raymond Smith in first round as Stephen Bunting defeats Motomu Sakai - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU2xka1pZVUJpcDNobXdnbnh4ZHNYLXd4d0d1dlpFcER4TVNiaERORTQ1VzFZSkdWdnlaUW1Da2MtXzRrTGVmS215aXpNaU5HWWsyR1dlWTkzdFBGQm1vZXVLWkk1XzNmYWQ4YUhwdnpwUnpNaWdmcjg0aWR2MUN6QXFNa2xtOFlLc1NrZ3FWTVBzeUhaX3ZicVRaNzN1TXg4Mk5UZDVOQnRqQjlkNC1mNUhoUHZtY3d3SXJ5bHMzaHo4QVZLdXhRaHFXdE1TUENiN2R1Z3plQkFqVGdzR0tiWGxoVG96MGd0ekV6eFBhU1NxNUJSdWc?oc=5",
-      "source": "Sky Sports",
-      "published_at": "2026-12-18T18:06:55+00:00"
-    },
-    {
-      "title": "Johannesburg welcomes international cricket fans for SA-England Test - SABC News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkFsVUU0Zkg5N2pCUlZtNGFuOTB4Ui1XODBwcnhqUmdUb202Q0hQNUlZSkY5Y1ZKNnBObjZ2V2tuY1VKdy0zX1JlSFZuLUxRTzc4OEEzazV2YktwYzJfUVhRdVVVYlhKdGtKbTBFb2FwdzRsWkoxZkpyalJKS2lWQi1ZeE12NGxrTHp1c1B1UXoybDhQeTduU0hYY2Vyb2JYd2M0MkF3?oc=5",
-      "source": "SABC News",
-      "published_at": "2026-12-18T15:25:52+00:00"
+      "title": "Weekly Recap: Flint Group & FESPA Top This Week’s Stories - Ink World Magazine -",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVktySlBtX2tkQnd1WUsycVRTRGctQWVES2dvRDRHeERicGx2blZOY2hQOHZ4SmlFQkJxbGxubl9IOFhLbG5ibXNweEhUT3BVYWRmLWJfcnAzVWdQSXVmSi16TlNjd01VbGZzN280ZWVjamQ5LWttS1ZobmNOcXRTR191OVdxMnZ1LVhhdS1CU2FkOWpleXNDc0tiY0dFU0tNZFVN?oc=5",
+      "source": "Ink World Magazine -",
+      "published_at": "2026-12-19T13:01:44+00:00"
     },
     {
       "title": "Lazio thrashed Frosinone 6:2 before Serie A winter break — Channel NewsAsia - UA.NEWS",
@@ -153,10 +147,16 @@
       "published_at": "2026-12-18T20:33:32+00:00"
     },
     {
-      "title": "Top Google insider quits and stuns tech world with terrifying 'time we have left' warning - Raw Story",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLUpMdi1Qd2l1ZWY2aTNoa01TVlhNWE9jdWFxcW9TUklpc2g1VEtBLUFmM0F5eEVYV0ZKMHYwV05hc2t6cnpnd0ZjdUtacTlSUFZGS2JkWWJhczVKQnB1M2xDMThoQzZQc2JlNkUwRUdOdzJSQXo2aEJQX3JoTnVITmg4dW91WDk1MkRqR1l2VnlILXcwQkk5bmNjd1IxcF9jQnV6eHY1UULSAbsBQVVfeXFMTWEyUzJNUTIzYW5vbG4wVTdKRzR1RUs3LWg5ZWhmckFnRlRicjZCY2xnNkJBSXpFaUdxbFE3Tjd4MHRPVVI0Z1ZfUXlkUVRKenlZNG5hb0VYWlMydWs4WDlwdTQwUDEzbWllZUs3NUFsUG8wTUhRVnJIbHdfNkdobWNrbmJzMEFsRmNHLTJOX2tBMWR6SDBaNDFWTjJwT2p4bUdWNGpieTI1RXUzNVkzMWU5dzVNZUw3MHpFUQ?oc=5",
-      "source": "Raw Story",
-      "published_at": "2026-12-18T22:41:00+00:00"
+      "title": "VIDEO: 2026 year in review - SABC News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40eWw2QWZ0Nm9xZEs5UTBjZlM4VEN0Uzh4cmtXYjJQYjlLN0hvRkNTeWZHYVVKbmZHUnkyZ2NCSnFUOENNaGZtMm9wQXpZMENrdkNSb09EZ2gwa2xJSUw3bnBUVTZIcGl3ckhFQQ?oc=5",
+      "source": "SABC News",
+      "published_at": "2026-12-18T17:10:13+00:00"
+    },
+    {
+      "title": "World Darts Championship: Brendan Dolan loses sudden-death thriller to Ryuta Arihara - BreakingNews.ie",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUVNHYS1wSXVMMUhOUG5CSWVqdmhjb0c2c1JETVJfRkFmR0FDY0hnZzZpMmFab1ZpN3dTeFJtM3FfVWdFS1BBRGgyUUg1QzhIc1VrQ3lLN1pPei1RT25EczgtclJaX0hQUXlIaTR4bnA2dzJ6RjJVV2RFWFlLN252VHNMZkFPRzdQTXV2MGRQb1dHajdCb2lISUNrNW4yQ3QtR19HcnhEQVBaQnBTam05M2FmNUxYYU1SUG9FdU4wYXpoZjBNLXZTdmR4S3pnQQ?oc=5",
+      "source": "BreakingNews.ie",
+      "published_at": "2026-12-18T17:46:05+00:00"
     }
   ]
 }
