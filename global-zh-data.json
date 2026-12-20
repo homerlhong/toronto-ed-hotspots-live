@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:45:44.292767+00:00",
+  "updated_at": "2026-12-20T16:05:27.334317+00:00",
   "status": {
     "quakes": "OK",
     "events": "OK",
@@ -16,60 +16,66 @@
   "news": {
     "politics": [
       {
-        "title": "川普真的會把台灣賣掉嗎？作家六點解析、拆解國際政治現實利益 - 三立新聞",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tVWh0MFlOUFp3dkRLRWJ0bm9aVHdpcDB1R1FVSXB4NW9qbXdZU3hJcjJtamVWZjBaWTMybFRuaDhkUDNXdG4wUNIBTEFVX3lxTE1HRnU0Qi1wM0poVXdRaV9rYzhRYlpQVGwtZnB4R1RlekhKNzhjbDdvOVhta1dCb0lGTFdsc1F6X2JiOHRubXFENDJSN0w?oc=5",
-        "source": "三立新聞",
+        "title": "日經亞洲：台灣國際處境受限外交仍熱絡非美國家紛表態合作| 政治 | 要聞 - UDN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2elVvVTRXSWdxM1BtZk9GTTRmcnl4QU1nbEEzREw1NTZoM2hhLWpzeVFYRjZ3Q0dpcHZ5ZDZNUTE1WklqdEhJOFBsRVhyNTlh?oc=5",
+        "source": "UDN",
+        "published_at": "2026-12-20T13:02:58+00:00"
+      },
+      {
+        "title": "川普真的會把台灣賣掉嗎？作家六點解析、拆解國際政治現實利益| 政治 - 三立新聞網SETN.com",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tVWh0MFlOUFp3dkRLRWJ0bm9aVHdpcDB1R1FVSXB4NW9qbXdZU3hJcjJtamVWZjBaWTMybFRuaDhkUDNXdG4wUA?oc=5",
+        "source": "三立新聞網SETN.com",
         "published_at": "2026-12-20T08:05:00+00:00"
       },
       {
-        "title": "賴清德與川普通話為何沒成 日經稱日方勸阻 外交部：並非事實 - 蕃新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91emJKT0U4cVdJMklJdC1YQ2d0NWs0eGlNZDdKZzhsZm5ucXVFbDluY2hFMU1mTVBvSVUwTG9UaDNKem1CclN4WjlHa3BXc096RkE?oc=5",
-        "source": "蕃新聞",
-        "published_at": "2026-12-20T05:39:55+00:00"
+        "title": "〈社論〉川習四會，台灣難擺脫大國政治制約 - 中華新聞雲／中華日報",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZNlV3MEtSNFlCOG55TXJCczVCeF85Z1daZ2gwSXVVMVhNbEJsVy14d1FIU0l6dnA3S0JrUll2R1VReGwyRGpqcWpyNTViRmlrS2c?oc=5",
+        "source": "中華新聞雲／中華日報",
+        "published_at": "2026-12-20T13:05:45+00:00"
       },
       {
-        "title": "12/20國際晚報｜赴日注意！東京恐降雪5公分河口湖封路、唐吉訶德母公司遭駭約75萬筆個資外洩、輝達「只租不賣」估占營收不到20% | 國際中心 | 新聞 - 風傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aZnpBamNEb2h1R3A3MnlheEh5V0xtQmo5SFhjdElUVlVCdVRoZEhLS2phVjN6ZldWOUJmNzZmZWpWVEJYMVQ4cUtCVklSdw?oc=5",
+        "title": "蔣萬安唯才是用.跨黨派地域！市府團隊公佈 - 元丰傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxV2lSOFZCbkQyNFIyb3pxZnZURGtCeEpZWkZ0TmNRWnYzSnhIcjhQdnRaSENFUmM2OVZ1U1IzX19tNmdld3JoZTlQRU1tUnFWQ2sxdjNMX1V3azBNRzROUGl1QmFXeUpO?oc=5",
+        "source": "元丰傳媒",
+        "published_at": "2026-12-20T15:11:27+00:00"
+      },
+      {
+        "title": "川習四會之後，台灣還在原地踏步？2027年台灣國家戰略不能再被虛耗… - 報新聞 Mega News",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OdEtCRGpEdWNVV0RPM0xOby1uRHJwZXh0cjVJenB0M2dKTHllYVdQT1F3OXdURUwzOEtzMGVWODFidlZ5U2ZES3FrVjV5UmNlYjNXYkVWRER6R1VORGZZM05GNG9TZE9TZnc?oc=5",
+        "source": "報新聞 Mega News",
+        "published_at": "2026-12-20T10:40:45+00:00"
+      },
+      {
+        "title": "2027解放軍建軍百年會攻台？旅美教授揭10大預言 點名台灣「2大觀察指標」 | 蔣季容 | 新聞 - 風傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sQVRrME1kN2Y2YkFhR0NWOG93U2pDX1B4eFZ4cUVlRGJFV21Kc052SWp3NnF6Qjg3WUJ2RjFibjdUamt2S1lpRXJCNTFYZw?oc=5",
         "source": "風傳媒",
-        "published_at": "2026-12-20T10:00:00+00:00"
+        "published_at": "2026-12-20T14:06:00+00:00"
       },
       {
         "title": "美中局勢與台灣政局演變系列(一) 當美中尋求戰略再平衡之際，台灣政黨間的兩岸路線何去何從？ - 品傳媒",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fNVgwUG8tRVZWS09wMWwzTFBmTnh0YjVEOHN2T3RYLURIRHZwZWVhandnVkp0eVNyaFd5YmVlZ2V0TTdDNWdIVE5lYk1WbWs?oc=5",
         "source": "品傳媒",
-        "published_at": "2026-12-20T09:39:33+00:00"
-      },
-      {
-        "title": "記者編輯部| 【黃征輝專欄】回頭看「一國兩制」 - 梅花新聞網",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCcGVuT1BYamFzM29iWTFNNGFTZV9vaW5tbktZWGtvRk5aaV9JTnBucUNwblFoQVYxWlRDNWsyZG80clhFakRCMXJkdU9jcWo0TUtlLUFiTFA?oc=5",
-        "source": "梅花新聞網",
-        "published_at": "2026-12-20T02:50:00+00:00"
-      },
-      {
-        "title": "蔣萬安第二波小內閣 陳國君任副市長、殷瑋出任副秘書長 - 中國評論新聞",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qcFJudDl0dHp5bTlLMHlCRTY3LU9hdG5WeHBLRi1ROURfVXRWRkNsOXJuTXNpQThzX0xGR3M3eTZCdDZzcDlxVVdhMWhJRlB3QjNSTGFxTnJXSVdSdlNCeHFn?oc=5",
-        "source": "中國評論新聞",
-        "published_at": "2026-12-20T10:22:02+00:00"
+        "published_at": "2026-12-20T10:08:38+00:00"
       },
       {
         "title": "川普稱兩年內將有巨變暗示政權可能垮台 古巴總統：侵略者將面臨人間煉獄 - Newtalk新聞",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wemJ3M1VSem05MkNHVmVyc3paelY0djNoSFduZFFzX3l4SEJiQXNMZlJBbWFBbm9rcFhWMXo4Y250SHFvUVF0ZWtrY0ExcFNTUDdYWDZoOWp6NTg?oc=5",
         "source": "Newtalk新聞",
         "published_at": "2026-12-20T07:57:17+00:00"
-      },
-      {
-        "title": "《紐約時報》揭塞爾維亞軍工廠爆炸案重大內幕！美國情報部門研判俄羅斯軍事情報機構涉案 - 放言Fount Media",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUc3laWnlfbUtlUTNzdGZUT3lzLUJIQXMxWFI2UmUySUYtQXBORjhKaXAwLVBlc1RyTXYtellNMHVEOUhjR2VHZmJmQTJoN1NmUUE?oc=5",
-        "source": "放言Fount Media",
-        "published_at": "2026-12-20T06:27:16+00:00"
       }
     ],
     "technology": [
       {
-        "title": "銀行資安警報連環響！ATM、金融卡也要升級　專家揭汰換關鍵 - ETtoday財經雲",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42RTl6cjhXY1lia2lTa09haHR1Z2dONEptcFlweXNFa2duNE5xbU5YMDU5T2pndEZUNDFmTzU1amNFb3hoMUFFcWJtTkl0eFVEX1HSAVBBVV95cUxNUktZMWd3V1Z4U3Z4NHZYMHlWTldWSjlnU0Q4UzE2dnNVVWI3MGF4QkdzWUd2Z0hQTGlHd0NNUFpRWWQyV2RxM3NYalVNVFJjZQ?oc=5",
-        "source": "ETtoday財經雲",
-        "published_at": "2026-12-20T07:00:00+00:00"
+        "title": "微軟爆核彈級資安漏洞！AI COVID來襲…最簡單的「拔插頭」為何成重要防線？ - UDN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aN2M3Q2ZBUFM2VFVXc29ia2hWZGZZRnQ3N2habnFvRjhXNEtJWk5iNDlQNE9zLTNPTFBLcS1kQ1Q0MEx3NkRhZW4ydDBBQU50?oc=5",
+        "source": "UDN",
+        "published_at": "2026-12-20T10:11:27+00:00"
+      },
+      {
+        "title": "AI 代理為何比人類更難管理？SailPoint：身分治理須掌握上下游權限 - 網路資訊雜誌",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zTnl4S2RTRk8xeVdLd2NXcDF5OWY2S08zRnpnZFNqWVlqeGxwREFqaDJZZlVXb2xmT0w2Xzgyd0JJZUc4b19HQ0ZNUm9FTVh0eTI1SmF4X3lvQmxpcktSVTYzTGxidmRqaWc?oc=5",
+        "source": "網路資訊雜誌",
+        "published_at": "2026-12-20T11:45:59+00:00"
       },
       {
         "title": "AI推升資安漏洞翻倍 企業防護支出恐成永久稅 - 商傳媒 - SUN MEDIA",
@@ -78,10 +84,10 @@
         "published_at": "2026-12-19T21:49:38+00:00"
       },
       {
-        "title": "恆逸>讓面試主動上門！網工、資安必備CCNA，報名即贈一萬二考前總複習 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JNWxIeEVyUjBjOE02aV9HOERxY2x1aEs2NU1yVDh2MG1LQVNMY05yWWdlSW1ZdWlYMllqalU1cTZqMkN1NVY4dmxmZw?oc=5",
-        "source": "iThome",
-        "published_at": "2026-12-19T16:14:26+00:00"
+        "title": "銀行資安警報連環響！ATM、金融卡也要升級　專家揭汰換關鍵 - ETtoday財經雲",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42RTl6cjhXY1lia2lTa09haHR1Z2dONEptcFlweXNFa2duNE5xbU5YMDU5T2pndEZUNDFmTzU1amNFb3hoMUFFcWJtTkl0eFVEX1HSAVBBVV95cUxNUktZMWd3V1Z4U3Z4NHZYMHlWTldWSjlnU0Q4UzE2dnNVVWI3MGF4QkdzWUd2Z0hQTGlHd0NNUFpRWWQyV2RxM3NYalVNVFJjZQ?oc=5",
+        "source": "ETtoday財經雲",
+        "published_at": "2026-12-20T07:00:00+00:00"
       },
       {
         "title": "QNAP 開出 CRA 資安事件通報平台：24 小時通報時鐘、三道入口，以及用戶會碰到的改變 - https://cyberq.tw/",
@@ -96,36 +102,42 @@
         "published_at": "2026-12-19T18:26:37+00:00"
       },
       {
-        "title": "新科技- Anthropic執行長坦言AI控制困局 1219 - 美洲台灣日報",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MOGlJQl9haHBEYnlNSmE0c2Nnekd3TVhhMzZETkF5RUVFQ1ZwUFlqOG9EdFBaTEx4T2ZRZjgxX0tvenFiRm1GQjctVEdfWjNKaG5TMnIxanBmSkg5NjdBQU9DRHMxclhTWlBYcGlZX3BoaUxJUFRN?oc=5",
-        "source": "美洲台灣日報",
-        "published_at": "2026-12-20T00:37:27+00:00"
-      },
-      {
-        "title": "AI程式代理重構墨國科技業 初階職缺成長率腰斬至3% - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPNm81X0lsVkRacWx3TzhaUGtNdVFwZGllWS1ZZFpCS3prTk56N3FrcjBCYnhCNzd4MzhoSVp3VEVyWk5OS1l1TE12d2VuOUNjczRyYnFJSHVXMUxTQUVfZnZ3TGFWMWt0ekV2aWZJbmpJS3o0Y0F3VGc0ODFDVEpfNUVoS1E0djkwTlJKWWRRdmhrcnNIcm5FUFhLbFlTQVROVWVPVzAweGhFbFF5c1JocDhqamNrUjJJZXFjN2lvM0JVMjRkVHBfUzJub2gtMUN5YjJ5U2NWY3liMWxPNWk5dTdyMlVCU1NubktnaVVEVXd0Q19yNzVBcExPTy1YZnpFQ1pZVHZjTFMwdGlnRmQwdTBiNDRqRDhNeXFwTV9OMzN4MHdSYU5qWmdmbXJNVHU0X1ZTUFFLbTVkdzNFSVNfb0dBTEpKMjFO?oc=5",
-        "source": "LIFE 生活網",
-        "published_at": "2026-12-19T18:11:29+00:00"
-      },
-      {
-        "title": "恆逸>財會、PM、行銷別再瞎試AI，花30秒配對最適合工具 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44R2JUUHgwTnV4MTdYT1RFYUZSY2t5TV9CNkZzYW9pSTdrM0RpazZNbFJmZ21IRkNmTDFid3Z0SDJTTGZ0emFGT3dkZw?oc=5",
+        "title": "恆逸>讓面試主動上門！網工、資安必備CCNA，報名即贈一萬二考前總複習 - iThome",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JNWxIeEVyUjBjOE02aV9HOERxY2x1aEs2NU1yVDh2MG1LQVNMY05yWWdlSW1ZdWlYMllqalU1cTZqMkN1NVY4dmxmZw?oc=5",
         "source": "iThome",
         "published_at": "2026-12-19T16:14:26+00:00"
+      },
+      {
+        "title": "AI 失控是騙局？中美博弈與 Anthropic 警告背後：誰在拿人類未來博弈？ - 電腦廣場",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRndBZzVsQXhDY2hmSHZ3UnpRTjU5YWVpenlBMnhxYXpkcmkzN3BHSFZDMG5QRHNTZjRMTVZnTlVzN3EwcUZYUXI5TFNOSDJFVlJGQnlTeVN5Uy1nZE1ZS1hqeUpFdTFsU3l4N2U2b0ZnWXRaQXhWb0xvTkpoMUNsMUNmTU5HSElXb1hONzdjWnRhYW9ZeDZyTVFiOWMzZFRCSkdya3FpZw?oc=5",
+        "source": "電腦廣場",
+        "published_at": "2026-12-20T12:59:51+00:00"
       }
     ],
     "finance": [
       {
-        "title": "股市震盪 買債券不一定安全 - 經濟日報",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90cUV5MWxrWGRVUVRQWk9GMzdCWC02VmI3ZldwOU1GVk56ZXYxajN0SEVpSEFlRGl0RDU0SVFxbkhNOU5Uc3dwT2xxQTR3cXdhMmplRUxFejJzN0NzdmYw0gFfQVVfeXFMT3RxRXkxbGtYZFVRVFBaT0YzN0JYLTZWYjdmV3A5TUZWTnpldjFqM3RIRWlIQWVEaXRENTRJUXFuSE05TlRzd3BPbHFBNHdxd2EyamVFTEV6MnM3Q3N2ZjA?oc=5",
+        "title": "費半指數轉強 野村投信：全球股市迎來F3時代 更快、更集中、更猛烈 - 經濟日報",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92eHpDUElfYkZTbTNlQWhEaDAyQXZ5ckJnOHlJeGxWT1BQTEFPRWNYVjB3YzBHemhpNElwUHpwZkU2MUlXYWtPTmxmRmdEX3YtTVYtNlNRZktfd9IBX0FVX3lxTE1PRTNRU2lsczR6NEFGS3pKTXpnNFd3SGRDdjJIVXRlOG5qWmczVVhuLWxoblIxMXVuYk9DdEluN0xMRlUxUU5NeG1nNFUxaG9QOHdYY0p3TzRSSi1fWU8w?oc=5",
         "source": "經濟日報",
-        "published_at": "2026-12-20T07:28:00+00:00"
+        "published_at": "2026-12-20T10:42:48+00:00"
       },
       {
-        "title": "股市震盪存股族縮手？11月ETF定期定額人數下滑 僅3家逆增貝萊德稱冠 - 鉅亨網",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MSlNWczN3RmhiUGIyd3RrMEo2c21aZHhlOUgtZ1Y0T3lWWlpJTlBCakJSbWl0SjNIM054eTUwdE5MckphTjV6cmFfNVZtZ0U?oc=5",
+        "title": "本週操盤筆記：聖誕行情還會來嗎？全球股市12月跌逾2% 美日通膨數據牽動央行決策 - 鉅亨網",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wWTlXeHF3M1hXbEx2T3Q0ZlFlWFNSelBacl9DOFRuemwxQTFCa1UwSmVqblo5bm5MZ0p3VWNkYzVUdlJ3a3EyZVJNTUlNSWs?oc=5",
         "source": "鉅亨網",
-        "published_at": "2026-12-20T02:27:04+00:00"
+        "published_at": "2026-12-20T13:30:05+00:00"
+      },
+      {
+        "title": "解決美國債務危機的關鍵一招｜RiskReversal Media - BigGo 財經",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Vbnkwc0hsbTBRNThER1N1QzVYSWlOZ0JSOVlwUnZsQk1jbElMUllJYjJ1eHVmT1NTbEpua2QwNnZfb05SZ1ZDRWVXRDlZaV9ZTDk0T2RscmVDcXlqX240MHF5MA?oc=5",
+        "source": "BigGo 財經",
+        "published_at": "2026-12-20T15:00:03+00:00"
+      },
+      {
+        "title": "全球行情回顧與本週重點 | 財經Ｍ平方短評 - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QR3VfeDE4TTNQbi16Tld3WG1VbFp3Y3hjZlppMFJpUG5JQnFzQXNsNWtIaFl2TFV2MU5NQzdJSmRTaDlaRjVvby1KUDY2Ri1Ib2ZFaEd3?oc=5",
+        "source": "LINE TODAY",
+        "published_at": "2026-12-20T15:42:23+00:00"
       },
       {
         "title": "2027投資展望：告別低利幻想 跳脫美股與西方公債舒適圈 - 自由財經",
@@ -140,28 +152,16 @@
         "published_at": "2026-12-20T04:04:57+00:00"
       },
       {
+        "title": "股市震盪存股族縮手？11月ETF定期定額人數下滑 僅3家逆增貝萊德稱冠 - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpZW4yT3Z1OXcyaG9GUWRJVGt3TkwyNjZwOEZob1lGSEtjVFpXTmV2Ym1QU0o1dzNDQUVFOE9qai1sWWZZUDhVNGZIUDVoT1BhVlhiSlJYc3h3eDRWRFdic2NqVTk?oc=5",
+        "source": "TradingView",
+        "published_at": "2026-12-20T02:27:04+00:00"
+      },
+      {
         "title": "華爾街近40年信仰要變天？阮慕驊示警「聯準會賣權」恐失靈 - FTNN 新聞網",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Fd2ZQaEhmdDBheEdsV2Z4S0Ezd3p3YWlDbmg5QmFqbzM0QnRUN05TX3FVLW1KUEFGMFZGNC1kM09lUDBJMUJhRjdBWQ?oc=5",
         "source": "FTNN 新聞網",
         "published_at": "2026-12-20T02:00:00+00:00"
-      },
-      {
-        "title": "股市迎F3時代！費半2日飆15% 專家：籌碼未沉澱不宜認定築底反彈 | 股匯投資 | 財經 - NOWnews今日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XT1U0YW9NZnFzVDFqc2REQmktclNnc3l5Y0E1SnpsNUs0Skh2TjZVbGdWbE9CSFBKN3NJc1ZoLVN0Y2Z3VjJtSk1tUUY?oc=5",
-        "source": "NOWnews今日新聞",
-        "published_at": "2026-12-20T03:16:23+00:00"
-      },
-      {
-        "title": "金融時報分析文章：AI熱潮退燒 2026股市給投資人4大教訓 - 世界新聞網",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZjctamRQaTJQMXJKTG9nZG1yd0RVZ2R0UVlORXdOVVZaOThZSzBaWkhWenpHd2ZNMFdRQXJHemtMLV9iV2JIX0VEQ1Voc0xrdTBzdmhSQlFwVzdZcmFTMUUteC1XRW96NzRaRE4xRDIwcWxzQ3Qxc3k2QkZzRG5jRnpR0gFnQVVfeXFMTjVPcC1ZVzRmZTRSQnUwcjd1ZjVFSXZ1a202STUycGJLTURLZjhYVDNxUGpybl9pbVpFNGxtajFSQjJsODNwbDB6UTFaTGJBRzZOMTJiQ3NvRVdWLUZnSXplTG5mNmQ0Zw?oc=5",
-        "source": "世界新聞網",
-        "published_at": "2026-12-19T17:31:09+00:00"
-      },
-      {
-        "title": "央行升息還沒完？外資押注「明年再升2次」 最快3月出手 - TVBS新聞",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FODJ4a2NKU3pjR3U4ZGlpV1BCNGhBRlpXNUZhZ2ZKdGNhM3BFS1BTRzNHem1nNFdweW11SmgzUjBlVS1NWUlDRm9TX25sRUE?oc=5",
-        "source": "TVBS新聞",
-        "published_at": "2026-12-20T08:54:00+00:00"
       }
     ],
     "stormnews": [],
@@ -171,11 +171,81 @@
     "count": 49,
     "points": [
       {
+        "lat": 19.2000007629395,
+        "lon": -155.504165649414,
+        "mag": 2.6,
+        "kind": "quake",
+        "title": "2 km W of Pāhala, Hawaii"
+      },
+      {
+        "lat": 19.1713333129883,
+        "lon": -155.497497558594,
+        "mag": 2.51,
+        "kind": "quake",
+        "title": "4 km SSW of Pāhala, Hawaii"
+      },
+      {
+        "lat": 36.6985015869141,
+        "lon": -121.362831115723,
+        "mag": 2.9,
+        "kind": "quake",
+        "title": "11 km SSW of Tres Pinos, CA"
+      },
+      {
+        "lat": 61.886,
+        "lon": -150.929,
+        "mag": 2.7,
+        "kind": "quake",
+        "title": "27 km ESE of Skwentna, Alaska"
+      },
+      {
+        "lat": 61.76,
+        "lon": -150.089,
+        "mag": 2.5,
+        "kind": "quake",
+        "title": "3 km WNW of Willow, Alaska"
+      },
+      {
+        "lat": -17.6194,
+        "lon": -172.5998,
+        "mag": 5.2,
+        "kind": "quake",
+        "title": "185 km NE of Neiafu, Tonga"
+      },
+      {
+        "lat": 59.267,
+        "lon": -145.389,
+        "mag": 3.2,
+        "kind": "quake",
+        "title": "143 km S of Cordova, Alaska"
+      },
+      {
+        "lat": 60.03,
+        "lon": -153.53,
+        "mag": 2.6,
+        "kind": "quake",
+        "title": "42 km NE of Pedro Bay, Alaska"
+      },
+      {
+        "lat": -5.2479,
+        "lon": 146.3345,
+        "mag": 4.7,
+        "kind": "quake",
+        "title": "60 km E of Madang, Papua New Guinea"
+      },
+      {
         "lat": 19.2378333333333,
         "lon": -65.6188333333333,
         "mag": 3.32,
         "kind": "quake",
         "title": "92 km NNE of Suárez, Puerto Rico"
+      },
+      {
+        "lat": 32.3151,
+        "lon": -104.6394,
+        "mag": 2.7,
+        "kind": "quake",
+        "title": "29 km WNW of Whites City, New Mexico"
       },
       {
         "lat": 61.365,
@@ -442,76 +512,6 @@
         "mag": 3.82,
         "kind": "quake",
         "title": "7 km SSE of Parkfield, CA"
-      },
-      {
-        "lat": 59.78,
-        "lon": -153.165,
-        "mag": 2.5,
-        "kind": "quake",
-        "title": "52 km E of Pedro Bay, Alaska"
-      },
-      {
-        "lat": 31.6598,
-        "lon": -104.4024,
-        "mag": 2.7,
-        "kind": "quake",
-        "title": "57 km S of Whites City, New Mexico"
-      },
-      {
-        "lat": -18.1089,
-        "lon": -177.9005,
-        "mag": 4.9,
-        "kind": "quake",
-        "title": "294 km E of Levuka, Fiji"
-      },
-      {
-        "lat": -5.5269,
-        "lon": 147.0957,
-        "mag": 4.3,
-        "kind": "quake",
-        "title": "132 km N of Lae, Papua New Guinea"
-      },
-      {
-        "lat": -32.2451,
-        "lon": -71.8391,
-        "mag": 4.2,
-        "kind": "quake",
-        "title": "61 km WNW of La Ligua, Chile"
-      },
-      {
-        "lat": 36.46,
-        "lon": 70.8944,
-        "mag": 4.5,
-        "kind": "quake",
-        "title": "45 km S of Jurm, Afghanistan"
-      },
-      {
-        "lat": 59.844,
-        "lon": -138.665,
-        "mag": 2.6,
-        "kind": "quake",
-        "title": "68 km ENE of Yakutat, Alaska"
-      },
-      {
-        "lat": 60.82,
-        "lon": -149.825,
-        "mag": 2.5,
-        "kind": "quake",
-        "title": "14 km SW of Hope, Alaska"
-      },
-      {
-        "lat": 19.7163,
-        "lon": -155.8372,
-        "mag": 2.5,
-        "kind": "quake",
-        "title": "15 km E of Kalaoa, Hawaii"
-      },
-      {
-        "lat": 33.59633,
-        "lon": -118.36133,
-        "mag": 2.57,
-        "kind": "quake",
-        "title": "17 km S of Rancho Palos Verdes, CA"
       }
     ]
   },
@@ -1429,39 +1429,39 @@
     "cities": [
       {
         "name": "臺北",
-        "temp": 13.3,
-        "cloud": 99,
-        "wind": 5.1
+        "temp": 12.1,
+        "cloud": 57,
+        "wind": 6.4
       },
       {
         "name": "東京",
-        "temp": 0.9,
-        "cloud": 100,
-        "wind": 6.6
+        "temp": 1.2,
+        "cloud": 83,
+        "wind": 6.8
       },
       {
         "name": "紐約",
-        "temp": -1.8,
-        "cloud": 0,
-        "wind": 11.0
+        "temp": 1.8,
+        "cloud": 46,
+        "wind": 15.8
       },
       {
         "name": "多倫多",
-        "temp": 2.2,
-        "cloud": 100,
-        "wind": 15.2
-      },
-      {
-        "name": "倫敦",
-        "temp": 7.2,
-        "cloud": 100,
+        "temp": 5.3,
+        "cloud": 0,
         "wind": 18.4
       },
       {
+        "name": "倫敦",
+        "temp": 8.0,
+        "cloud": 96,
+        "wind": 16.2
+      },
+      {
         "name": "雪梨",
-        "temp": 20.2,
+        "temp": 16.7,
         "cloud": 0,
-        "wind": 12.6
+        "wind": 4.6
       }
     ]
   },
