@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:04:12.412403+00:00",
+  "updated_at": "2026-12-23T16:32:56.126321+00:00",
   "status": {
     "quakes": "OK",
     "events": "OK",
@@ -16,10 +16,40 @@
   "news": {
     "politics": [
       {
-        "title": "鄭麗文批背離民意 民進黨反駁：台灣沒有廢除死刑 - 中國評論新聞",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43WXMtWUUxVFNRblVYUXlGZE1SU2J6bC1GQTQxYWhZNVR3VG5WT0c2THVmaDN0SVU5VjlHdGJReFZ3bnZ1aEdSVW4tWlBmbWtrdnc3YWdxVGphMEFfQllDWjhn?oc=5",
+        "title": "德語媒體：政治清洗癱瘓了中國經濟| 德國之聲 - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85M0U3OTdtV2lCQWxUOXlhTVZTeFJrRnFCWkpvV0pzaVBYUXJiX2d0MXIyN2JTdi1nMl91d1JfS1dwdkQ1UG9DRmYtTVlZWHd6VzdCYVVOTzNLNFJsTEFSQ0xmMG16STNkQ3ZjcmV3Y1c4Q2xTYXRDRGFCTk9EMTQ?oc=5",
+        "source": "LINE TODAY",
+        "published_at": "2026-12-23T14:18:36+00:00"
+      },
+      {
+        "title": "12/23國際晚報｜立陶宛談台灣代表處更名延至1月、美眾院331比0過AI晶片管制法案、克林伊斯威特96 歲辭世 - 風傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJRXJfM1JBX2hNWnRMaWgzRktlc0VpV3M2NGtSaWNnem1GWWFYNFF4bU15TkowYUtHbTY2clJleFpuZ19VT1puUVJBRGgtQQ?oc=5",
+        "source": "風傳媒",
+        "published_at": "2026-12-23T12:35:00+00:00"
+      },
+      {
+        "title": "觀察站／北京3名老牌智囊 論國際新局 - 世界新聞網",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yT0FGLTdoQ2VKUjZrWHdxRlBaQjUtY2kxQ3NlZHNsYURMZzdVWGtPN1I3N2NEZi1HVUZ2ZEFCdk82Yks4SWE4S3F0MkdUZ2ZPeUhEUVNOWnVOdTBnTVBwMnJoZDBILUHSAWdBVV95cUxOMk9BRi03aENlSlI2a1h3cUZQWkI1LWNpMUNzZWRzbGFETGc3VVhrTzdSNzdjRGYtR1VGdmRBQnZPNmJLOElhOEtxdDJHVGdmT3lIRFFTTlp1TnUwZ01QcDJyaGQwSC1B?oc=5",
+        "source": "世界新聞網",
+        "published_at": "2026-12-23T06:13:00+00:00"
+      },
+      {
+        "title": "重慶前市長鬍衡華落馬 遭開除黨籍公職 - RFI",
+        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZl9uTUhsUWdGZElLMncxbEEwa2otUUZaMW5xRTZJci1iYkZua1lQZGdNcWNuN3pQWksta1ZyZTlmLXhEaWlHRlBXY1RFU28zUUxZdjdZQnluRHc1RjRRNXBhZ1ljWm9VMzZVeHNCemYtWEJmc2xVVWdZZHNYYUhsd3VWT1N0OGhPMHBRRHJZSGpvR3JOYXoyYTlPa3V2YzdUT2Q1TEl4V25JalpkYldzUjdiaTdJd1FyY21iVTVpbktJSmRnYTBuZjlfcHVydnJGc3hhbzd0SnhpZGdzTWhUOThxeXFld3RGN3RkVE0zOFliM2ZWakRyMWU1UG41eENzQjJhWFJNWWROcnRYdGg3Ukk0S2UxaURBbVhVbkZSamdGSk5sMlN5VHBaZWU?oc=5",
+        "source": "RFI",
+        "published_at": "2026-12-23T13:47:13+00:00"
+      },
+      {
+        "title": "習近平對全國老幹部工作作出重要指示 - 中國評論新聞",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1weDZpcllTcjMwZU5vRHhjUEJreHBObjNBQUhXNl9FQ0otR1lEbU1GY3k1ZWQ2NDZuNVoyNFliM1h0SF9rZjVjcE9uSVRjZFVJODBWSFBmanU4cmdPWC1kbVBB?oc=5",
         "source": "中國評論新聞",
-        "published_at": "2026-12-23T08:28:58+00:00"
+        "published_at": "2026-12-23T11:56:23+00:00"
+      },
+      {
+        "title": "何啟聖/一場長達26年的反核政治實驗 台灣付出了多少代價？ - 中天新聞網",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NQ0lDOFQ4cmVwY01xcFFpOGFOQXdhUHhVaWtaSE56UjRrQTBHU0RSWHVRN0lZdnN0OEpUZTBuVzNUWVI0MkRHTkxaT3B1bGkwUllv?oc=5",
+        "source": "中天新聞網",
+        "published_at": "2026-12-23T07:32:32+00:00"
       },
       {
         "title": "台灣製造=中國製造？ - 台灣好新聞",
@@ -32,68 +62,44 @@
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GUW9HMm1iTktwTDA3Q2hjWjhRT0tTSU5KUHREMDhMaHgta1NoeTZyY2FlMnM0a0I4OWRoOXZEODB5M0xKNTRTZ2NSQ0VxN2M?oc=5",
         "source": "TVBS新聞",
         "published_at": "2026-12-23T07:59:00+00:00"
-      },
-      {
-        "title": "盲眼龍婆2027年預言曝光！再點名台海危機 - 鏡週刊Mirror Media",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84WGpUdkpueGVXZGdlWjJJRHZEdmMzTk5JbXVqTUpGSFZpdGcxVWZ2ZlNIb0ppLUtOVXEwUDZ4RDNQM1hCbHN5bjRkOXZMbGhzOWFmel9YU1d4Ykpl?oc=5",
-        "source": "鏡週刊Mirror Media",
-        "published_at": "2026-12-23T07:24:00+00:00"
-      },
-      {
-        "title": "鄭麗文批與民意背道而馳 民進黨：可請教盧秀燕為何連署死刑犯減刑 - Newtalk新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1seVllLS12ajFuZjNnSW56YXFFVndhZnlySlJrRmI2UVE5b2hkYl9fUkVvR09XUGg1eVNmcGFEZno0QXNYaE01OTdNY0FNcW96SkxTekVOMm5iWTQ?oc=5",
-        "source": "Newtalk新聞",
-        "published_at": "2026-12-23T08:30:21+00:00"
-      },
-      {
-        "title": "觀察站／陸3老牌智囊 論國際新局 - UDN",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XeVZUd2prVEpkVTRsWld4Zjk5QW9OUU1lZTVNZzdONHMzM3J1YmFWdGVZRGZIZlhIQWNQWXBWdFp5NnFXMWVVeTZhTkRqeUF60gFWQVVfeXFMUDlQTGN6ZlN0Zzk3dTBVakYwNzRORnY0M3ViM0J3ZGE0alNadkNlNFFaNE1zMS1tSFJ0OGZWaVFpcjhWVGt2LW1vMkNWUmRzelFkQVpjNUE?oc=5",
-        "source": "UDN",
-        "published_at": "2026-12-22T16:00:00+00:00"
-      },
-      {
-        "title": "盲眼龍婆預言2027不平靜！普丁恐下台、金價暴跌　台灣再遭點名 | 國際 | CTWANT - CTWANT",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Da0xpN1AzVXhZaEdSNmViQkJwZU5DN3dkVFpLUTBEbkNkOFl4ZWdpQl83d1ZjS0owelg5QjBqdEJkWTNDaWNfLW02YWJOcjDSAVRBVV95cUxQRXQ4dDloVEdEdGhPZkM5Uk5fTnQwRDlaX05ad09TWUdiR2hDeGZPMldCVmJYN2J6Y1NrUzZWOXp2Wnd3dDk4RUVleVhFdkE2U084ekk?oc=5",
-        "source": "CTWANT",
-        "published_at": "2026-12-23T08:24:36+00:00"
-      },
-      {
-        "title": "何啟聖/一場長達26年的反核政治實驗 台灣付出了多少代價？ - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNb3IzMkFWenB6Y2hNRmRQOVk2d3VLNDE0Q3VVZzRVUWN2ZDNlaDQ2Ty1SREJEUTNtMFBWVTRrd0lwb24zRENmYWVkWk1HNEt0NkN3UFcwXzI0LUhNSTNEODFXMldwb2NnV01qeFdJN0xUN1RLWWp4YXIwTEZaOFVJQm9zM0hSVjhtWVNrLUd2eUNMdTlVNERual9ZYS1rUDFnbVJUTkw4RjdFZkJGV3BseUQtSEU2TTRPLXMtV1hYWEFhNkptcmN2N3YxZDFCdGhDRWFUNFZlcFE2MUNuUUszSGZ3TTJ4Vk5zTGJhM21UQzNVUjNoUkozU0ZNVVV0VUlFdkl5M2k2VWtzdWpGUHl3Ym5TcFBMUExKN3hZSXRfR1ZuUVNFQkg2LVhMUmFBNFBtNEhxT2lsZC1kc2F6NmNGdEhoVk1qN0JFZmJxV2V2OFRSYmJrWktiLU1hdXNwc0tOQXpZaERUVjNaUW8?oc=5",
-        "source": "LIFE 生活網",
-        "published_at": "2026-12-23T07:32:32+00:00"
       }
     ],
     "technology": [
       {
-        "title": "英國國防部預告採購AI對抗式測試工具，強化軍事AI安全驗證 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KRll6WDlhX0J4eFV5OUxsZjlQeGNVc0x1anNwSVo1UUpNUmpUSFdVTGM1bTJPei1lUVJPLUw5bFpqcU54X010c1VBbjdUZw?oc=5",
+        "title": "因應AI網攻威脅，韓國政府將針對半導體等國家核心技術產業展開資安檢查，主要合作廠商也納入範圍 - iThome",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wRk5waVpmb0hSUFQ5bmRRNVNBTnU1N01fVTVtb2hyNXFNakpCY2JqNDBTM3ctd1daSFJSZzdZaWNhNGg2Y2ZxdUpzcGx2Zw?oc=5",
         "source": "iThome",
-        "published_at": "2026-12-23T07:38:12+00:00"
+        "published_at": "2026-12-23T05:58:45+00:00"
       },
       {
         "title": "TEL 從財務角度 爭取董事會資安投資 - CIO Taiwan",
         "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8yaVhjYmQ0V09qQl9Xbjd1aTdrTHgzZVNKNzNSR2FMY1pId056aC05ZWRHaEVrWWZwRC1yX1RvMVZqTEZP?oc=5",
         "source": "CIO Taiwan",
-        "published_at": "2026-12-23T05:03:56+00:00"
+        "published_at": "2026-12-23T05:22:14+00:00"
       },
       {
-        "title": "因應AI網攻威脅，韓國政府將針對半導體等國家核心技術產業展開資安檢查，主要合作廠商也納入範圍 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wRk5waVpmb0hSUFQ5bmRRNVNBTnU1N01fVTVtb2hyNXFNakpCY2JqNDBTM3ctd1daSFJSZzdZaWNhNGg2Y2ZxdUpzcGx2Zw?oc=5",
+        "title": "Allstate在網路攻擊噩夢開始前一週裁減數百個科技職位 - Business Insider Taiwan",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFNXdvcndqY3RIRXAzdEJ4ak5rb3ZDVElUUXBUem1Geks0UTZ2YktaUE8wU01kbVJsRkY2NDZvZGxrWHFTTHRiYkRHQnpzQ2VZbjZDNVp2VQ?oc=5",
+        "source": "Business Insider Taiwan",
+        "published_at": "2026-12-23T11:00:01+00:00"
+      },
+      {
+        "title": "2027 台灣北、中、南雲服務商比較，5 家企業混合雲推薦 - vocus.cc",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PSHhkeDA5RU9tZjJIMFJ5aE5DRE9xbGp3Y3pmcExNeEtYSGMxeU9TTnlkb2lWTWZzcmp5eUNxRUxmYnBQWGxEcWxLUV9xZEIzM1lzNnRWbzRnUUVqb2fSAWNBVV95cUxOVWFRLXJrd1p6aDlvbW9HbjVZVW9zVkJUal91Q0ZhS3JSVVdmSW96Q3BfM2hUd0FOUHM1MUxERGRTSXh5WFVVU29tc3RISU5YNzhEY2FISlFmamh3ZnZ1RHlkNGc?oc=5",
+        "source": "vocus.cc",
+        "published_at": "2026-12-23T07:55:57+00:00"
+      },
+      {
+        "title": "AI與監控需求推升硬體門檻 印度IT設備市場2027迎關鍵轉折 - 品傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxZ1N5NGlTQXNLS2I2SXI0UFJfdFNIY3dndGVrWWlHX0F0OHNtVmk3UXdpQlBvZV9LM1B1SDA4UkdKaGJEb3Y0VE5ab0FSZTg?oc=5",
+        "source": "品傳媒",
+        "published_at": "2026-12-23T12:36:41+00:00"
+      },
+      {
+        "title": "英國國防部預告採購AI對抗式測試工具，強化軍事AI安全驗證 - iThome",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KRll6WDlhX0J4eFV5OUxsZjlQeGNVc0x1anNwSVo1UUpNUmpUSFdVTGM1bTJPei1lUVJPLUw5bFpqcU54X010c1VBbjdUZw?oc=5",
         "source": "iThome",
-        "published_at": "2026-12-23T05:55:15+00:00"
-      },
-      {
-        "title": "Ivanti雲端整合憑證遭AI駭客竊取 緊急全面停運服務 - 商傳媒 - SUN MEDIA",
-        "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQTVBETDJtQjI4NWRrMEFfVHhuYTB3QzVjSGRndkdWU0hzS2MwM2FhcU5zNy03N0Y1LWpUWHBSQ0FqV2o2Q0RVaHBUb2lTSFZ5YkxvSGtTU01jb1puTEpXYVdFejQ4SFVTM2xXcWpSOHFuMUVxYUY0NkloVmJtNWtTc2gtQ1h6QldUUkplR2hXdVZXQzR0T0FJTElIeVd1M21Fa0VvOENhcnBvTW9EZUxQRWE1aXVuTVA1M1ExZFJKUnFORkZxS3VhMEhOZE54R0FlZzRZaTRxREVOMDZFdkhrcGp3RDZsWi1LakxOM2dZREJBeGRSSEFPU0tPNUxHU0NZRmphUU5oSnZCVFRST1BkZEs3WFJjZWx6T3RKNHJmZGVmQ3BJZ3JTZWJhaDJGZEtpZlJsVHpPbUgwZ1JXb1pjN0pUeWVNQXkyNUpNU0pHcWR5RmhYUmc?oc=5",
-        "source": "商傳媒 - SUN MEDIA",
-        "published_at": "2026-12-23T00:37:46+00:00"
-      },
-      {
-        "title": "【09:50 即時新聞】精誠(6214)股價走強，市場聚焦AI資安與中小企方案 - CMoney投資網誌",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMm1fSmVuMlg3eFV4TFBBUDZhTHRCdndSTWlmRkcyUHA2OUozNTktX0tTTTllNjZuclg0ZG5MNzdYOVBQcU9yTGdmMk5XeXpHN1JIZDd2QzY4b0tiZWZfYjNTbWRXSTZRNXg4ajRSN0o4MXVvWk9lR2dmTG5RbmZJR0I2eEdDVk8wU0pSRTBn?oc=5",
-        "source": "CMoney投資網誌",
-        "published_at": "2026-12-23T01:51:04+00:00"
+        "published_at": "2026-12-23T07:38:12+00:00"
       },
       {
         "title": "微軟執行長Nadella籲AI資安防禦改按運算成本計價，降低企業防護支出 - iThome",
@@ -102,19 +108,19 @@
         "published_at": "2026-12-23T03:24:54+00:00"
       },
       {
-        "title": "資安長權責失衡 企業亟待釐清治理分工 - CIO Taiwan",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1qVi1wMHRBekVfeXRERnc3bkkwZWNrQ2U1TnFJLThLbE5VLXJqNVNQV3ZxQ1JfLV8tVTNzSEZoNElZXzZu?oc=5",
-        "source": "CIO Taiwan",
-        "published_at": "2026-12-22T13:19:09+00:00"
-      },
-      {
-        "title": "AI 攻擊加劇企業資安挑戰！SkyCloud 騰雲運算分享 2027 網路防禦布局，推動 AI 智慧巡檢應用 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHWlRuOElYS3VEaF9tV2diTC1hUE9QMmc1RXpBb1RVQmVTTF8xelNXMEstSFFPbUhfQ2NNUHVhMjBTUUVwaFZFWGZsRQ?oc=5",
+        "title": "【資安日報】12月23日，W3C網站遭駭客入侵達32小時，帳號密碼雜湊值、內部郵件等資料外洩 - iThome",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fLVVONjJwZ0FVZ1BzbFpwTF83dk9qcjZudXk5VURnWTBtTzh5TXFjaTNuWHBmMWtfMkIzNXZLajFwX3dWeDFTM0E4dmFMZw?oc=5",
         "source": "iThome",
-        "published_at": "2026-12-22T16:18:43+00:00"
+        "published_at": "2026-12-23T10:23:49+00:00"
       }
     ],
     "finance": [
+      {
+        "title": "MoneyDJ新聞 2026-12-23 18:44:42 丁于珊 發佈 - MoneyDJ理財網",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTHdacTIzWGNKWVV1WEZuWjU1c2VvVEtDcW05ZGFqMWpCNnVKbllPNEZQT2FpZTV3V3BRSXgxb1FicDU4MExkV2hDNndoMzdkOUFRWENHX2lwUzhKN2picjZwUE4yR2tPNGpBbHRtaGhfLW0zY0J5MGM4QTNieUhUTFJSZ2J4VWc0LV9NalFORFhLVzQ?oc=5",
+        "source": "MoneyDJ理財網",
+        "published_at": "2026-12-23T10:45:02+00:00"
+      },
       {
         "title": "美股若崩盤恐重創加拿大經濟 經濟學家示警2027年將極具挑戰 - Yahoo股市",
         "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNZDZiNklyOTJzbWdfcUp4bGJ3QUdaRm9LejVGWTZxYmQwX2hnckJySUx1ZU9lZDRpQTZjRmFDaGhIZkwxb0RzZy1Ra2VuUzdUVGdQcVJJRUZFbnFjWFhpSk90MWJ6TnN5ZWktZUtqcW1sMm1fUW9aVFg1dlJNM0Z2cXJzLU9JSlFXSzEwajR6RURPSWZmM05oS0pLLUNGalAtbVZINUJsWWVuc3B6RUkzMWpsTll6TlRFaHQwYVpfX3E4ZUR6aGxCbjlrek9Eb2o0UnpGYV9TTjYtamNNMmNMOGNickJBUERmZEdzVmNuc3F6UE5pa2hoUzhYR05uOVVUekdmYTdGQ202VVdmeDRnMnFwVGNTZ183c1dWN0lPT3dOeUFURkE4S1MxTHhib05vZGNFU1QwN1JiUjdJcGprdkNJaExkRWNlS0N0WEE5eXNPT2pkOHdURjhmaGF5RVZVakdGRGluRHRKOTNvNzlUbV9OVTNDVE1uQ1hQU3UyRDV4OW5FN3V1OEpFYWpQdw?oc=5",
@@ -122,10 +128,16 @@
         "published_at": "2026-12-22T19:42:27+00:00"
       },
       {
-        "title": "美股盤後｜擔憂晶片出口管制前景、輝達信評遭調降，四大指數收黑1223｜豐雲學堂2026 年 12 月 - 永豐金證券",
-        "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPYjd1X0V6WlNpSVZCNk8zZXVMakNiWmpjdzJ4TlJ6VUtGRU1WcldPcGdHSzFTU3NOaTIxazRxT2JnVW92WGZkRXRPQ3ROQm9ZT24xZXFUOWtoS0swVEU5RUlmTmdzdjFYREVjQXE2bVlSMnNwSXBZVFNvRUxzZzA2anBxRml5bGY2c1ZvU0k4NE9aNkw2em9CbWdGaEptcnVrUEZYQzFWX0ZGbHVfTkN3UVl1eGk2YTVHaHo0NnJZcWNfd2FyN2tlR3ZXalJIeENxRlRWekJ1OTZ2UGhaaXdGZWNIZ1JSeHdlNEhuR0pwanp2Nk9ldXZxd0FDTHZ0bGl5azRDX2xEZ1dpd201N0N2WTAwdnY5UERkeXVaV0M1aGlGZWtPbXJ2bFV6UzU1dndPQW0wVEwzT3BzTUpuWm1neFJiT2N6VlRLT3pUTUNhUkpLWHlXVVdabzIyLVdXQXc1UGJIOVB5SG9ZSnJXcXpsdy1LUzFTeW9ZMjVIZWRDcFg5c3NGeGpaT2NZei1OZ3pySXZlb191bU9EZzNkRXl6ZkpLSHo5OVJaM3NYN2NEaVBId29NOG5iRGN0NHVMWWllcTE5VGVrV2lOcWhzZTNjLU1tQQ?oc=5",
-        "source": "永豐金證券",
-        "published_at": "2026-12-23T00:42:36+00:00"
+        "title": "美兩黨促金融業速轉PQC 英飛凌估出貨年飆逾50% - 台視全球資訊網",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2c3MjBocWdVRXNqcEdLZE96TXRGeWd1a0QwcFA3Q19BdTZsMUlrNGo2TmtfNUg0QmRpeUlRdkQweV9lT0FKT1dJN0sxY2FPM2g4ZzJHS1VfeXZSRGNwNU5paUpwdXpPX0NxaU9mTThFcjhHd2cwWk5KWFFXUXZrYnlZZVBZZEVTWlFxbjdIRzExZw?oc=5",
+        "source": "台視全球資訊網",
+        "published_at": "2026-12-23T07:46:51+00:00"
+      },
+      {
+        "title": "2026年七大財經預測：命中或槓龜的原因何在？ - UDN",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VS0RwYk5kMkx5THFtbVY1ZkdGNEc0em5JR2RWOWZTNTl3bHoyeG16Y2JOWVdXS0Y2ZzFtdFctbFZXVlIwTGdBR1N0dnlWRVFYRFJqb3NTNGdMWG1FenZWMTBtU1JoT3hxN3B6Q2xzZDlodjZmbUdWZ001VQ?oc=5",
+        "source": "UDN",
+        "published_at": "2026-12-23T10:09:52+00:00"
       },
       {
         "title": "全球資產規模破220兆美元 股市占比達52%居首 - 商傳媒 - SUN MEDIA",
@@ -134,49 +146,135 @@
         "published_at": "2026-12-23T03:46:04+00:00"
       },
       {
-        "title": "富蘭克林證券投顧：全球平衡型基金可作為2027年核心布局主力 - udn",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WbFlpOVBudmZPSTBDdXE5Y1NVVnhLcm1SQmk0Zlc5RWZJeUJiRjVYSmxzbVB4dGttbVhHb01fVFR6Vy1GOW1Kb0plLXhoM3JS0gFWQVVfeXFMT0haemZibU1LMXVBSGctYlpzRUFCSG9xTmJvOWg3WXdPLXRZMlcydGRXLTBZeUJIc2JjM2tVOGtMaFYxdUlENlRnd0lqUGt6TS02MGRza3c?oc=5",
-        "source": "udn",
-        "published_at": "2026-12-23T02:34:36+00:00"
-      },
-      {
         "title": "美國催金融業升級加密，誰先吃到資安大單？-Momentum 動能沈沈 - CMoney投資網誌",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbDBYVXRLcGtvWVJiTVVLU214aEpwaHlfWnJxcVBrem94WGZ2M0d1MEVHR0tWY3d1WmkwYlMtQW00ZW9JUWFsOTA0U3dyQzVKZUVIbDRQT2JTcW9NaUd6bHVmU1FYMVE0S2pOMm00bEg0TDNFem5BRkZCcFN6Y3l2eGdtUQ?oc=5",
         "source": "CMoney投資網誌",
         "published_at": "2026-12-23T08:54:57+00:00"
       },
       {
-        "title": "全球加息潮起 中國保持定力 - 中國評論新聞",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBucDFTemVSWkxFREJOUG55OWtIYXpOcmt5TDIwVzAzSlJubzVTZWJkX1c2WDhNQzQxbldFdUtNWlZFdUVmQ1hUWUNqUldMUEF2N2ZMUzFFQ0NmMXdZcU1BaVVn?oc=5",
-        "source": "中國評論新聞",
-        "published_at": "2026-12-23T06:34:18+00:00"
-      },
-      {
-        "title": "台股5萬點還有望！聯邦投信看好明年這時候挑戰新高 - 壹蘋新聞網",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbmtUNUJKdU5UcnVXWWE5NXZNNGtJejAyQjVIaDJTRkxzalVteW16TFV5WUVzaXFpeFVXbTNOZ3l4RE9KbUh1d3dCUmtHc2dNSzNwR3pVYWgybU9KaWVIb1dScXBnSHVlVkpxUndBUE04dGp3SE1xSkR2UDVpZFFwdWRn?oc=5",
-        "source": "壹蘋新聞網",
-        "published_at": "2026-12-23T07:10:00+00:00"
-      },
-      {
         "title": "英國金融時報》AI浪潮改寫新興市場投資版圖！兩兆美元資金追蹤指數 3檔晶片股撐起報酬 - 財訊",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2QXljZTh2Z0ZyTmNaMmJQXy1xd2lTeV8yc0FlRHZLN0ZFZ0EydTdkeE4yZzFvTTlsMU4wZk9vbWVabGhyWjhMX3A3UDZOQWlZQjhLYzVBczhVb29RNEl2REY4U2dxdTQyWTFvb3BYbDBMeEdQOFNINGlxdw?oc=5",
         "source": "財訊",
         "published_at": "2026-12-22T23:00:00+00:00"
+      },
+      {
+        "title": "全球加息潮起 中國保持定力 - 中國評論新聞",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBucDFTemVSWkxFREJOUG55OWtIYXpOcmt5TDIwVzAzSlJubzVTZWJkX1c2WDhNQzQxbldFdUtNWlZFdUVmQ1hUWUNqUldMUEF2N2ZMUzFFQ0NmMXdZcU1BaVVn?oc=5",
+        "source": "中國評論新聞",
+        "published_at": "2026-12-23T06:34:18+00:00"
       }
     ],
     "stormnews": [],
-    "space": [
-      {
-        "title": "NASA研建設月球永久基地 目標2032年前實現太空人長期駐留 - 堅料網",
-        "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQN0dUeXA2NE1la0c1VWhEanpnQW5kdS1rNVZmb2d5MHRKOHhVb1RaSjdEcHY0V0VPT1h4WVduVW1QWWk0c0ZDUjBFS3FnWGRBalZBeFNxWjRfdEZrc0lkcWVGb0xWZkh0TFhlaWRVSWlXZ2tCb19HVUlEcjZRZjRobl9TLUFWVFVQcDZIRW55eWtvYnlHWXBaQ2VpVGZkejU4UTBQMHlhQlBWdFZDdzJSbEdELVE1d0xlX2Z3YllBVjhxSnBkRkR5R0dDYUZ1UE9xLTlXZkpucUduM0ZENDVpbzQwVVR5YzRSMENENmJReG4wVVFZV3MwS1lCdmJqR2F4RkpRdm14N0dJSkVkY0V5TG9RNUlMd0Vya2VJcHJ4SG5zeC1lYUQ4clNVaFQ1anNDTkhGMTE4bkNlbUZjR3BUS2tBeDd1Y1Q1VVI0LXZITV80V0VKNEN1Q0xYWTlwbUdrTW9DZVp2QUhyVmRWS0xmdGZKTFBpNW15dkN6UUtyOGpHYUVSYWFz?oc=5",
-        "source": "堅料網",
-        "published_at": "2026-12-22T09:20:00+00:00"
-      }
-    ]
+    "space": []
   },
   "quakes": {
-    "count": 31,
+    "count": 35,
     "points": [
+      {
+        "lat": -27.9537,
+        "lon": -70.026,
+        "mag": 4.9,
+        "kind": "quake",
+        "title": "71 km SSE of Copiapó, Chile"
+      },
+      {
+        "lat": -31.2604,
+        "lon": 58.4561,
+        "mag": 5,
+        "kind": "quake",
+        "title": "Southwest Indian Ridge"
+      },
+      {
+        "lat": 63.029,
+        "lon": -150.549,
+        "mag": 2.9,
+        "kind": "quake",
+        "title": "60 km N of Petersville, Alaska"
+      },
+      {
+        "lat": 19.567,
+        "lon": -109.1358,
+        "mag": 4.3,
+        "kind": "quake",
+        "title": "Revilla Gigedo Islands region"
+      },
+      {
+        "lat": -26.1277,
+        "lon": 178.5877,
+        "mag": 4.5,
+        "kind": "quake",
+        "title": "south of the Fiji Islands"
+      },
+      {
+        "lat": 86.0119,
+        "lon": 29.3635,
+        "mag": 5,
+        "kind": "quake",
+        "title": "north of Svalbard"
+      },
+      {
+        "lat": 62.823,
+        "lon": -149.629,
+        "mag": 2.5,
+        "kind": "quake",
+        "title": "48 km NNE of Chase, Alaska"
+      },
+      {
+        "lat": 56.672,
+        "lon": -155.203,
+        "mag": 2.5,
+        "kind": "quake",
+        "title": "69 km WSW of Akhiok, Alaska"
+      },
+      {
+        "lat": 61.746,
+        "lon": -147.31,
+        "mag": 2.7,
+        "kind": "quake",
+        "title": "19 km ESE of Glacier View, Alaska"
+      },
+      {
+        "lat": 59.5424,
+        "lon": 143.6868,
+        "mag": 4.5,
+        "kind": "quake",
+        "title": "33 km NE of Okhotsk, Russia"
+      },
+      {
+        "lat": 60.788,
+        "lon": -150.637,
+        "mag": 2.7,
+        "kind": "quake",
+        "title": "15 km S of Point Possession, Alaska"
+      },
+      {
+        "lat": 19.200834274292,
+        "lon": -155.384994506836,
+        "mag": 2.47,
+        "kind": "quake",
+        "title": "9 km E of Pāhala, Hawaii"
+      },
+      {
+        "lat": 37.7970008850098,
+        "lon": -121.951667785645,
+        "mag": 3.34,
+        "kind": "quake",
+        "title": "3 km NE of San Ramon, CA"
+      },
+      {
+        "lat": -7.2727,
+        "lon": 129.0201,
+        "mag": 4.3,
+        "kind": "quake",
+        "title": "262 km ENE of Lospalos, Timor Leste"
+      },
+      {
+        "lat": -20.3034,
+        "lon": -68.7062,
+        "mag": 4.6,
+        "kind": "quake",
+        "title": "99 km E of La Tirana, Chile"
+      },
       {
         "lat": 37.7924995422363,
         "lon": -121.952667236328,
@@ -262,11 +360,11 @@
         "title": "62 km NW of Abra Pampa, Argentina"
       },
       {
-        "lat": 37.7931671142578,
-        "lon": -121.953330993652,
+        "lat": 37.789,
+        "lon": -121.960166666667,
         "mag": 3.74,
         "kind": "quake",
-        "title": "3 km NE of San Ramon, CA"
+        "title": "2 km ENE of San Ramon, CA"
       },
       {
         "lat": 61.627,
@@ -316,83 +414,6 @@
         "mag": 4.6,
         "kind": "quake",
         "title": "Carlsberg Ridge"
-      },
-      {
-        "lat": 37.0406,
-        "lon": -3.8537,
-        "mag": 4.8,
-        "kind": "quake",
-        "title": "2 km WNW of Agrón, Spain"
-      },
-      {
-        "lat": 54.807,
-        "lon": -157.387,
-        "mag": 3,
-        "kind": "quake",
-        "title": "165 km SE of Perryville, Alaska"
-      },
-      {
-        "lat": -6.5535,
-        "lon": 149.3026,
-        "mag": 4.5,
-        "kind": "quake",
-        "title": "46 km SW of Kandrian, Papua New Guinea"
-      },
-      {
-        "lat": 60.108,
-        "lon": -152.927,
-        "mag": 4.1,
-        "kind": "quake",
-        "title": "68 km WNW of Happy Valley, Alaska"
-      },
-      {
-        "lat": 40.6935005187988,
-        "lon": -124.558334350586,
-        "mag": 3.35,
-        "kind": "quake",
-        "title": "28 km WNW of Ferndale, CA"
-      },
-      {
-        "lat": -7.5189,
-        "lon": 120.9106,
-        "mag": 4.4,
-        "kind": "quake",
-        "title": "130 km NNE of Ruteng, Indonesia"
-      },
-      {
-        "lat": 55.5117,
-        "lon": 165.4691,
-        "mag": 4.5,
-        "kind": "quake",
-        "title": "203 km ESE of Ust’-Kamchatsk Staryy, Russia"
-      },
-      {
-        "lat": 55.512,
-        "lon": -159.387,
-        "mag": 3.7,
-        "kind": "quake",
-        "title": "43 km S of Ivanof Bay, Alaska"
-      },
-      {
-        "lat": 34.03483,
-        "lon": -117.59783,
-        "mag": 2.96,
-        "kind": "quake",
-        "title": "3 km SE of Ontario, CA"
-      },
-      {
-        "lat": -6.0516,
-        "lon": 104.4741,
-        "mag": 5,
-        "kind": "quake",
-        "title": "111 km SW of Bandar Lampung, Indonesia"
-      },
-      {
-        "lat": -44.2958,
-        "lon": 168.2416,
-        "mag": 3.9,
-        "kind": "quake",
-        "title": "83 km NNW of Arthurs Point, New Zealand"
       }
     ]
   },
@@ -400,8 +421,8 @@
     "count": 150,
     "points": [
       {
-        "lat": -11.6,
-        "lon": -148,
+        "lat": -12.5,
+        "lon": -148.6,
         "kind": "event",
         "title": "Tropical Cyclone 08P"
       },
@@ -1303,46 +1324,46 @@
   },
   "space_weather": null,
   "tornado": {
-    "count": 0,
+    "count": 2,
     "scope": "United States NWS active Tornado Warning"
   },
   "weather": {
     "cities": [
       {
         "name": "臺北",
-        "temp": 23.4,
-        "cloud": 31,
-        "wind": 7.7
+        "temp": 19.9,
+        "cloud": 41,
+        "wind": 11.1
       },
       {
         "name": "東京",
-        "temp": 8.7,
-        "cloud": 46,
-        "wind": 2.9
+        "temp": 6.3,
+        "cloud": 94,
+        "wind": 9.2
       },
       {
         "name": "紐約",
-        "temp": 3.8,
+        "temp": 11.9,
         "cloud": 100,
-        "wind": 6.9
+        "wind": 3.7
       },
       {
         "name": "多倫多",
-        "temp": 4.4,
+        "temp": 9.6,
         "cloud": 100,
-        "wind": 9.7
+        "wind": 13.8
       },
       {
         "name": "倫敦",
-        "temp": 9.1,
-        "cloud": 5,
-        "wind": 11.5
+        "temp": 11.4,
+        "cloud": 72,
+        "wind": 17.3
       },
       {
         "name": "雪梨",
-        "temp": 23.8,
-        "cloud": 100,
-        "wind": 16.7
+        "temp": 17.7,
+        "cloud": 2,
+        "wind": 10.9
       }
     ]
   },
