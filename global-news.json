@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-23T04:24:20.050104+00:00",
+  "updated_at": "2026-12-23T11:43:02.093814+00:00",
   "source": "Google News RSS",
   "articles": [
+    {
+      "title": "Trump threatens removal of US troops from around the world if government shuts down - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzhKTHFPTDE2Wm1BcUtESUozZ2dRdFFoUnRnUk51SjRWV3RTSmNDbFV1d2NvaGtwV3JPeVhsN0hHUGZXc0kzZ1ZDeU5JVUgxRmxHQUJOVWhFYnJWczFYWkZFRzNjRGJGNGxqMnV2cldySzBZNjNJNzRwdnJyX05ibWo5bVFUUTNnQkx6aTRaaElDUlBHd1hRNk9xcElKUDh3eXU1ZTVLTdIBrAFBVV95cUxPcjJLaXRwUGlBVTI3RHE2a0swZmtwMU5FTldIX1BxbEdjUTJ3cUsxcmo2MXRwSlRRMU9kMFpXX1NfSUlYU0l6MVltQS1iTkctcnd4TUNsMmtWajh5dFpTOEx6YWFQNHlrbE5iRmJqNnpTRUljNE1NUHkzQlZrQ1I1d0ZXY1F3UVJWQUltVmZCX2RJdnRtRnpBRXdCd1JvdDFQUzdFVTBfYmllZGdr?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-23T03:46:18+00:00"
+    },
+    {
+      "title": "LIVE: ABC News Live - Friday, December 18 - Central Oregon Daily",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUE5mZC12WGlvYzNrcnh4UlQwWEVXVGpXeFBLWTR5RE1DTU9wSXpyU0oxY3BqcEVyTEJkNi1Xc0xJcHhVbFROTlFNbXVmOHBIUkZ5eGFYQ3J6MUhjMFd5X0E1Z3d1TF9EUUdxTjJiaFBWRUVzb1ZHRml4Z3ZXVERqZlVzV2F5YU1OLWRtdi02T3BCRFUxLVZheWhOTkNNSUJBODBFUUF4QmlfNl95dW4tOTMtVmNrRlgzei1maXE3U0lFNDFFUWMzSm9tVXNoZWdLY1RhdlNxcw?oc=5",
+      "source": "Central Oregon Daily",
+      "published_at": "2026-12-23T00:31:43+00:00"
+    },
+    {
+      "title": "What went right in 2026: the top 24 good news stories of the year - Positive News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPakszTVh6ZmpLNUhGOEtkMENlTFRLYS1xaDd0TzVEV2c1OXlOaERaeGVsOTRsUHRXTkRwQ2hGNU55RzRtT01UZmYzdG5DcXB3bUN1SkMxbTNvQ0hrdTFyY2hkc1BheHkxcFBmei1xQlBTeV9fUlNHWTBFTnpYbkNvdEhnN3BVYWY0N1hLVTFfTQ?oc=5",
+      "source": "Positive News",
+      "published_at": "2026-12-23T07:34:14+00:00"
+    },
     {
       "title": "World Juniors 2027 rankings: Canada boasts the tournament’s five best NHL prospects - The Athletic - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRVBwMFNSSlVJODFxRjBFY1U2SlM5Z3F0M0hYWW44VGtfM1FOTlYzcS1zVkJzbnRMeEVkVVcwS3BBYVNkQWRsMm9QbVFGYjE1MVBsTndVSE5Vano5Z05kWHlhNlpPZGw0NkI2OVo2ekhqbkdNbXFiU1dJZG96Qkk1ZXdpQ0h0Q2hoeHh0TGpB?oc=5",
       "source": "The New York Times",
       "published_at": "2026-12-22T22:41:13+00:00"
+    },
+    {
+      "title": "Eugene birder on his latest book: ‘Birder’s Atlas of the World’ - NPR for Oregonians",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVWRESzZoVUZOZWVUckVnNXhObWZBUkpfbktQYkhybTFJXzZtRU94X0x0Q0ZDdlM5RmtvdFlvN0NzQkJNT2xPZWs0WGpkU3htZ3A3WFNrT1E2X29aX3RQbmxrekQ0Z2ZiTTY5THhLN3RUSDRjbDZMRGtBOXhkTlFSc3dud3lKS1E0ZmN5QnkxejVwTEI1V1dFY2FiRy1zSFN2cEZiZzFDUQ?oc=5",
+      "source": "NPR for Oregonians",
+      "published_at": "2026-12-22T14:00:00+00:00"
     },
     {
       "title": "Top sports moments of 2026: World Cup, Olympics and championships take center stage - NBC Los Angeles",
@@ -21,34 +45,22 @@
       "published_at": "2026-12-22T22:56:21+00:00"
     },
     {
+      "title": "See the world in vertical: Top photos by AP photojournalists - AP News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQW1JWkI5Wkk4aUluYTBUMzF2azRIUU9qVzFIYjFPZmtFUm9mRUZoUVh2YV9ySzJ4emRNOXJubDFrTlJ4Zl9Cem9qMnliQ0hzelpzY1NQUW5yclNKNFdILUE2TEVUaG84REdIRWRicWNPcTlCaGFSOGUzdlBHd3MzVjZ4SGdMRzd0d2w1RWFESThRYS11NlpJY2lHNjI2bmFlbjVTVkFoMnRIVzc0bGFNeERmelRQdw?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-23T01:44:00+00:00"
+    },
+    {
       "title": "Latest news bulletin | December 22nd, 2026 – Evening - Yahoo",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTZLX1lrYlNSOFhoVlNoQjhhR0gzZGZfY2RLdUJPVGVDWVZ1THlwQzFBWHFwcDV3cGlnSmxBTkZIYmlFcjRsSXFKaWpjVnF0LWc4QWVLQWp2Tlo5clc1M29jTmY4aHc4Ql9HWUNFcUFzRGtYVGxXcEZEbkNJNGo4cUtQMTI1ZzEtcHlNSElzeDMwd1JiS2c?oc=5",
       "source": "Yahoo",
       "published_at": "2026-12-22T17:00:26+00:00"
     },
     {
-      "title": "Eugene birder on his latest book: ‘Birder’s Atlas of the World’ - NPR for Oregonians",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVWRESzZoVUZOZWVUckVnNXhObWZBUkpfbktQYkhybTFJXzZtRU94X0x0Q0ZDdlM5RmtvdFlvN0NzQkJNT2xPZWs0WGpkU3htZ3A3WFNrT1E2X29aX3RQbmxrekQ0Z2ZiTTY5THhLN3RUSDRjbDZMRGtBOXhkTlFSc3dud3lKS1E0ZmN5QnkxejVwTEI1V1dFY2FiRy1zSFN2cEZiZzFDUQ?oc=5",
-      "source": "NPR for Oregonians",
-      "published_at": "2026-12-22T14:00:00+00:00"
-    },
-    {
-      "title": "Igo man with stage four cancer hopes to break Guinness World Record in woodcarving marathon - Action News Now",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNNlotcnRVY0g3MXpYSjBxYk5vdFdmMWlsTUh4ZC1Ea3pnQTdYdm1kbXVMdlJHU2V0cHNmT21ERDFMVnByNWdLclNIZlhacXEwdW8wd29rYVY2al9ud1NXQjhSZjhaeHZYN1phQ1pLOEF1anM0dGRNYzJIU2lxYzFCUUE3MWp1UnJESWVudDNnek5ZbUN5aXljV2ZUejdIdVM2Wnk0ME9OVWplbEVuT3VHWkx1WTJrSjlVcUkzdTZlUEhrN25TdkswY3BzX3g2VFVxdzB3cUNpQ3R3clB2d2t0WFVXUjFBUWxRX2ZJdkk5Z3BsTXpVQktGOG9GZFkwWVdtOFBhUjVlOVVhRnBSLUptV3RoRS1BTnM?oc=5",
-      "source": "Action News Now",
-      "published_at": "2026-12-23T01:45:00+00:00"
-    },
-    {
-      "title": "Joy Oladokun considers the weight of hope on her latest album : World Cafe - NPR",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWxqTnprbGl5QXdBZ096MkpkdzhhcFBjSGR0Y3F6X0xsN0I2a24zbFV2bURMM3ZTb3BpVG5NcVcwd1FJOE1zTjhReDd2OWVHcDFIbklINnJfbVVZMU9heFNyQTFXTm9FNGVXWTBjNFN4VnRNY3ZJaGZybmo3YTJfQnFTLVlJRmQtQjNrYWV4eXNSd2ZmRWkzbWR5R0JvdjBWNTBnVUFVaUc?oc=5",
-      "source": "NPR",
-      "published_at": "2026-12-22T13:30:00+00:00"
-    },
-    {
-      "title": "Iran blames US for strike in Iraq; Marines at Gitmo - Central Oregon Daily",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM3BVNGZJTXBFcXp3WFhkSV93TGthWVBHOVZzb3d2LUJVb3hJQThpelJCMGtFZklwbnE5cUJPVXZPejA0NHg5bHBac3dqbUVJd2FpLVl5LV8yM1g0Y3NIWXhlQWRMU1JHQWd6c3ZNbUg0YTNUd09EdkJ1Vlo1d2lIZkFUZVV5S1NFX3lyMUp2SW5LdTZMcXBjVjZ0UE9aN2s4a2ZaRDdUWERtSjlBeDJYdkNpbGFRSGJGMG9PUzFab1A3YmMyaThPdjRTdV9MbFhrRV9uRHB3SXBvUVFiSGdkQU40ZnJHQQ?oc=5",
+      "title": "What to know about the tripledemic and mpox - Central Oregon Daily",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV0tzTmlub0JrSHVCN2o5VEpRZVMwN0VxdlZLam9qeGp3NHRjSlAtUmE2NUE0emhwYTZtM0NYUEV0Wm8xOEhHaWsySjRNSVlFLVJBRTdzOENJYnlXb3NVYWZCUno2dzh4U2YxVTloX3M5LTRVVnFzZ3RISXZ1STkzS09PV0dzTXI5XzRwR2VWczB3aUVmVjQyRGF6cWUyb180REE3UVYxZDBSVG9qTVExSXBNaFFDcXlFQ1c4RFN2OVNTR3RjUklNUnZfLWE3Y3U0Z1IxYVcxNEdfZFRX?oc=5",
       "source": "Central Oregon Daily",
-      "published_at": "2026-12-22T14:30:17+00:00"
+      "published_at": "2026-12-22T15:30:17+00:00"
     },
     {
       "title": "Bahrain 2026: Five top moments from an action-packed season finale - Paralympic.org.",
@@ -57,28 +69,10 @@
       "published_at": "2026-12-22T13:34:56+00:00"
     },
     {
-      "title": "See the world in vertical: Top photos by AP photojournalists - Union-Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONURCMkJHZHowQ0FnRWsyV0NCekxLZncxcUl6X0FTbjdXaXd5NVVPZlBMM1R6RV9aNkVhT2FJdHpnTUV1eTdUR09iUFRSdkoyNzN4UzhNMEl3X1dNRUtidkJJSkM1OGV3bTQ1WWp0VVRJNFhydndmbjJ3WEFlMUk3QUlwajJYTm5VazdVd3NBWTZvV052eUgtU3NkYjFRSGQyRGJhZXhmb3FRb2dyV18yN1FmcUQ3WjNhWmtCeXVOUWc2UUVWUDlOTE1Ybmw5Q3ZSYlVBUUlxUUlpa2w0UXFXNTVxMnFXR3VjdkE?oc=5",
-      "source": "Union-Bulletin",
-      "published_at": "2026-12-23T01:44:11+00:00"
-    },
-    {
-      "title": "Netanyahu Planned Iran Attack On Last Day As PM. How It Was Foiled - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZEtocXJ3RmRkaVdDMHF6ZVIwQllia3hJb2tFSWEtSll4RElSTjJfcER1dlAxRUZlUlFkNDJ3QzF2VGxYYWRKZVNWcmcxNnAxeDJxaUdqVC0zdFd5Nm51S3lua3E3ZUFPLXZfMVFua01nNEdINktpRF9WcTdRd0FXMnowa3VXeVJUeV81QTBzLW9RMDQ3STk3M0NMYVBFU042Ulg2WE1meTV5UdIBsgFBVV95cUxNbXVEWlg0SkZURWFkd0lSUndJd2VYaXV5UXZQWWpmcWdJLVJRSFExMGhGS0lHSVBNUmphU19sY1dOdHFtdFZPV3M0LUEtZ2hxZGlheHo3alFPb0hmYVBMUmdlZVU4eGxVaE1KYTVRMF8wMkxPRkhxbHFmUTRSTG5PckhHaHNnb0dlREhfakgxUG5LVXppWUFfQnVrUUhsMVNxRUZCVlNkajg5OF9RaEJEZTRn?oc=5",
-      "source": "NDTV",
-      "published_at": "2026-12-22T11:13:24+00:00"
-    },
-    {
-      "title": "Video. Latest news bulletin | December 22nd, 2026 – Evening - Euronews",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY3NpZjhHVi01R3kzWTBjTFlqM2hibkM0aEhSRk1kR2JEWnNFZ2FHckhnVnNoQVAwdnFIY3N0NGN5UVpYQmh5Q0ZQaS1RVVI1MC1IMWlDa3lBWVBRQUVYZUlBY09aQU1Qdk0zandLdlplRVlFdzR5SGphbmVxa0RwU0ZYRDVpY1ZyNXZpQ0ZJNjhmYlU?oc=5",
-      "source": "Euronews",
-      "published_at": "2026-12-22T17:00:26+00:00"
-    },
-    {
-      "title": "Japan 2035 Rugby World Cup 'would spark Top League boom' - BBC",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iQ0cxQU4yVGIzSW5IM3V1aXRUbWRheVpMcFRDcUVGNnBHVTByelJVVTVVcDBLQnJBRmZCb0FXZFY0Q3VoNUhLb2piT2xYTzRTYVh1eHlCZXRZeE5sNl8xWk5QT09UZmNjS3ljZw?oc=5",
-      "source": "BBC",
-      "published_at": "2026-12-22T17:44:23+00:00"
+      "title": "Igo man with stage four cancer hopes to break Guinness World Record in woodcarving marathon - Action News Now",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNNlotcnRVY0g3MXpYSjBxYk5vdFdmMWlsTUh4ZC1Ea3pnQTdYdm1kbXVMdlJHU2V0cHNmT21ERDFMVnByNWdLclNIZlhacXEwdW8wd29rYVY2al9ud1NXQjhSZjhaeHZYN1phQ1pLOEF1anM0dGRNYzJIU2lxYzFCUUE3MWp1UnJESWVudDNnek5ZbUN5aXljV2ZUejdIdVM2Wnk0ME9OVWplbEVuT3VHWkx1WTJrSjlVcUkzdTZlUEhrN25TdkswY3BzX3g2VFVxdzB3cUNpQ3R3clB2d2t0WFVXUjFBUWxRX2ZJdkk5Z3BsTXpVQktGOG9GZFkwWVdtOFBhUjVlOVVhRnBSLUptV3RoRS1BTnM?oc=5",
+      "source": "Action News Now",
+      "published_at": "2026-12-23T01:45:00+00:00"
     },
     {
       "title": "Good Morning America: News to start your day | December 22 - Central Oregon Daily",
@@ -87,10 +81,34 @@
       "published_at": "2026-12-22T12:57:20+00:00"
     },
     {
-      "title": "Breaking Down Canada's World Junior Forwards - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPczRkSVBTWExSUkx3bnI3RTRJeEhDYjg5QnhQWGdidWs1M1dINlRCYWxrRzRybG4wcEtHamo0V2JRZjFVbzhYZFV1ZW9DelNObEdzelF5Z2V6XzN1Zmk2eFhnOW4yR1oxa2tvVzQxc1RnU0puU1JfUWJScWFSTy1KRG1scjNGQzgxQUI3ZFg3cmJFdW8?oc=5",
-      "source": "Yahoo Sports",
-      "published_at": "2026-12-22T17:59:36+00:00"
+      "title": "Why are we suddenly so afraid of the end of the world? - Inklings News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0xrLTZaTDFobzBnTGduZGM0R2RIWjFlZ05FNHB4Y054a2FDRWdfSk9BcFJDZThmTUNFaE10NVFYVms1WUZPUlBHcHlVTTdOOVUwRTVlTVpoZlA4V3ExZGQ0d2lQMVJlbFJCeEh2bGJtbHdqa0J3QlZuazlYbDhCTnRCUEE1WGVuQUZDM1J4aVpJWnNvTmxvMzczYl9lNk04bnNQU0dB?oc=5",
+      "source": "Inklings News",
+      "published_at": "2026-12-22T19:26:52+00:00"
+    },
+    {
+      "title": "See the world in vertical: Top photos by AP photojournalists - Clinton Herald",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQckwwd09LNjlkNmJfRzQ0VjB6WU9NLWxBb0dkQWpheVI2V3lZeVR4UTBiMHViZUdxR00yLXdVOWZlTEtiZ2VPSUhzUG9qdmtQc1RqS2ROMm9EaW5UOWN0NG1iRk51elBOZ3dNSWpwUzVPaVRwWjlVVkhScU96Z1U3NXVtNGNWTFFXTkI4aXJRN1ctSUpWc1BuV3JtY0RYUWVfa3BMV21QTHdBa0p4Z0RXenlBVWhlZTdkR0tVODdUeFc3eW9LRExpR1JRbExCbXp0NWVJWTA0SDMtTW5CLXQxR3Y0OVk1Z0VBWU1sakxSSQ?oc=5",
+      "source": "Clinton Herald",
+      "published_at": "2026-12-23T01:44:11+00:00"
+    },
+    {
+      "title": "Bringing Rosalía’s ‘Lux’ to the World: Inside the Elaborate Campaign That Helped Make a Complex Orchestral Album a Top Grammy Contender - Variety",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWkM3Q0kzSklLcXlCOF82UFJvU1NjdlgxT1p3ZnlyRXZ1dHlCb29ERjB2RWpqS3ZDTktVQ2hFOGY3aVBGbzUxZTlZc095b1l2TFZFTFgxbEVtMDdVd2pFQUZWN2VGRWEtZmh6Q01Hd01UTVhRMFpCOXUyUGJ3ZFNDSWdkMjhyUQ?oc=5",
+      "source": "Variety",
+      "published_at": "2026-12-22T16:51:00+00:00"
+    },
+    {
+      "title": "Joy Oladokun considers the weight of hope on her latest album : World Cafe - NPR",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWxqTnprbGl5QXdBZ096MkpkdzhhcFBjSGR0Y3F6X0xsN0I2a24zbFV2bURMM3ZTb3BpVG5NcVcwd1FJOE1zTjhReDd2OWVHcDFIbklINnJfbVVZMU9heFNyQTFXTm9FNGVXWTBjNFN4VnRNY3ZJaGZybmo3YTJfQnFTLVlJRmQtQjNrYWV4eXNSd2ZmRWkzbWR5R0JvdjBWNTBnVUFVaUc?oc=5",
+      "source": "NPR",
+      "published_at": "2026-12-22T13:30:00+00:00"
+    },
+    {
+      "title": "CDC releases plan for regaining measles elimination & other top stories | Dec. 22 - Central Oregon Daily",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYnYwbTd2X3laMnNfdlotcHoyZVozN2dkMG9McUMxeDdtRnZVRzdxVGlSZnp1bUhxaS1rZ0p6cWk0cktidGhVRVZTeDNOZWxlNnlDak9qVFdBOFR2Y3Vhenl4VVZGRnNaX1pDUl8wMjlqWHd5NUl2ZW1rdTRKSUxuTEZyMmpxVGtabnpFd2QwMTVnMFBWT3A0YS0xWFhteVFTWWdYTGhhRFFILUg1c2tIRng5bkF5RUdTUVhEQ1k0ZnRjWW1iSEJQVEwtSW8xQ3ZtXzktY243M3lHRWR5UEFDR1lqU28zUzFRNDBfLXk0NlpvNXFDdVNXalJRU2xOWjhrU0tLckJSSEM?oc=5",
+      "source": "Central Oregon Daily",
+      "published_at": "2026-12-23T00:31:43+00:00"
     },
     {
       "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 22, 2026 - Central Oregon Daily",
@@ -99,16 +117,22 @@
       "published_at": "2026-12-23T00:31:43+00:00"
     },
     {
-      "title": "CDC releases plan for regaining measles elimination & other top stories | Dec. 22 - Central Oregon Daily",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYnYwbTd2X3laMnNfdlotcHoyZVozN2dkMG9McUMxeDdtRnZVRzdxVGlSZnp1bUhxaS1rZ0p6cWk0cktidGhVRVZTeDNOZWxlNnlDak9qVFdBOFR2Y3Vhenl4VVZGRnNaX1pDUl8wMjlqWHd5NUl2ZW1rdTRKSUxuTEZyMmpxVGtabnpFd2QwMTVnMFBWT3A0YS0xWFhteVFTWWdYTGhhRFFILUg1c2tIRng5bkF5RUdTUVhEQ1k0ZnRjWW1iSEJQVEwtSW8xQ3ZtXzktY243M3lHRWR5UEFDR1lqU28zUzFRNDBfLXk0NlpvNXFDdVNXalJRU2xOWjhrU0tLckJSSEM?oc=5",
-      "source": "Central Oregon Daily",
-      "published_at": "2026-12-22T18:30:03+00:00"
+      "title": "See the world in vertical: Top photos by AP photojournalists - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMHc0S3lhcVJ4bWtvdGxSNjRBWGJndXlRZGtHZ1J1amZPRVJYaEl0MGhDNG5EVkNJTDZ3X0ZrMTNKZF9sY3VQRmN4cDFmTVJId2RJRmtyc3NHMjNad0Zzcml5T3hkODNubU1iYW5WeHJaVmR3by1Cemo0Nm1ybXVVYllEcWlTOVRZTzA0RFYtUXBNc2lRUXJyU1pUaVdidE53dmRsZGlwMndMTnlS?oc=5",
+      "source": "The Independent",
+      "published_at": "2026-12-23T01:44:00+00:00"
     },
     {
-      "title": "DuPont, Zhilkin among top 2027 NHL Draft prospects to watch at World Juniors - NHL.com",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVlFiak5iRnJiMHhwc1Q5UTZyTnVKNFlOSi11M0tJckZ4UlBZblZvaDhuTmlKenBLV3doY0R6NUFDQXhwX3hVeUpBTVZLVGVmYzVfNTJMblY4aTZPQXZJWWJIN0pqa19NaXp5dmNPWWltNUE0Tm4wUGVuc2RPajMxNUtZVEZGbmpOMDI4eWFDVkEtLVh6ZEsta1ZLcU8xN2RHbTZUcE11SHQ4M3c0OGJsS3hlQmpvU2Rha0Q4d1lDc2dJa0x4SmRFOGZ1YlBXcnFGVURzeUl0TjdVTldR?oc=5",
-      "source": "NHL.com",
-      "published_at": "2026-12-22T05:09:22+00:00"
+      "title": "Breaking Down Canada's World Junior Forwards - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPczRkSVBTWExSUkx3bnI3RTRJeEhDYjg5QnhQWGdidWs1M1dINlRCYWxrRzRybG4wcEtHamo0V2JRZjFVbzhYZFV1ZW9DelNObEdzelF5Z2V6XzN1Zmk2eFhnOW4yR1oxa2tvVzQxc1RnU0puU1JfUWJScWFSTy1KRG1scjNGQzgxQUI3ZFg3cmJFdW8?oc=5",
+      "source": "Yahoo Sports",
+      "published_at": "2026-12-22T17:59:36+00:00"
+    },
+    {
+      "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
+      "source": "NDTV",
+      "published_at": "2026-12-22T21:19:00+00:00"
     },
     {
       "title": "See the world in vertical: Top photos by AP photojournalists - WV News",
@@ -117,16 +141,22 @@
       "published_at": "2026-12-23T01:44:11+00:00"
     },
     {
-      "title": "See the world in vertical: Top photos by AP photojournalists - crossville-chronicle.com",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWUxYQmJCWG5tMWt5MHJQNmYxZnF3UjJrallqSWVVVlpyN0dCZDVLZm5VWjNhTTJjNmlnM0xRUjgtdXFyb05iXzJPbTUwMHRhYmhWQlVlLVhTTDVoZEVuVFQ0Qmd3UDFNd21iamotN3dTTVcyWmJrRzlxOHpHb2R6VVZVVUg2SkNEVXpzZjlkMzFkTFZRandvU0NwOEhJaVZOR2RTV0pNNG1ZY0ZUQ0NnSnh0eWlHeDdfa1cxSXV3NkpVbHJoaXRHVlZ2a0ZUZHRMNTBLUHlESk5mX3ROdnlGOEE0RHdFc2NyM2dDcjg3VVY?oc=5",
-      "source": "crossville-chronicle.com",
-      "published_at": "2026-12-23T01:44:11+00:00"
+      "title": "Japan 2035 Rugby World Cup 'would spark Top League boom' - BBC",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iQ0cxQU4yVGIzSW5IM3V1aXRUbWRheVpMcFRDcUVGNnBHVTByelJVVTVVcDBLQnJBRmZCb0FXZFY0Q3VoNUhLb2piT2xYTzRTYVh1eHlCZXRZeE5sNl8xWk5QT09UZmNjS3ljZw?oc=5",
+      "source": "BBC",
+      "published_at": "2026-12-22T17:44:23+00:00"
     },
     {
-      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-      "source": "EnergyNow.com",
-      "published_at": "2026-12-22T18:49:08+00:00"
+      "title": "Video. Latest news bulletin | December 22nd, 2026 – Evening - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY3NpZjhHVi01R3kzWTBjTFlqM2hibkM0aEhSRk1kR2JEWnNFZ2FHckhnVnNoQVAwdnFIY3N0NGN5UVpYQmh5Q0ZQaS1RVVI1MC1IMWlDa3lBWVBRQUVYZUlBY09aQU1Qdk0zandLdlplRVlFdzR5SGphbmVxa0RwU0ZYRDVpY1ZyNXZpQ0ZJNjhmYlU?oc=5",
+      "source": "Euronews.com",
+      "published_at": "2026-12-22T17:00:26+00:00"
+    },
+    {
+      "title": "Israel’s Eisenkot meet Trump as Iran, Gaza top agenda - Daily Tribune",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWHNQcmIwOERldk1GSC14N2lQUW5mM2dHQUZUd3RNNTZNNmh6RF9DMHItUHpGQ2N5V2htemV0M0M0endkV0hmUEZzQ2VXcjFZU3FjWUhRbjRuS2Q2MXJNUUM3U1JJMmJzTGFmbEFXSnNwM2pRc1JmWTZDZHdCU2NsT1A5ZlFpMVB6ZFdjbV9R?oc=5",
+      "source": "Daily Tribune",
+      "published_at": "2026-12-22T23:13:47+00:00"
     },
     {
       "title": "What Needs to Happen for Twins to Get to the World Series During Current Winning Window? - Twins Daily",
@@ -135,82 +165,52 @@
       "published_at": "2026-12-22T14:21:01+00:00"
     },
     {
-      "title": "“Paul Skenes Doesn’t Want To Be There” – MLB World Reacts to Pirates Ace Opposing Salary Cap Amid Fan Support in Pittsburgh - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdm9fZENqUDdvTERsZHJURjd5LWNJTzNWQms2cmNGaDJvWjlyXzhHWC1vNjdsY1h0R0V2YVVWeVQyaC1nV0hWTU9BaGpjVm4yODk5U3V1cXdIMklRYVZMeUdHUWVJME1RR1pzREMxODlRVEdnR0ZMaGc4R2piV1V1MFpjcw?oc=5",
+      "title": "2027 World Juniors: Must Watch Players for Central Division Fans - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWWdUeVZfYnJSV0FpeWt6RGtvb3h4YXJDYWc1dU9oSnpSbl90c0l4WmRNRmsyNEFuZVFnb3NJUkZscmU3ci02a21zOTRCTEtmZjFOSDhXcktTWU5GQmRzcmpBOHFOVkwwTUVveE9mZHhmMl94dGhCX1VnYUtLVTEwMVN0ZFBzQVlfYlE?oc=5",
       "source": "Yahoo Sports",
-      "published_at": "2026-12-22T11:18:28+00:00"
+      "published_at": "2026-12-22T22:30:00+00:00"
     },
     {
-      "title": "Video. Latest news bulletin | December 22nd, 2026 – Morning - Euronews",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2VZbHVIQ3hSUnd6bUVhUDB5MWdOUVNEOWVVMFJzOHpOS2V6QTZ3TnlETVdyQ2E0THNRMER1b2pXTWZ6NmM2TFhiMDdDUXVpYTBIMjR2TlJaLVp4Qnh3ZUlnR25MTTQ1Q25ZTnNGMk1sVVB6T1pwM19zTUotempWanRHMEhNMUc4X2dDRG9NbmtEams?oc=5",
-      "source": "Euronews",
-      "published_at": "2026-12-22T06:00:32+00:00"
+      "title": "'Jumanji: Open World' Review: Frivolously Empty - Variety",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc1UxTktOYUdlWnkxUTJNQVlGakJlOEVkQUZ0d1hJbmxQbjV1M2pkUFZqc0R2cTBPWTUzQ0JPWlREM2xSR01rM3lUanJPck52ZHp2cnp5TUJEZzFTN1FkY1ZkSFpGR25oeWxnRGJTRi0wc243bHVHU0pNYmtOMXV1YW9pOVc4cmRWb0xJNDFzR0thVXgyOEF0SGZqX2xiZlQwMHpF?oc=5",
+      "source": "Variety",
+      "published_at": "2026-12-22T14:00:00+00:00"
     },
     {
-      "title": "The No. 1 Bakery in America Is in Baltimore, According to More Than 140 Million Ratings - Food & Wine",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc1BRMlFGYzhET2Jqd1VOTUdnY09IM0YzU3V1ZUEwY3pFNEdWVUV5eE14RDVoN3ozTEJKQUZXWHJFN3B0eEVsbHB3bnlMa1h0ZW80NFZoajBoSnZVbmpsZ1lIZG9RMFlFbnhEdWJoNWtSdXNjSmZMMHVxM25MQThxWFNfekhieDE1S25B?oc=5",
-      "source": "Food & Wine",
-      "published_at": "2026-12-22T12:01:00+00:00"
+      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
+      "source": "EnergyNow.com",
+      "published_at": "2026-12-22T18:49:08+00:00"
     },
     {
-      "title": "Lucid's New World Record Has Nothing To Do With Charging Speed Or Range - InsideEVs",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjMmNZLUpVbkVER1NJSU9hU2FPYXFIT29STFdRVmlNYVVJa0pkaVB5QllKN3VCa25HQlgyeVBuUmdTODU2c3hlV2ZGZWVQNHZTSXJGTjVTVEdLUENfQ2dTQ3pkZTNOY3IyV2lQeGVtalBYTXBEeWVaMGFmbw?oc=5",
-      "source": "InsideEVs",
-      "published_at": "2026-12-22T20:35:05+00:00"
+      "title": "The Best International Films of 2026 - Variety",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54VGlLQmZHZjVFOWNyZENBTWoyaGVCUjFWYWdjN3Q5ZTVEU2hKUXJINE93bll6amdNQUl5WEI5MFM4VWVWQ3F3ZElKem5lMUx4SDU2cEk1OGVtY3prR210c1NvMjg4Q3M?oc=5",
+      "source": "Variety",
+      "published_at": "2026-12-22T14:30:00+00:00"
+    },
+    {
+      "title": "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut - Variety",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVEZDeVhuY05TS0xFbWtHR01DUDFkMDdnSHAzdFRFN0VzZV84Z2pJRkp4TjQySDg3cjVGTVlobGZKTXNObzdZVVRMb1drTUtGeWwxLUhYVnpfSUdIWFQtX0VpU2llbms0MkRtemJiZ2k5eldDT01iM1MtUWxBUnpIMFBTN210cDQ4ekpvQlJ5U2hCcUx3WEJ5aVloLXJQeGxrcmNYeGI2R1VEQkU?oc=5",
+      "source": "Variety",
+      "published_at": "2026-12-22T18:06:00+00:00"
     },
     {
       "title": "World Darts Championship 2027: Schedule, fixtures, results and order of play from Alexandra Palace as Luke Littler defends title - Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWFlRZ3dXQjZRRm42RWtNcGVqZ185eFdydkRxYWU5dHpZT18wbkN2c3ZkVGRpbHRUZVZQUWtGTmZYd0ZEQzBZZy1ZQjNmSm9qNFhVUjdZMVpjSGhxdjVTbTd0ZlljZmlpMlphWEpUaGtUNkJWMmhDcTFDV3ZmUGNGLXdHdzQ0RnpCeFMwc1ZWLTdOc2JMaHhtNWlfN1VOaFN6Z3BqeHVaYWVtNXhPSEtsOTFHMXl6Q0pHVzJ6TDZPcFBvTVNPNHVtV0w0YVVfUGxNT0ZFZ0hvTTFWcV9LcnhuUmZLTVRaRS12QmU3dXIxZXN2VFZPUFc3b1BwSC1rNmZ0?oc=5",
       "source": "Sky Sports",
-      "published_at": "2026-12-23T02:15:07+00:00"
+      "published_at": "2026-12-23T08:41:13+00:00"
     },
     {
-      "title": "Top 10 Men's Performances of 2026: Johannes Liebmann Leads Trio of Stunning Long Course World Records - Swimming World",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYmpCVVlSZEg0dTc4VVAyUlJib3JkLTVKVUU4QXQ2blJSQ05fMG5XVElXOGI2dFgtaVlwbmJaLWh5Q2dmSVNIX3BYcTFzUFI2RzJvSS1zY0NHLXFvZnNWbGNvbWM5NV93R0h4cWRhLVQ1SUlYdHZPWWFPbDFlU0loRWFPVkhmZkc4LWxWdWJ2OEgzM196OGpid1hxZXJ6WVVQTUt3N0ZqVC1kQXJvYVQzbEhnZHFaOENLUG91aXZMV3l1QVlRY213a19iTnVNMDZyM01RZTFkMmEyZw?oc=5",
-      "source": "Swimming World",
-      "published_at": "2026-12-22T12:15:00+00:00"
+      "title": "Ukraine commander notes significant impact of deep strikes | NHK WORLD-JAPAN News - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95eHhfQVRnTlhOSEQ3Q3k1eTdJenVlX0NtMFUwWHBQNk1VM3FaVUs5N1BDSl93VGdlX2NNdEtRTlJZT1c4OWhPZmZ6ZE5qVVh0ekIxYWY2VnFqeEM4UVRTc2ZMUQ?oc=5",
+      "source": "NHKニュース",
+      "published_at": "2026-12-23T07:37:57+00:00"
     },
     {
-      "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 21, 2026 - Central Oregon Daily",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSU92ZEdacUNBYjNQQVlNMmRhdWllM2MtamZZWVhRX0JmZmZwZWZWVVJiRERZWXg0VHp3aDA1Q2s4THV2QzViSjBvV0xfdnNqaWEtT1ZZR3dmWW1NTDNTNDl1SGQ1QVlWa0F2T1pjeEpaM2VaUEg2a3htVl8yY2IzcktMTzhWZWVqd0lpXzdBcnZtV2M2WGZiTWdvU00zMm8yTXNaaUJIdHZNOEFTcHpISUliLURGUG96UGlYR0hxSGVlYUxsLWhZWm5rNDRMTmUzQmIxblRNT0dkNzFGcTh1MU80eUNJelgzYUp2ak1naUI4MGVSN2xrTkE1Tks?oc=5",
-      "source": "Central Oregon Daily",
-      "published_at": "2026-12-22T04:42:03+00:00"
-    },
-    {
-      "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
-      "source": "NDTV",
-      "published_at": "2026-12-22T07:45:00+00:00"
-    },
-    {
-      "title": "Musk: Tesla's Model Y best-selling car in the world - Breakingthenews.net",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkY3Z0lJZFZja3ZFSVBEVUVudFRGYV9ZN1h1bHh0RVktY2UtMkRqTEV4bHdqN0VUckVxWlVyREdKU25BZWVMSFhIMUh6bThaNzlyVkVwNWxJRW93bkhydWVHckhpS3MzN1pZdE9yd091UVBhQXB6dWUzRklYWWktZk9vc2JmLWFBNm9DczhIOTJMa2NOdncyMHR0Zi0?oc=5",
-      "source": "Breakingthenews.net",
-      "published_at": "2026-12-22T16:50:00+00:00"
-    },
-    {
-      "title": "Here is the latest SEC sports news from The Associated Press - Caledonian Record",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNLU1TaUNRU2I5M0xYT0lkWERmbHlmaWNtRzFfUGtVWldIVWlBLWZYU0ZiaFN4bG9yeEhUdWlkMWlyWDBscmZ5cTFkM3Jwa1REUUFEZWsyQTQwcmV6MENZRnBQZlZ4QVA1MEtKeEh3eUdZVVc1OWlUMHVyMXZmOW9CdGdOSG9NR3Q1QjB0amxkSnZjbEx0M3N5eGYwdkJzU2hRUktaZmlsOV9IT1B0bWxrUmI0ZHFBTUdNakRPREVvVXE2YlhpRWE3cU9oeXplc3hldVNtVzZjWi1ZaERHZUswR2JWS3JOay1FMFU1SA?oc=5",
-      "source": "Caledonian Record",
-      "published_at": "2026-12-22T08:30:05+00:00"
-    },
-    {
-      "title": "Nurali Emomali and Goki Tajima among eight new world number ones after Dushanbe - JudoInside",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQUpvaWcwRGw3bkdmTTc0NTNHelJ4Wm9rYTNaWWdVTjhfU2pIaGlHLThQQmUzSHJCbWhHUGF6N1FyTEktRml2Rl9kTUE3YXhVa3RjSU10S3ZmMk5wdTlxTkNmWDdXNGxnMi0xZFN4OFBfaG5qQTZmM29zOGhyVHpDMEJuZmF1UWJLQ3ZwOVI1VTR2MXBYOGxXZnJ4eDJmU0FEM2N3ZFdJc3NneTJaS2Q0OVdyOEZXQQ?oc=5",
-      "source": "JudoInside",
-      "published_at": "2026-12-22T11:10:16+00:00"
-    },
-    {
-      "title": "Greek Nutrition Scientist Renata Micha Ranked Among World’s Top 0.1% of Researchers - GreekReporter.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRUtnTkdfT01jcnNPcTAxRld4V0hWMVM2VXhBVG1YU3JOaUdpb2RINTIyVlZKbVVSSlJoNU9kYy1NYXRGcW5jM0pWUlA1TjZmWjgzRlhpM0E2bVRzQ0ZRNVlzYmtkQjJnWnZ6ZG9KU1AxZ04xMEo0dmFuMkJ3Mm1Bd3RR?oc=5",
-      "source": "GreekReporter.com",
-      "published_at": "2026-12-22T15:39:04+00:00"
-    },
-    {
-      "title": "World's top capacitor maker Murata races to meet AI data centre demand, CEO says - アラブニュース",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUxqaHByaFprZ1lFVFJ3elRoVHFsQTJSWWhONlRXRnpEU1BlSVFRTW1aYjFnVHlIZlRqalY4WkVmaEkwUHkzYjZHTnpZS3RwVkI1S0QyN3ZLNEcyQkt5MmVDc0wzSFBoZU1CWFByVzhrSnFKZzZkTnFGN0lsejA4Z21WeDdwS3R5XzJGaElwRnUyZ0tWTXpySjd6bUdiLUV2MmxjM1djczNNd0I3Ul9RMUtMTU9LR05Ua2gycnFHNA?oc=5",
-      "source": "アラブニュース",
-      "published_at": "2026-12-22T13:43:59+00:00"
+      "title": "Toyota Could Be Working On The World’s Cheapest Hot Hatchback - CarBuzz",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kNkZZU3FVeURnT0ZZUHdiTmZLNHk1YkJIMk1OY1JKSFFMOGVGUjNoZWVCOWliRWRNNms4aDhxdEhUNko1OW5SN0pkSC1ZcXRHdFpKdlliazJrNk5IOHRieHlPdnA3YjYzbUJnSlkzSktiems1cUxF?oc=5",
+      "source": "CarBuzz",
+      "published_at": "2026-12-22T15:00:11+00:00"
     }
   ]
 }
