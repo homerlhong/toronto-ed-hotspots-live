@@ -496,11 +496,15 @@
       {
         "at": "2026-12-23T16:28:22.650666+00:00",
         "count": 9
+      },
+      {
+        "at": "2026-12-23T21:28:35.600114+00:00",
+        "count": 15
       }
     ],
     "source": "https://www.toronto.ca/data/fire/livecad.xml",
     "measurement": "Number of publicly listed active fire dispatch incidents",
-    "last_success_utc": "2026-12-23T16:28:22.650666+00:00"
+    "last_success_utc": "2026-12-23T21:28:35.600114+00:00"
   },
   "police": {
     "status": "UNAVAILABLE",
