@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T08:55:42.893621+00:00",
+  "updated_at": "2026-12-25T16:30:01.840411+00:00",
   "status": {
     "quakes": "OK",
-    "events": "OK",
+    "events": "UNAVAILABLE: <urlopen error [Errno 101] Network is unreachable>",
     "space_weather": "UNAVAILABLE: 1",
     "tornado": "OK",
     "weather": "OK",
@@ -16,22 +16,28 @@
   "news": {
     "politics": [
       {
+        "title": "台灣不能只依靠別人：我們要讓世界知道，沒有台灣，世界也會受到影響 - vocus.cc",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FaXpYSF9sRG5ZVlRqU2wzQ2ZiLTdHMG9YSVl2ZkdfWUstUUY0MTdVYkNVdEljRmpFT2p2enNVLWw3a1FaS1FfaVF5OEphcUR3M0Y1cVNmMnZPV3VPV1HSAWNBVV95cUxQSWFkLVE5cjRHQlBzVXJ0N3BidzVIeEI5dVRRMVJpNXR4dWlyQ1E1YjM0bWtuTlZRbEtZcUZGd2ZnRUp4TWFXSDZXWmhicWRBclNBWFNFanF4YTNPenp0QnN3Uzg?oc=5",
+        "source": "vocus.cc",
+        "published_at": "2026-12-25T06:18:03+00:00"
+      },
+      {
+        "title": "美限中AI晶片恐掀科技戰 國際重大焦點一次看 - 民視新聞網",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MVkR5UUpYbWxHR1pGblZVcXdIbFJVOHdrNldTeWtnT1ZLcHA5X09aNzhEQW5DRjlyY1ctWThCYkROLUVLcE9LdmFJaEJtYndxcHJaUElTTEZkdTdicEh6Sg?oc=5",
+        "source": "民視新聞網",
+        "published_at": "2026-12-25T13:04:52+00:00"
+      },
+      {
+        "title": "圖解》川普將簽晶片管制法！北京轟「5個嚴重」揚言反制，中國晶片國產化是危機還是轉機？大事記一次看| 楊騰凱 | 新聞 - 風傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yQ211UjBjSXU5TGREUUF5OGxyUnBKOHh1YnJrS1c2cWdBRmhEOUQ0WXZRV0lfVl9mUkx3NWc4XzJ5eHEwVDVEbjk4Ymtmdw?oc=5",
+        "source": "風傳媒",
+        "published_at": "2026-12-25T12:58:00+00:00"
+      },
+      {
         "title": "戰爭、動盪與鉅變：2026年重大地緣衝突回顧 - 中國評論新聞",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nU1YydTY2WVM0a2NnNzdjeHM0WFI5Wm42NGd3ZXNzMXBqNFVaVkY2eW1iQ2tFY1N3alRlWENJbmQwT29WbGl4Rk0waVJoMVVMSmR4U1U0QVhWdEoxTnVRdk5B?oc=5",
         "source": "中國評論新聞",
         "published_at": "2026-12-25T07:26:06+00:00"
-      },
-      {
-        "title": "有人犧牲之後，我們該做的不是報復，而是改革 - vocus.cc",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hZzFYOHkzNTdNZW1WLUpMZVhtdXo2NnVWdG5LWEw3OFg4R0h0UXpXaVRDdWJoOWdzSDZBSm5IM3NhYldtM3c1SFRUS0pNQVU2aXloVWw2ampOcmJoeGfSAWNBVV95cUxOVmhFZTEyNHVYbUNXSHdkUmxiZW0wNWw5M2tMNGNjR3RoLUpTTnc0R2VnajNwbWJRNXVGOWJKNllLczlLUEw2NjByZXZPUWx2dEpDT3VxOUNGTFJ0MmJtaENJLUE?oc=5",
-        "source": "vocus.cc",
-        "published_at": "2026-12-25T06:07:05+00:00"
-      },
-      {
-        "title": "葛葆萱：世界情勢多變國際法是台灣捍衛權益重要基礎| 政治 - 中央社 CNA",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FcTJVYkJFdWpwTXQ1cmlNWGJkNnRtVzZoSmNXdk5PUFZQVFhXcW9icFpXSGV3Z1pJbmIwbHlHcldoc1JYQUJzOEVJY1gtX2xpQ0FZTC0zeTVPUTlOSmdv?oc=5",
-        "source": "中央社 CNA",
-        "published_at": "2026-12-25T02:33:00+00:00"
       },
       {
         "title": "川普一句話讓市場鬆口氣 國際油價持穩 回吐地緣政治風險溢價 - 自由財經",
@@ -40,48 +46,54 @@
         "published_at": "2026-12-25T01:09:58+00:00"
       },
       {
-        "title": "台中市長何欣純宣誓就職！接棒盧秀燕揭三大施政原則 打造國際級新台中 - newsdaily.tw",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJbE9RS2xHaXhITG50bk9IUWp4T29aX1EySW02VEJCeUJQRFlsN3lSVnI2Um9JVDc2czNyQjlMSWdRd0I3S1BENWFSSGVRQQ?oc=5",
-        "source": "newsdaily.tw",
-        "published_at": "2026-12-25T07:57:36+00:00"
+        "title": "新北大巨蛋選址樹林 李四川宣示上任後啟動視察 力拚8年打造國際級場館 - 蕃新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaeC0tQ2xhX21DZ3dqUTQ4cmgyTndoTGNuUUNLeTNHUFFGeUljTEhPelVROXU1U0ZudDYxVmZUWVBxNXBub0V2dnBxNVBxT0t6WWc?oc=5",
+        "source": "蕃新聞",
+        "published_at": "2026-12-25T13:13:54+00:00"
       },
       {
-        "title": "12/25國際早報｜日本安保3文件將台灣列「珍貴的友人」置前、川普不否決將簽晶片管制法、俄烏48 小時耶誕停火互控違規 - 風傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mTGc2cGc2YVBUZUlKQm1kRmg4SHZJNE9DTDdPWUl5UndmWnFjeDFNQjNuc0Y0bHZVU2FoN094NExxWTZ1c3NRQVZ4RTdTQQ?oc=5",
-        "source": "風傳媒",
-        "published_at": "2026-12-24T21:59:00+00:00"
+        "title": "林口國際媒體園區添新地標 東森恩典大樓啟用 估創造1萬個工作機會 - 品傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1MEZlb05nU3lOT2FSdzdwZ29nanVzcDIzOXBfU2ZBaFdTRXZuemhVSHl6WEY1Q1BuVTRFSUZ5LUdPOEF0RzFSQk1qejM1cTg?oc=5",
+        "source": "品傳媒",
+        "published_at": "2026-12-25T13:33:39+00:00"
       },
       {
-        "title": "(影)何欣純宣誓就職台中市長 提行動溫度創新三大準則打造國際城 - Newtalk新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HZDJUMUVrWmM4dDQwOU56MFFQZnM5NGs5d3JZbHMtMk9VN1Y5WjBqY2lKVktXbTlFYUV0RTJoNHpMSUxLdGxkX3JoT0lqdTQ0M1NiaWdfdE1pbmc?oc=5",
-        "source": "Newtalk新聞",
-        "published_at": "2026-12-25T02:46:21+00:00"
-      },
-      {
-        "title": "賴瑞隆提出四大願景、四個優先打造高雄 並赴議會親自聯繫 - 創新聞",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SVVY2LVRQdVpGTjdjOFdiUGgyZVVqOWZrRUNsemJzNERKMFhPR2NfMnc4eExnRUNFQXhQWU1UZWxMZTh2UWEyM1VBeHdadw?oc=5",
-        "source": "創新聞",
-        "published_at": "2026-12-25T07:37:38+00:00"
+        "title": "政院擬提國土綠蔭推動法草案重大公共工程移樹應送審- 政治 - 華視新聞網",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkc0otTWZXS05OeGdpNGlkTEtHR0dJQTVGZy1Zdmo0RTlVVzdhRUlnNlhmQlVUSWc1Und3c3hoZFFXaEY2VGxWU2tJbTVORlhPbTRWRDRuNVVmYmk4MFdGSUJtNTN3NlVTdHJqdF9fWHJQdw?oc=5",
+        "source": "華視新聞網",
+        "published_at": "2026-12-25T08:17:17+00:00"
       }
     ],
     "technology": [
       {
-        "title": "美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBReDlGT1RYcHZ0QnNwbXpKYnQyQlI5c1ZSV1hpQm9TS3RYR1U0RUtHSlNoYjB5SG50emtDNmNjU2ZsR2kwNDdzQzRWUGVxdw?oc=5",
+        "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取 - iThome",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nVGYxck5ZWklmUGRGWUhLTG5GODF0WWZkSEM2enY1b05xTGR6b0x6aTRqOU5DSE5tbmpTUzNGVlVxNTBPN2Q5RXg4akpCUQ?oc=5",
         "source": "iThome",
-        "published_at": "2026-12-25T05:01:00+00:00"
+        "published_at": "2026-12-25T09:09:16+00:00"
       },
       {
         "title": "AI顛覆IT代工模式 印度軟體業轉向成果計價搶攻4,000億美元商機 - 商傳媒 - SUN MEDIA",
-        "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNelNCb0VwT3l1cWFTMHY1U3k0OTl3YWhHYllmZ2RpclJPX19vck1HZjgwek5FSmYwdVZ3MTNCQmJSRlBTVXhmWlIxMmtubm9zNU5kWlBDaDNzakhYVVBzMEQxMlp1QlVVLWQ4U25EV3VPTm5FQlc5aHJZd0xjNndLM0NfdU91eU40eVhiRklkeEhxbHB3RFZzUWZSVm00UzhPejBWRFh4T2FBdV9LS2p0VXJYQ0VNSkhmRThubTRxS3E0Y2p5bUREbnhUdG9wYzMwZUZNWVh2b3E3SGhfUTRhLThMcFZscWI2SWJLa1hhdUFGTUVhTjRPdU5kLXNNN2lLTGlMOXVZVWIyWUE4azRvVXVrUWNzdzVFeEFNVHV0RjNYX0lvSTR2MVl2eUR3VHNRc2J3Q0UwbDFFcDJGaVNxRW5sTmkzQmptcEJzQ2pLcG1KLTd3czNUOXZleFRvdFUxVTA5ZUJGck4weXROb0stbmFTVjhaSFcwNVFGQ2c5NjBUeGFSUkRPakNjaGdBeHRpVTlURW9B?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQSng4a2ZHemFRR0NES0N3MGY1WFRDekMzektxcnAxNWhvaUFCUGVycHBVeF8wRTZFdkFaNHVud2NhemFxb1NVSWpwWnVCUzktYVpMWlBqZW5wRlhFblFQc2RMejRCSXJtdF9FSkRyX2NrQndXZ0tTeTlGREhpQi1Tcjl6ejlFWWpPeWdGdEczWFEybTQ4Y09Da0E4RmhuNC1razRaNDQwN01zWk9qTmJhb2ZIejNSSkpzZnp0Um5pZDJKLTFBejIwdU9Fd1RQbW1sYVVuWFJMV1RiSjM5bUk0TndraGY2eGt0R3BGSG1uQzAxZFNDdk5kNThKSXk2eFFrcy1UZVBPQ2V4czJhR2J4TFQ2dlhHeThQaEZzSWhBdjljYUU1OUQxTHJVNVlYSHJwam5YTGI4VERyNy01V1dQQ2F0c0RoaVFQTXRRbXZZMEw1VEZVdWpuVW5nN3dWZUItb0ZJeld3RFRRUkVGMWR6ZHNWWjFlb3VDOFpCSkNnVS1MZzRpNFhZNXhBUmJlX3kwamZV?oc=5",
         "source": "商傳媒 - SUN MEDIA",
         "published_at": "2026-12-25T06:17:21+00:00"
       },
       {
-        "title": "財報出包、人力大洗牌！英IT大廠押注AI轉型 8個月減員2300人 - TVBS新聞",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyUDVFRGF0UGdlNC11cjJpa3NDd3EzdThtdkpJOHVuZDhESzF5RjhOUzFUZUdpYTNFTjZDNDU1WWZQOTIyVjNtVXJLd0tMeTg?oc=5",
-        "source": "TVBS新聞",
-        "published_at": "2026-12-25T03:03:00+00:00"
+        "title": "資安投資難防勒索攻擊 思科揭企業忽略網路分段等基本功 - 蕃新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aUTE5Ti1WaUxnMzVmZXNNX0xkY3BRUmZfNU1MeGpUYUpIR0g2VDRlTC1RSmhvUllhOE5mNjJVYXVwM2l6T1pYeVcxRWhUSzVteEE?oc=5",
+        "source": "蕃新聞",
+        "published_at": "2026-12-25T13:35:19+00:00"
+      },
+      {
+        "title": "AI 越強、資安越重要！加密科技產業迎新商機 - 經濟日報",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfU0dzMU5yb1kzV0Mza1ROT0JKM2tJNjk1bnl4RFk3WkotZUZ2eUpieEY1RmhkYzJrdHgwRUZ5dVhOUllxV0tiZUdmZmxLVU5BdDBjamEzN0tJQdIBX0FVX3lxTE1BWXcyeVRwbGNtQVRjcUtTOXdjallUdmhOZnVTX1YweDNCaVZLdHk5TEV4OElhTTRDUnEwVjI0T1BvU1J6U3FQeTc5WG5QYkFTaS1ZaDhfbmptbXZlYlJz?oc=5",
+        "source": "經濟日報",
+        "published_at": "2026-12-25T05:19:07+00:00"
+      },
+      {
+        "title": "Google公布AI代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一 - iThome",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fWjAzTzFMWHZOV25IeXBBSmpSY0tVRE15dENIODVRMXBuTllraDVxYlpPa05PME5PVlJUVHpNRDlNd09FMEZUYmxqZWYtZw?oc=5",
+        "source": "iThome",
+        "published_at": "2026-12-25T09:14:17+00:00"
       },
       {
         "title": "AI加速漏洞挖掘引爆資安混亂 保險業陷風險評估難題 - 品傳媒",
@@ -90,28 +102,16 @@
         "published_at": "2026-12-25T06:01:00+00:00"
       },
       {
-        "title": "Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14VlNtMl9tNzlNNGc3M3JKNk1tMkFUZ3hXVk1qWHg0NDdLcFcwY252c294Nmd1eGxJU2dpaHc4NGhoRlV0YU1BS1c1WkRMdw?oc=5",
-        "source": "iThome",
-        "published_at": "2026-12-25T00:26:47+00:00"
+        "title": "財報出包、人力大洗牌！英IT大廠押注AI轉型 8個月減員2300人 - TVBS新聞",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyUDVFRGF0UGdlNC11cjJpa3NDd3EzdThtdkpJOHVuZDhESzF5RjhOUzFUZUdpYTNFTjZDNDU1WWZQOTIyVjNtVXJLd0tMeTg?oc=5",
+        "source": "TVBS新聞",
+        "published_at": "2026-12-25T03:03:00+00:00"
       },
       {
-        "title": "Sam Altman呼籲美國設立聯邦機構監管前沿AI，直言模型部分面向已超越人類智慧 - mashdigi.com",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtdWQ5RWJlamp5NlllTGM0ekhxT3NucVBrME5fMVZTb0Vjd3A5WmhMOU5pRUN4N2J5bGszSF9OVWhFUzFOTVA3VFlPWXk4cEpQU2toZ2tucVQ2TTZNSVViaGk0UlZ2SzlrTlc1a3hn?oc=5",
-        "source": "mashdigi.com",
-        "published_at": "2026-12-24T18:07:20+00:00"
-      },
-      {
-        "title": "駭客鎖定備份系統下手 資安專家籲列最高防護與離線隔離 - 蕃新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wb0FtSTZ2UVhEVGdRWWg5OFRRc0tiRVFHNE9laG5od1ZVUU9pWjRlSDl5OS1zNHlRNUgzelBSaWdyV3FyakRMYV9TLWZUdnFWbFE?oc=5",
-        "source": "蕃新聞",
-        "published_at": "2026-12-24T21:07:17+00:00"
-      },
-      {
-        "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLTlKSkQ0QklpZmZpOE1XZ08zU1RlM0tWOXNEMHY2LTc1aXl0MjE1Z2JUeDZkYndCMmg4ak9wVzZkU21qbEZKaWpnSWZKZjdYTy1MRTZGSGpoVndaelNENktHNjUtUEVvalBZWW9QZ2RnYmYxT3FwM0VHclFMOG9objNWMHE2ZVFmNi1TSjVB?oc=5",
-        "source": "CMoney投資網誌",
-        "published_at": "2026-12-24T14:00:31+00:00"
+        "title": "臺北市政府公布人工智慧作業指引 增訂代理式AI與資料品質規範 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOSjdfS2ZGUDc5V3lKRlNwQ294dXRNaG1jNTFxV3FTM0syQmJXY29aT0NGaDdGNTZPMjJvd0dSaFl0QXJmSVpoVXJFMFFjUHdoTVhldzJQUEFwdUh5ampRTTBfM1NZZkJza2YtZWRFbExwbXJWUEIwNGlrWFBaZnM2QTJTNHlLNU5YbTdMbV8tQnYxcllkc2Q0V2djbHdmdXk5NC1BZ3lvSkY1cUFlWHc1ZkJab2g5cDNSdlo2bXB0b1N5NzVDUm1yTGtHaXhmRjNhRnJ2YVg0VlZZTjVCYzBqUmxrT0UzUERRWWVZRFFtWkNfQUE0S0tSTWUtZ2swOGFvWElweC13b2xaa2d4alphQ2NEY05KSjZVaktHR1hiVElHaVJnYVZ5V0MyZ0ktOE5hZmdxQ3RXVU5FVVlHSUJTMGQ3QWtPQUgxYmpEWFdZaEFZRnF4VzRlNzllZUdaVkd1QldvUGtJTFFwdDVhY0pFc1dqNThkUG41Vk1VQ3NrZldMUUdHUUNPNU03VWRjWVk?oc=5",
+        "source": "LIFE 生活網",
+        "published_at": "2026-12-25T06:49:56+00:00"
       }
     ],
     "finance": [
@@ -128,48 +128,139 @@
         "published_at": "2026-12-25T05:56:22+00:00"
       },
       {
+        "title": "美中延長貿易休戰亞股收盤互有漲跌| 全球財經| 全球 - UDN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5weGRPOHk0Z0xMZk42emNQaWtLS28zNmQ3RjNmUFhRR3dDLWFaNHVEZThpaXE4VXFzTVIwdkw3QTMzaTFMaWpYNWhmdEhMMUla?oc=5",
+        "source": "UDN",
+        "published_at": "2026-12-25T09:11:21+00:00"
+      },
+      {
         "title": "美股經歷動盪一年 華爾街對2027展望出現明顯分歧 - 自由財經",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tTFRSZUM4TjBPX0RLWkZHOFhHM1dIcG5USmlsVmNRM0lyYWFzcEExUy1GZjIxYTV4U1RYOThsS2ZUdW05ZTR5Y3RBTDhibjNqby1EQzlhc1hKRVpDMFpv0gFkQVVfeXFMT2ZMWW1KTUstOUw0UXFPNXdKeDQwbl91Z3M2RHBYSmFYemlUd1NZb3NNdXNLVV9TNzFGNW9RZEpWbnVyU2RxdTdEWVg1MnJZMkEwTU9rNUNLLTNTODgwUk5Tb0FRSA?oc=5",
         "source": "自由財經",
         "published_at": "2026-12-25T01:41:29+00:00"
       },
       {
-        "title": "美股明年9,000還是7,000點？華爾街多空差近三成AI盛宴面臨兩大考驗| 全球財經| 全球 - UDN",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13Tnh4VG5seXNWSEJBOXU3ZVE1OG11WGtZYlQtWlRxVDlsejRRbUI5YWxsbzEwU1d6MVRnbWN6UmlBOHRvRUtYUUQxWFNUcEdm?oc=5",
-        "source": "UDN",
-        "published_at": "2026-12-24T23:34:05+00:00"
+        "title": "2026年財經十大新聞 AI牽動全球政經局勢 - 大紀元",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WeEw3bDlhdjJLdzRUX1c3N3FGaGJoVkNRbkZxaU9zMmRQVlZ6czdfOGZJcGFrclVuejNodUZpcVRDMHdMVHp5R2xsQWpSVWcta2w5N0RPZ0Q5MGQycGEyeHFR0gFnQVVfeXFMTnhwUVQzLUpBc0FnVHFKejNqcUdLNlhuWnRfdlFCVV92UmF1ck5sN3ZHdmo2WjVXRVFkVDNzV2ZDeEdjU3Q5MjV3NldrS0JaYnZ5QTFaRE5EU3ZtT2VJNjZ6M296Z1c2QQ?oc=5",
+        "source": "大紀元",
+        "published_at": "2026-12-25T15:00:00+00:00"
+      },
+      {
+        "title": "美中貿易休戰難敵晶片禁令隱憂 亞洲股市走勢分歧 - 民視財經網",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fNms1VWh4RjBZcndFcXJpWi1ZcVY4NzI1ZU9ZVEhnR2F3NXdsWmpONEJBblU4U3QzSmxERndfRjRwVnVIRjRibnhMNG9wNE5rTGV1eVRpT3M5M0Yxb1RkTTRJdnRxdw?oc=5",
+        "source": "民視財經網",
+        "published_at": "2026-12-25T09:04:29+00:00"
       },
       {
         "title": "瑞·達利歐：泡沫、衝突與AI同時逼近，錢該怎麼投？ 文摘 - 鉅亨號",
         "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uUUFabmVRRFBfNVhhM0s1Q01MMHU1Mzk0MjdDYkhEZDdDb25qb2ZRX3NqTnNzM3NzYTJwcW15Yk1UaDI5MnplNA?oc=5",
         "source": "鉅亨號",
-        "published_at": "2026-12-25T07:46:23+00:00"
+        "published_at": "2026-12-25T09:00:00+00:00"
       },
       {
-        "title": "Yahoo 財經 - 即時股票市場消息、報價、商業及財經新聞 - Yahoo 財經",
-        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9SbFRCY3JTNTNYQ0pIVXhjMTZaS2NDQzg1Q09tak9zYVphZksxZDg4ZXV4SEdDTWswYW9PeW9hYkY3Snc?oc=5",
-        "source": "Yahoo 財經",
-        "published_at": "2026-12-25T04:21:24+00:00"
-      },
-      {
-        "title": "怕2027經濟衰退？巴菲特名言早劇透 美媒揭46年鐵律：別急著賣 - TVBS新聞",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVSWhuTDhtQmFkU19hUjdxb1lZTWx3UXJmS05zQVhodWl2dlpJUUk0SjlhdExYSS1QT1NObXBGdEhjSGdzSmVtZUV3VGlwd2c?oc=5",
-        "source": "TVBS新聞",
-        "published_at": "2026-12-25T02:02:00+00:00"
-      },
-      {
-        "title": "財經觀察/美股明年方向關注AI投資增與減\\李耀華- 經濟 - 大公文匯網",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUc1QwQjlpRjhjY3BTeXFYQW5JcENDd3ZubVRRQU9VUC1BTDNmdXNTSEpYVjZkQm9menVWSjE2aThaaWFaMnFxeWVlOVhjQmhPN2NoOU5hcEh4b2hkM0d6aUhFRDl1OFhrR1FaemxtQmhBUFp4?oc=5",
-        "source": "大公文匯網",
-        "published_at": "2026-12-24T20:22:25+00:00"
+        "title": "美中貿易戰休兵再延半年：全球經濟迎來喘息，台灣是機會還是挑戰？ - vocus.cc",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBYVhxZjk2SFd6VmRLWk9UM2ZJQjJrdXNUdVhCLURTZ3dQNlpQTFBQZ3lhbUZMci1MUm5jTFh6dW8wdzFBdFFmY25LVGZFZTRHaEFpRXFNQzlKLVVLM3fSAWNBVV95cUxNb2Nzd3JLQ3F5N2lPS3E2RWFaeEVJbEhENWJ2N2FZLUJxak90bEstN3ozd09uWjdIOUxqVUJVVjk2RloyRXgzTDItRkxiMC1jU0M0Z0JBZkdGdnRiN1RkbHNFTnM?oc=5",
+        "source": "vocus.cc",
+        "published_at": "2026-12-25T08:29:18+00:00"
       }
     ],
     "stormnews": [],
     "space": []
   },
   "quakes": {
-    "count": 27,
+    "count": 32,
     "points": [
+      {
+        "lat": 19.3443336486816,
+        "lon": -155.122665405273,
+        "mag": 3,
+        "kind": "quake",
+        "title": "13 km S of Fern Forest, Hawaii"
+      },
+      {
+        "lat": 59.576,
+        "lon": -139.01,
+        "mag": 3.7,
+        "kind": "quake",
+        "title": "40 km E of Yakutat, Alaska"
+      },
+      {
+        "lat": 59.6,
+        "lon": -139.1,
+        "mag": 4.1,
+        "kind": "quake",
+        "title": "35 km E of Yakutat, Alaska"
+      },
+      {
+        "lat": 59.526,
+        "lon": -139.073,
+        "mag": 4,
+        "kind": "quake",
+        "title": "37 km E of Yakutat, Alaska"
+      },
+      {
+        "lat": 56.292,
+        "lon": -156.582,
+        "mag": 2.6,
+        "kind": "quake",
+        "title": "112 km E of Chignik, Alaska"
+      },
+      {
+        "lat": 13.787,
+        "lon": -93.2365,
+        "mag": 4.9,
+        "kind": "quake",
+        "title": "135 km SW of Puerto Madero, Mexico"
+      },
+      {
+        "lat": 57.634,
+        "lon": -150.989,
+        "mag": 2.7,
+        "kind": "quake",
+        "title": "77 km E of Chiniak, Alaska"
+      },
+      {
+        "lat": -56.0527,
+        "lon": -27.7758,
+        "mag": 5,
+        "kind": "quake",
+        "title": "South Sandwich Islands region"
+      },
+      {
+        "lat": 32.3577,
+        "lon": -104.6614,
+        "mag": 3.2,
+        "kind": "quake",
+        "title": "33 km NW of Whites City, New Mexico"
+      },
+      {
+        "lat": -8.9773,
+        "lon": 158.1527,
+        "mag": 5.1,
+        "kind": "quake",
+        "title": "173 km ESE of Gizo, Solomon Islands"
+      },
+      {
+        "lat": 54.586,
+        "lon": -160.224,
+        "mag": 3.2,
+        "kind": "quake",
+        "title": "85 km SSE of Sand Point, Alaska"
+      },
+      {
+        "lat": 25.7479,
+        "lon": 124.7601,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "117 km NNW of Hirara, Japan"
+      },
+      {
+        "lat": 51.617,
+        "lon": -173.739,
+        "mag": 3.4,
+        "kind": "quake",
+        "title": "71 km SSE of Atka, Alaska"
+      },
       {
         "lat": 59.808,
         "lon": -152.574,
@@ -204,6 +295,13 @@
         "mag": 2.67,
         "kind": "quake",
         "title": "5 km NNE of Villalba, Puerto Rico"
+      },
+      {
+        "lat": 51.44,
+        "lon": 176.878,
+        "mag": 4.3,
+        "kind": "quake",
+        "title": "297 km ESE of Attu Station, Alaska"
       },
       {
         "lat": 40.5110015869141,
@@ -248,6 +346,13 @@
         "title": "2 km S of Yamato, Japan"
       },
       {
+        "lat": 53.266,
+        "lon": -160.53,
+        "mag": 3.5,
+        "kind": "quake",
+        "title": "230 km S of Sand Point, Alaska"
+      },
+      {
         "lat": 58.404,
         "lon": -150.801,
         "mag": 2.7,
@@ -269,6 +374,13 @@
         "title": "Southwest Indian Ridge"
       },
       {
+        "lat": 50.176,
+        "lon": 179.96,
+        "mag": 3.6,
+        "kind": "quake",
+        "title": "Rat Islands, Aleutian Islands, Alaska"
+      },
+      {
         "lat": -5.5214,
         "lon": 152.1982,
         "mag": 5.1,
@@ -281,991 +393,10 @@
         "mag": 2.5,
         "kind": "quake",
         "title": "63 km W of Ninilchik, Alaska"
-      },
-      {
-        "lat": 32.3667,
-        "lon": 76.39,
-        "mag": 5,
-        "kind": "quake",
-        "title": "17 km NNE of Dharamsala, India"
-      },
-      {
-        "lat": 57.957,
-        "lon": -159.428,
-        "mag": 2.6,
-        "kind": "quake",
-        "title": "110 km SSW of Clarks Point, Alaska"
-      },
-      {
-        "lat": -49.758,
-        "lon": 125.5391,
-        "mag": 4.5,
-        "kind": "quake",
-        "title": "western Indian-Antarctic Ridge"
-      },
-      {
-        "lat": 17.9368333333333,
-        "lon": -66.842,
-        "mag": 2.85,
-        "kind": "quake",
-        "title": "6 km SSW of Indios, Puerto Rico"
-      },
-      {
-        "lat": -35.4832,
-        "lon": -71.3057,
-        "mag": 4.5,
-        "kind": "quake",
-        "title": "17 km ENE of San Clemente, Chile"
-      },
-      {
-        "lat": 5.6923,
-        "lon": 126.344,
-        "mag": 5.3,
-        "kind": "quake",
-        "title": "76 km SSE of Pondaguitan, Philippines"
-      },
-      {
-        "lat": 62.063,
-        "lon": -148.428,
-        "mag": 2.6,
-        "kind": "quake",
-        "title": "29 km N of Chickaloon, Alaska"
-      },
-      {
-        "lat": -2.1893,
-        "lon": 98.8987,
-        "mag": 5.2,
-        "kind": "quake",
-        "title": "78 km WSW of Tuapejat, Indonesia"
-      },
-      {
-        "lat": -2.9078,
-        "lon": 136.3705,
-        "mag": 4.4,
-        "kind": "quake",
-        "title": "108 km ENE of Nabire, Indonesia"
-      },
-      {
-        "lat": 33.56183,
-        "lon": -118.34767,
-        "mag": 3.1,
-        "kind": "quake",
-        "title": "20 km SSW of San Pedro, CA"
-      },
-      {
-        "lat": -25.8638,
-        "lon": 179.2782,
-        "mag": 5,
-        "kind": "quake",
-        "title": "south of the Fiji Islands"
       }
     ]
   },
-  "events": {
-    "count": 150,
-    "points": [
-      {
-        "lat": -14.9,
-        "lon": -148.9,
-        "kind": "event",
-        "title": "Tropical Cyclone 08P"
-      },
-      {
-        "lat": 31.12416667,
-        "lon": -93.79166667,
-        "kind": "event",
-        "title": "Prescribed Fire Rx Newton 0510, Newton, Texas"
-      },
-      {
-        "lat": 29.692123,
-        "lon": -93.939825,
-        "kind": "event",
-        "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas"
-      },
-      {
-        "lat": 28.91415,
-        "lon": -95.566083,
-        "kind": "event",
-        "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas"
-      },
-      {
-        "lat": 28.761167,
-        "lon": -95.822778,
-        "kind": "event",
-        "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas"
-      },
-      {
-        "lat": 29.098483,
-        "lon": -95.271117,
-        "kind": "event",
-        "title": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas"
-      },
-      {
-        "lat": 38.001956,
-        "lon": -106.524031,
-        "kind": "event",
-        "title": "Prescribed Fire RX - Spruce 2, Saguache, Colorado"
-      },
-      {
-        "lat": 38.032249,
-        "lon": -106.37187,
-        "kind": "event",
-        "title": "Prescribed Fire RX - Spruce Stewardship Sub 1, Saguache, Colorado"
-      },
-      {
-        "lat": 32.871133,
-        "lon": -114.455283,
-        "kind": "event",
-        "title": "Wildfire Marsh 2, Yuma, Arizona"
-      },
-      {
-        "lat": 48.41652,
-        "lon": -117.206955,
-        "kind": "event",
-        "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington"
-      },
-      {
-        "lat": 48.808126,
-        "lon": -117.531232,
-        "kind": "event",
-        "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington"
-      },
-      {
-        "lat": 37.509806,
-        "lon": -106.603477,
-        "kind": "event",
-        "title": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado"
-      },
-      {
-        "lat": 2.781,
-        "lon": 125.407,
-        "kind": "event",
-        "title": "Karangtang Volcano, Indonesia"
-      },
-      {
-        "lat": 29.15425,
-        "lon": -95.2637,
-        "kind": "event",
-        "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas"
-      },
-      {
-        "lat": 44.140261,
-        "lon": -116.191438,
-        "kind": "event",
-        "title": "Prescribed Fire RX UPPER SHIRTS, Boise, Idaho"
-      },
-      {
-        "lat": 48.44989,
-        "lon": -117.212877,
-        "kind": "event",
-        "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington"
-      },
-      {
-        "lat": 37.0913,
-        "lon": -83.505467,
-        "kind": "event",
-        "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky"
-      },
-      {
-        "lat": 31.0263,
-        "lon": -86.753737,
-        "kind": "event",
-        "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama"
-      },
-      {
-        "lat": 42.936235,
-        "lon": -118.710841,
-        "kind": "event",
-        "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon"
-      },
-      {
-        "lat": 29.156017,
-        "lon": -95.249783,
-        "kind": "event",
-        "title": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas"
-      },
-      {
-        "lat": -19.532,
-        "lon": 169.447,
-        "kind": "event",
-        "title": "Yasur Volcano, Vanuatu"
-      },
-      {
-        "lat": 33.877067,
-        "lon": -85.567703,
-        "kind": "event",
-        "title": "Wildfire Dugger, Cleburne, Alabama"
-      },
-      {
-        "lat": -6.1009,
-        "lon": 105.4233,
-        "kind": "event",
-        "title": "Krakatau Volcano, Indonesia"
-      },
-      {
-        "lat": 34.478889,
-        "lon": -89.405333,
-        "kind": "event",
-        "title": "Wildfire Bagley, Lafayette, Mississippi"
-      },
-      {
-        "lat": 42.8927838,
-        "lon": -88.5082286,
-        "kind": "event",
-        "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin"
-      },
-      {
-        "lat": 38.313617,
-        "lon": -79.791367,
-        "kind": "event",
-        "title": "Wildfire Little Ridge, Highland, Virginia"
-      },
-      {
-        "lat": 37.8422,
-        "lon": -79.862117,
-        "kind": "event",
-        "title": "Wildfire White Oak Flat, Alleghany, Virginia"
-      },
-      {
-        "lat": -22.846,
-        "lon": -176.43,
-        "kind": "event",
-        "title": "Pelorus Reef Volcano, Tonga"
-      },
-      {
-        "lat": 36.36301667,
-        "lon": -82.7985,
-        "kind": "event",
-        "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee"
-      },
-      {
-        "lat": 28.762433,
-        "lon": -95.80795,
-        "kind": "event",
-        "title": "Prescribed Fire 2027 TXTMR HFR RX, Matagorda, Texas"
-      },
-      {
-        "lat": 28.762433,
-        "lon": -95.80795,
-        "kind": "event",
-        "title": "Prescribed Fire BBR FY 27 Hunter RX, Matagorda, Texas"
-      },
-      {
-        "lat": 32.945935,
-        "lon": -87.347136,
-        "kind": "event",
-        "title": "Prescribed Fire OAK Compartment 29 RX, Bibb, Alabama"
-      },
-      {
-        "lat": 43.0403647,
-        "lon": -88.3992015,
-        "kind": "event",
-        "title": "Prescribed Fire rx-Lapham Good Oak 2026, Waukesha, Wisconsin"
-      },
-      {
-        "lat": 38.619383,
-        "lon": -120.50025,
-        "kind": "event",
-        "title": "Prescribed Fire STEELY MILL RX, El Dorado, California"
-      },
-      {
-        "lat": 47.122717,
-        "lon": -114.752017,
-        "kind": "event",
-        "title": "Prescribed Fire RX D7 Second Skinny Landings, Mineral, Montana"
-      },
-      {
-        "lat": 35.050444,
-        "lon": -111.578139,
-        "kind": "event",
-        "title": "Prescribed Fire Elk/Clark Piles RX, Coconino, Arizona"
-      },
-      {
-        "lat": 31.099822,
-        "lon": -89.159329,
-        "kind": "event",
-        "title": "Wildfire Range 47, Forrest, Mississippi"
-      },
-      {
-        "lat": 31.119783,
-        "lon": -89.079783,
-        "kind": "event",
-        "title": "Wildfire 201W, Perry, Mississippi"
-      },
-      {
-        "lat": 42.9241779,
-        "lon": -88.4829256,
-        "kind": "event",
-        "title": "Prescribed Fire rx-Northern Scuppernong, Waukesha, Wisconsin"
-      },
-      {
-        "lat": 48.402056,
-        "lon": -117.533129,
-        "kind": "event",
-        "title": "Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington"
-      },
-      {
-        "lat": 34.49329,
-        "lon": -89.421184,
-        "kind": "event",
-        "title": "Prescribed Fire Holly Springs 119-1 &amp; 84-2 RX, Lafayette, Mississippi"
-      },
-      {
-        "lat": 31.130069,
-        "lon": -89.063853,
-        "kind": "event",
-        "title": "Wildfire Red Hill, Perry, Mississippi"
-      },
-      {
-        "lat": 32.425,
-        "lon": -89.5974,
-        "kind": "event",
-        "title": "Prescribed Fire Bienville CPT 29 Sub 2 RX, Scott, Mississippi"
-      },
-      {
-        "lat": 32.446972,
-        "lon": -85.653222,
-        "kind": "event",
-        "title": "Prescribed Fire TSK Compartment 6 RX, Macon, Alabama"
-      },
-      {
-        "lat": 40.31,
-        "lon": -111.2668,
-        "kind": "event",
-        "title": "Prescribed Fire Strawberry RX, Wasatch, Utah"
-      },
-      {
-        "lat": 33.747313,
-        "lon": -83.259363,
-        "kind": "event",
-        "title": "Prescribed Fire Compartment 170 RX, Greene, Georgia"
-      },
-      {
-        "lat": 48.387611,
-        "lon": -117.618779,
-        "kind": "event",
-        "title": "Prescribed Fire 3R RX - ROCKY MP, Stevens, Washington"
-      },
-      {
-        "lat": 44.318717,
-        "lon": -106.93255,
-        "kind": "event",
-        "title": "Wildfire FOOT CREEK, Johnson, Wyoming"
-      },
-      {
-        "lat": -7.942,
-        "lon": 112.95,
-        "kind": "event",
-        "title": "Tengger Caldera Volcano, Indonesia"
-      },
-      {
-        "lat": 40.511329,
-        "lon": -110.943493,
-        "kind": "event",
-        "title": "Prescribed Fire Cold Springs RX, Wasatch, Utah"
-      },
-      {
-        "lat": 44.330583,
-        "lon": -71.031283,
-        "kind": "event",
-        "title": "Wildfire Wild River, Coos, New Hampshire"
-      },
-      {
-        "lat": 35.266667,
-        "lon": -111.616667,
-        "kind": "event",
-        "title": "Prescribed Fire Dry Lake Hills Piles RX, Coconino, Arizona"
-      },
-      {
-        "lat": -37.52,
-        "lon": 177.18,
-        "kind": "event",
-        "title": "Whakaari/White Island Volcano, New Zealand"
-      },
-      {
-        "lat": 34.513944,
-        "lon": -111.262694,
-        "kind": "event",
-        "title": "Prescribed Fire McCarty Piles RX, Coconino, Arizona"
-      },
-      {
-        "lat": 35.283333,
-        "lon": -111.666667,
-        "kind": "event",
-        "title": "Prescribed Fire Freidland-Chimney Piles RX, Coconino, Arizona"
-      },
-      {
-        "lat": 48.532726,
-        "lon": -119.055205,
-        "kind": "event",
-        "title": "Prescribed Fire TON RX - BAILEY LOST HP, Okanogan, Washington"
-      },
-      {
-        "lat": 31.085833,
-        "lon": -89.097783,
-        "kind": "event",
-        "title": "Wildfire South Tank Trail, Perry, Mississippi"
-      },
-      {
-        "lat": 48.402056,
-        "lon": -117.533129,
-        "kind": "event",
-        "title": "Prescribed Fire 3R RX - DRUMMOND MP, Stevens, Washington"
-      },
-      {
-        "lat": 35.259781,
-        "lon": -111.835978,
-        "kind": "event",
-        "title": "Prescribed Fire Walker Hill 3 Piles RX, Coconino, Arizona"
-      },
-      {
-        "lat": 34.545833,
-        "lon": -111.315915,
-        "kind": "event",
-        "title": "Prescribed Fire Brie Slash Piles RX, Coconino, Arizona"
-      },
-      {
-        "lat": 35.017139,
-        "lon": -111.639444,
-        "kind": "event",
-        "title": "Prescribed Fire Newman 3 Piles RX, Coconino, Arizona"
-      },
-      {
-        "lat": 50.324,
-        "lon": 155.461,
-        "kind": "event",
-        "title": "Chikurachki Volcano, Russia"
-      },
-      {
-        "lat": 48.675381,
-        "lon": -118.561685,
-        "kind": "event",
-        "title": "Prescribed Fire REP RX - WALKER HP, Ferry, Washington"
-      },
-      {
-        "lat": 37.748,
-        "lon": 14.999,
-        "kind": "event",
-        "title": "Etna Volcano, Italy"
-      },
-      {
-        "lat": 31.099,
-        "lon": -89.161,
-        "kind": "event",
-        "title": "Wildfire Range  47B, Forrest, Mississippi"
-      },
-      {
-        "lat": 30.4952778,
-        "lon": -82.8577778,
-        "kind": "event",
-        "title": "Wildfire BEE HAVEN (2) (24-06), Hamilton, Florida"
-      },
-      {
-        "lat": 34.962583,
-        "lon": -111.657083,
-        "kind": "event",
-        "title": "Prescribed Fire Frog Tank 2 Piles RX, Coconino, Arizona"
-      },
-      {
-        "lat": 36.948746,
-        "lon": -84.376511,
-        "kind": "event",
-        "title": "Prescribed Fire STE - Goodin Ridge RX, McCreary, Kentucky"
-      },
-      {
-        "lat": 47.2780556,
-        "lon": -114.5861111,
-        "kind": "event",
-        "title": "Wildfire Bras, Sanders, Montana"
-      },
-      {
-        "lat": 38.819722,
-        "lon": -123.188056,
-        "kind": "event",
-        "title": "Wildfire COOLEY, Mendocino, California"
-      },
-      {
-        "lat": 33.47965118,
-        "lon": -117.63483,
-        "kind": "event",
-        "title": "Wildfire NORTE, Orange, California"
-      },
-      {
-        "lat": 30.57111111,
-        "lon": -94.72916667,
-        "kind": "event",
-        "title": "Prescribed Fire Rx Polk 9275, Polk, Texas"
-      },
-      {
-        "lat": 33.34329,
-        "lon": -117.40938,
-        "kind": "event",
-        "title": "Wildfire HENDERSON, San Diego, California"
-      },
-      {
-        "lat": 35.016667,
-        "lon": -111.65,
-        "kind": "event",
-        "title": "Prescribed Fire Newman 2 Piles RX, Coconino, Arizona"
-      },
-      {
-        "lat": 35.016667,
-        "lon": -111.65,
-        "kind": "event",
-        "title": "Prescribed Fire Newman Piles RX, Coconino, Arizona"
-      },
-      {
-        "lat": 44.025847,
-        "lon": -118.766432,
-        "kind": "event",
-        "title": "Prescribed Fire Jane 102 RX, Harney, Oregon"
-      },
-      {
-        "lat": 41.300685,
-        "lon": -123.540573,
-        "kind": "event",
-        "title": "Prescribed Fire SRF 2026 Rx Implementation, Humboldt, California"
-      },
-      {
-        "lat": 42.337217,
-        "lon": -114.102967,
-        "kind": "event",
-        "title": "Wildfire Buckhorn 2, Cassia, Idaho"
-      },
-      {
-        "lat": 44.7516,
-        "lon": -107.2199,
-        "kind": "event",
-        "title": "Wildfire PK, Sheridan, Wyoming"
-      },
-      {
-        "lat": 35.69875,
-        "lon": -118.418,
-        "kind": "event",
-        "title": "Wildfire CYRUS, Kern, California"
-      },
-      {
-        "lat": 36.73752,
-        "lon": -112.185988,
-        "kind": "event",
-        "title": "Prescribed Fire Bridger Trail Unit - KPERP Rx NKRD CY26, Coconino, Arizona"
-      },
-      {
-        "lat": -74.01,
-        "lon": -131.38,
-        "kind": "event",
-        "title": "Iceberg B52"
-      },
-      {
-        "lat": 46.63331342,
-        "lon": -88.16960353,
-        "kind": "event",
-        "title": "Wildfire Craig Lake 1, Baraga, Michigan"
-      },
-      {
-        "lat": 36.754175,
-        "lon": -112.214205,
-        "kind": "event",
-        "title": "Prescribed Fire COOPER UNIT - KPERP RX NKRD  CY26, Coconino, Arizona"
-      },
-      {
-        "lat": 31.124246,
-        "lon": -86.526643,
-        "kind": "event",
-        "title": "Prescribed Fire CON BSE13 RX, Covington, Alabama"
-      },
-      {
-        "lat": 43.9,
-        "lon": -114.2,
-        "kind": "event",
-        "title": "Prescribed Fire Bartlett Creek RX, Custer, Idaho"
-      },
-      {
-        "lat": 41.02195,
-        "lon": -115.20765,
-        "kind": "event",
-        "title": "Wildfire Jones, Elko, Nevada"
-      },
-      {
-        "lat": 46.930733,
-        "lon": -113.615933,
-        "kind": "event",
-        "title": "Prescribed Fire RX MFD Morrison Peak, Missoula, Montana"
-      },
-      {
-        "lat": 40.4646,
-        "lon": -111.058383,
-        "kind": "event",
-        "title": "Prescribed Fire West Fork RX, Wasatch, Utah"
-      },
-      {
-        "lat": 34.561835,
-        "lon": -118.40183,
-        "kind": "event",
-        "title": "Wildfire BOUQUET, Los Angeles, California"
-      },
-      {
-        "lat": -4.08,
-        "lon": 145.037,
-        "kind": "event",
-        "title": "Manam Volcano, Papua New Guinea"
-      },
-      {
-        "lat": 33.447133,
-        "lon": -109.401883,
-        "kind": "event",
-        "title": "Prescribed Fire D3 Bear RX, Greenlee, Arizona"
-      },
-      {
-        "lat": 39.539067,
-        "lon": -119.987683,
-        "kind": "event",
-        "title": "Wildfire Bull, Washoe, Nevada"
-      },
-      {
-        "lat": 35.116944,
-        "lon": -112.266889,
-        "kind": "event",
-        "title": "Prescribed Fire McCRAKEN RX-WRD CY26, Coconino, Arizona"
-      },
-      {
-        "lat": 35.403321,
-        "lon": -111.909179,
-        "kind": "event",
-        "title": "Prescribed Fire KENDRICK RX-WRD CY26, Coconino, Arizona"
-      },
-      {
-        "lat": 45.701354,
-        "lon": -117.251676,
-        "kind": "event",
-        "title": "Prescribed Fire Starvation 11A Rx, Wallowa, Oregon"
-      },
-      {
-        "lat": 26.286667,
-        "lon": -98.692222,
-        "kind": "event",
-        "title": "Wildfire SAN FRANCISCO 2, Starr, Texas"
-      },
-      {
-        "lat": 46.0322,
-        "lon": -118.8588,
-        "kind": "event",
-        "title": "Wildfire Hatch Grade, Walla Walla, Washington"
-      },
-      {
-        "lat": 26.1341667,
-        "lon": -80.5952778,
-        "kind": "event",
-        "title": "Wildfire 3 ALPHA SIERRA, Broward, Florida"
-      },
-      {
-        "lat": 35.281778,
-        "lon": -111.847278,
-        "kind": "event",
-        "title": "Prescribed Fire Walker Hill Piles RX, Coconino, Arizona"
-      },
-      {
-        "lat": 30.76633,
-        "lon": -100.49806,
-        "kind": "event",
-        "title": "Wildfire Rafter 4B, Schleicher, Texas"
-      },
-      {
-        "lat": 46.253671,
-        "lon": -119.470139,
-        "kind": "event",
-        "title": "Wildfire SECOND STREET, Benton, Washington"
-      },
-      {
-        "lat": 44.1182,
-        "lon": -118.7167,
-        "kind": "event",
-        "title": "Prescribed Fire Wolf A RX, Grant, Oregon"
-      },
-      {
-        "lat": 46.2447,
-        "lon": -111.7702,
-        "kind": "event",
-        "title": "Prescribed Fire Bonanza Ridge RX, Broadwater, Montana"
-      },
-      {
-        "lat": 31.052583,
-        "lon": -88.83785,
-        "kind": "event",
-        "title": "Wildfire Merit Creek, Greene, Mississippi"
-      },
-      {
-        "lat": 46.735,
-        "lon": -111.726667,
-        "kind": "event",
-        "title": "Prescribed Fire Kelly Gulch RX, Lewis and Clark, Montana"
-      },
-      {
-        "lat": 32.858241,
-        "lon": -91.989455,
-        "kind": "event",
-        "title": "Wildfire Round Prarie, Morehouse, Louisiana"
-      },
-      {
-        "lat": 36.601661,
-        "lon": -118.9721,
-        "kind": "event",
-        "title": "Prescribed Fire CRAWFORD CORRAL RX, Tulare, California"
-      },
-      {
-        "lat": 41.4797,
-        "lon": -112.314683,
-        "kind": "event",
-        "title": "Prescribed Fire Bear River MBR Unit 2c RX, Box Elder, Utah"
-      },
-      {
-        "lat": 34.43545,
-        "lon": -110.9112,
-        "kind": "event",
-        "title": "Prescribed Fire D2 Dye RX, Coconino, Arizona"
-      },
-      {
-        "lat": 34.446292,
-        "lon": -110.965566,
-        "kind": "event",
-        "title": "Prescribed Fire D2 Vincent RX, Coconino, Arizona"
-      },
-      {
-        "lat": 26.45826,
-        "lon": -98.712896,
-        "kind": "event",
-        "title": "Wildfire Breezy, Starr, Texas"
-      },
-      {
-        "lat": 39.394425,
-        "lon": -120.025216,
-        "kind": "event",
-        "title": "Wildfire FLORISTON, Nevada, California"
-      },
-      {
-        "lat": 30.957333,
-        "lon": -93.164867,
-        "kind": "event",
-        "title": "Prescribed Fire RX CALV BU 104-108, Vernon, Louisiana"
-      },
-      {
-        "lat": 29.9328492,
-        "lon": -100.3453084,
-        "kind": "event",
-        "title": "Wildfire Clark, Edwards, Texas"
-      },
-      {
-        "lat": 35.1580556,
-        "lon": -98.9880556,
-        "kind": "event",
-        "title": "Wildfire Calvary Creek, Washita, Oklahoma"
-      },
-      {
-        "lat": 30.54096369,
-        "lon": -100.7446997,
-        "kind": "event",
-        "title": "Wildfire Dry River, Sutton, Texas"
-      },
-      {
-        "lat": 27.7427778,
-        "lon": -80.7169444,
-        "kind": "event",
-        "title": "Wildfire BLUE LAKE, Indian River, Florida"
-      },
-      {
-        "lat": 32.42654762,
-        "lon": -98.93066189,
-        "kind": "event",
-        "title": "Wildfire Lobo, Eastland, Texas"
-      },
-      {
-        "lat": 37.5662,
-        "lon": -119.616167,
-        "kind": "event",
-        "title": "Wildfire DOME, Mariposa, California"
-      },
-      {
-        "lat": 33.5743333,
-        "lon": -92.5861667,
-        "kind": "event",
-        "title": "Wildfire Bunker Fire, Calhoun, Arkansas"
-      },
-      {
-        "lat": 31.848649,
-        "lon": -97.653304,
-        "kind": "event",
-        "title": "Wildfire Hydra, Bosque, Texas"
-      },
-      {
-        "lat": 34.4136111,
-        "lon": -96.1063889,
-        "kind": "event",
-        "title": "Wildfire Atoka Lake, Atoka, Oklahoma"
-      },
-      {
-        "lat": 34.2822222,
-        "lon": -95.3741667,
-        "kind": "event",
-        "title": "Wildfire Tram Trail, Pushmataha, Oklahoma"
-      },
-      {
-        "lat": 33.5744871,
-        "lon": -92.5862323,
-        "kind": "event",
-        "title": "Wildfire Bunker Fire, Calhoun, Arkansas"
-      },
-      {
-        "lat": 35.7588889,
-        "lon": -99.6561111,
-        "kind": "event",
-        "title": "Wildfire Black Kettle, Roger Mills, Oklahoma"
-      },
-      {
-        "lat": 45.5398,
-        "lon": -107.6275,
-        "kind": "event",
-        "title": "Wildfire Davis Coulee, Big Horn, Montana"
-      },
-      {
-        "lat": 34.156645,
-        "lon": -109.807526,
-        "kind": "event",
-        "title": "Prescribed Fire D7 Rhoton Seep RX, Apache, Arizona"
-      },
-      {
-        "lat": 34.225084,
-        "lon": -110.122144,
-        "kind": "event",
-        "title": "Prescribed Fire D7 Morgan Unit 5 RX, Navajo, Arizona"
-      },
-      {
-        "lat": 34.191317,
-        "lon": -109.720126,
-        "kind": "event",
-        "title": "Prescribed Fire D7 Butler West RX, Apache, Arizona"
-      },
-      {
-        "lat": 34.127578,
-        "lon": -109.811902,
-        "kind": "event",
-        "title": "Prescribed Fire D7 Brushy Mtn South RX, Apache, Arizona"
-      },
-      {
-        "lat": 34.210496,
-        "lon": -109.725244,
-        "kind": "event",
-        "title": "Prescribed Fire D7 Arab RX, Apache, Arizona"
-      },
-      {
-        "lat": 34.183939,
-        "lon": -109.821408,
-        "kind": "event",
-        "title": "Prescribed Fire D7 Apprentice RX, Apache, Arizona"
-      },
-      {
-        "lat": 33.7988,
-        "lon": -109.4382,
-        "kind": "event",
-        "title": "Prescribed Fire D6 Wallow West Unit 6 RX, Apache, Arizona"
-      },
-      {
-        "lat": 35.322764,
-        "lon": -98.236762,
-        "kind": "event",
-        "title": "Wildfire GRACEMONT, Caddo, Oklahoma"
-      },
-      {
-        "lat": 29.664158,
-        "lon": -94.158617,
-        "kind": "event",
-        "title": "Wildfire Star Lake, Jefferson, Texas"
-      },
-      {
-        "lat": 39.231856,
-        "lon": -123.002756,
-        "kind": "event",
-        "title": "Wildfire LUCAS, Lake, California"
-      },
-      {
-        "lat": 39.233117,
-        "lon": -123.003217,
-        "kind": "event",
-        "title": "Wildfire LUCAS, Lake, California"
-      },
-      {
-        "lat": 31.3738889,
-        "lon": -88.3208333,
-        "kind": "event",
-        "title": "Wildfire RAY COAKER, Washington, Alabama"
-      },
-      {
-        "lat": 34.840579,
-        "lon": -98.67792,
-        "kind": "event",
-        "title": "Wildfire MEERS, Comanche, Oklahoma"
-      },
-      {
-        "lat": 31.060181,
-        "lon": -98.653084,
-        "kind": "event",
-        "title": "Wildfire Kurk, San Saba, Texas"
-      },
-      {
-        "lat": 34.413611,
-        "lon": -97.5925,
-        "kind": "event",
-        "title": "Wildfire PINTO, Stephens, Oklahoma"
-      },
-      {
-        "lat": 41.95365,
-        "lon": -105.321617,
-        "kind": "event",
-        "title": "Wildfire Moonshine, Albany, Wyoming"
-      },
-      {
-        "lat": 26.3258333,
-        "lon": -80.4997222,
-        "kind": "event",
-        "title": "Wildfire S7, Broward, Florida"
-      },
-      {
-        "lat": 43.30421421,
-        "lon": -102.311123,
-        "kind": "event",
-        "title": "Wildfire Needles, Oglala Lakota, South Dakota"
-      },
-      {
-        "lat": 46.586036,
-        "lon": -104.927967,
-        "kind": "event",
-        "title": "Incident Complex Rattlesnake Complex, Prairie, Montana"
-      },
-      {
-        "lat": 41.517567,
-        "lon": -117.74215,
-        "kind": "event",
-        "title": "Emergency Stabilization BAER McConnell, Humboldt, Nevada"
-      },
-      {
-        "lat": 46.65069,
-        "lon": -104.83045,
-        "kind": "event",
-        "title": "Wildfire Ayers Pond, Prairie, Montana"
-      },
-      {
-        "lat": 46.48575,
-        "lon": -105.185017,
-        "kind": "event",
-        "title": "Wildfire Snow, Custer, Montana"
-      },
-      {
-        "lat": 35.5693,
-        "lon": -103.7858,
-        "kind": "event",
-        "title": "Wildfire Fowl, Harding, New Mexico"
-      }
-    ]
-  },
+  "events": null,
   "space_weather": null,
   "tornado": {
     "count": 0,
@@ -1275,39 +406,39 @@
     "cities": [
       {
         "name": "臺北",
-        "temp": 14.5,
+        "temp": 12.4,
         "cloud": 100,
-        "wind": 9.0
+        "wind": 8.0
       },
       {
         "name": "東京",
-        "temp": 5.1,
-        "cloud": 85,
-        "wind": 4.8
+        "temp": 2.9,
+        "cloud": 100,
+        "wind": 2.1
       },
       {
         "name": "紐約",
-        "temp": 9.0,
-        "cloud": 100,
-        "wind": 14.5
+        "temp": 2.8,
+        "cloud": 67,
+        "wind": 24.8
       },
       {
         "name": "多倫多",
-        "temp": -1.4,
-        "cloud": 0,
-        "wind": 30.3
+        "temp": -1.3,
+        "cloud": 100,
+        "wind": 30.4
       },
       {
         "name": "倫敦",
-        "temp": 12.6,
-        "cloud": 76,
-        "wind": 13.3
+        "temp": 13.3,
+        "cloud": 81,
+        "wind": 11.9
       },
       {
         "name": "雪梨",
-        "temp": 16.9,
-        "cloud": 100,
-        "wind": 35.8
+        "temp": 14.9,
+        "cloud": 32,
+        "wind": 11.8
       }
     ]
   },
