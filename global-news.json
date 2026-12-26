@@ -1,24 +1,48 @@
 {
-  "updated_at": "2026-12-26T03:13:21.143445+00:00",
+  "updated_at": "2026-12-26T10:26:48.265926+00:00",
   "source": "Google News RSS",
   "articles": [
     {
-      "title": "Video. Latest news bulletin | December 25th, 2026 – Evening - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORThUTVd6T2tlWDFfcHdSRHpBNVBERk9PbkVkWkF1Q2c0OGR0U0UtRzh0R2YxRlEyc1lVdDA4NU1BZTFVNTJCa285aGtBdzVmQUUxVVNaMWZzdU5hbTRkUzU4ZWdnYktaMGZYUl9UU2NuR0pzcWJkS2JlbGV2M3pwUUdfWDNXUGVtNGpPSjJHOHNaUEk?oc=5",
+      "title": "Video. Latest news bulletin | December 26th, 2026 – Morning - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaTdXQUJ2ZWlRNXk2NVNJazlsYWFfV0dSaVgtVUdKZ1VCUzl0NHI1Q2hwN1Q5UmVKdXBwWVdJci1FanJNZklTRXkxbDliZXo3U1F5OFlLSlUteGhfVFdlNlZmQlkydzltLW1fbDN6dG5PaFRyWlRZVWlWYXR6eDNQcmwtZHZqUGVDb2xiT1REbzJIODA?oc=5",
       "source": "Euronews.com",
-      "published_at": "2026-12-25T17:00:26+00:00"
+      "published_at": "2026-12-26T06:00:32+00:00"
     },
     {
-      "title": "'World's most luxurious plane': Trump unveils Qatari-donated 747 Air Force One - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3E2dEh1TWxoTDlOR1d5NnEyaHJXblpOZFhfRDdncFBBVGEtbTAtbXZld0VLdDJSYmZ3bnRPZVZtV215MEQ2dDhfZXBZV1lRSGRmcGZ0dHlPZnFWYnkwYVBWMmpFeklvZ2hmX1RjQnRHMDhSNjlqTy1PX0haTDEyMDZzRXZFeEpVY21FOGh5cXVmSmFkTkVvZjRSa9IBoAFBVV95cUxNckZKRUFXbE5EWktFV21FQ1VuWmJ0OFRUWmFHSDRaQnMxUl9uNDV1bkw5Ni1RajJ0RFdKWUdQTzhtWWhqSG10MEF1YTZ2UDZlWU1OZXNXV01IWW1Ea3YxeGNHdWlYZVpNUVFoVUh1ZS0yZV90WVF6T0tXbHZWcTFkMllxZERCQVgxN19tNGJQeWhRb09ld3U1X19tS2RKOGdK?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published_at": "2026-12-25T11:53:56+00:00"
+      "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqV0VCZWlNRXQ1aDhXY3ViRDBlR1N1X3ZFbURpV0JSRmszcEJzb1lSTEgydjBwVV9ITDlxbGtCcnZSWVFRdzNHU2FJQjR6NWNQLXdKbWhLS2ctZTRIWnc?oc=5",
+      "source": "朝日新聞",
+      "published_at": "2026-12-26T07:21:59+00:00"
+    },
+    {
+      "title": "How the world celebrated Christmas 2026 - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11UF8yY1dSVUF1VUJwQmlvX216clg1al93RDg2dVN5R2k3WFIwTmJHVkNPaU15ZEU2OUc1T3VCeU03WWdfOE9sT3h2T19MN1oteVhWbVpqVzRPaXp4U3l0MjhwODNBQVRoMlYyQk4wcmZZdUNaWnIxS0pB?oc=5",
+      "source": "CBS News",
+      "published_at": "2026-12-26T00:01:00+00:00"
+    },
+    {
+      "title": "Storms Are Still Disrupting Travel as the Holidays Provide No Break From Winter's Grasp - U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPODQweVVpZDVQeXhxM3R1Y3pUdmlvOUs3WjJmZTM5U0Q3R1h3alVZRWdlRVA0VEltN3VuYjU4ZUEyUlZ0VDE5WTRkYWNDQ1dWTnY1YUZZYUQzYXZhak9hSGNpMlhlYzNrRWFHTUtZYjlxWXBjbWROQl9lTG03YklVYkVKWm9sbkptTmt5aEpnZlFSckM0NVVWaDNKYXU2QTRlSGRCX2JJRF9PYVpYVGdxSmY5eHJPa2xYTzJkZUZFWWxxZEk0M0piRnlFZmJUUk92aUFQajdnaWVKbkxWYWdpb296V2JIR05D?oc=5",
+      "source": "U.S. News & World Report",
+      "published_at": "2026-12-25T23:00:12+00:00"
+    },
+    {
+      "title": "AI helped discover a hidden world in our solar system — It may be just the beginning - KSBW",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTJrV0cwamJhNTM4NFNBb1FiZ0VqdXhsb05fT0x4RV9zcEZpQm1EbEFCdV9KR1phNEJLbkg5dXJmN1FsVVlUb185V0RrM3dZQUEwWWQ4d29qWVh1NFZtVTNmSjBxc2pVTWZSSnFSYmllMEVYMjJjU21OdjVQdVZSMjFBRzN2NG9OZTZrYi11RWFSN0lNdmNnN2JnbkItS2t5dWpUUFZueXVaNGtMNkFNWDRIaUpCMnQ5WTFJNlMySGVQVk50?oc=5",
+      "source": "KSBW",
+      "published_at": "2026-12-25T18:30:00+00:00"
+    },
+    {
+      "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too 2nd Season Anime Releases New Key Visual - Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbV9Uel9JZFVEOVhhLTZlcGxkUGgxTWJXZU9PNlNfOTVlbjVJWEpxRmhvY1ZHcWtXbVUyb2p6MmVZODR0dERRQ3k3bU9zSVZBd21GWFZQZS1fYVRJZkU1TGJSUWFiWmo0ZDFaWmpVaFUzbGtkT3lMdU51ZHBMSU9KRjJTY2JEZTVwVnJyZTNxdHoxYV9pVVRJcnU2aTNhdE4wRTIzMHJhTnRIZkRjTkU0NmlUQXlPZi1ibEhwZGJ4enJIRVFERk5FM0dTZnpHUnZ3ZFpnSGgzLVNnWmFsU01lUzR6UmF1Y3dpRzhQWUdScw?oc=5",
+      "source": "Crunchyroll",
+      "published_at": "2026-12-25T11:25:00+00:00"
     },
     {
       "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
       "source": "NDTV",
-      "published_at": "2026-12-25T23:22:14+00:00"
+      "published_at": "2026-12-25T20:06:00+00:00"
     },
     {
       "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil - The Guardian",
@@ -27,16 +51,34 @@
       "published_at": "2026-12-25T14:01:00+00:00"
     },
     {
-      "title": "The Top Earner in Chess Made $2 Million This Year. No. 50 Is Also a World Champion, and She Made $47,738. - World Chess",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UdUJZMk9MeEQ1d3NFX3hHSkdXZlh0ay1QTzBpbUdneVNGUmxZeGdiZnlFVkZWeVVDVG03dWtabmFWVHJlZ3hTblV4WEJOVU82Zk1JeEpRbFhMMW9kTjBN?oc=5",
-      "source": "World Chess",
-      "published_at": "2026-12-25T09:41:14+00:00"
+      "title": "DC ranks second among America’s best cities to visit. What’s No. 1 in the world? - WTOP News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjY4VnNxd2l2aWsxOUhnb0Z5ZnBfdFR2eXdicEdiMFV4WWl1WHZDTmY0cFhPQ2VIY3VBNTUzQUx4YUFCUi1GRURya05RNlJFTDZWV3VNSE9rYmY5bGhqX0JmeVRPM1VqQU5YT05jSEhUZ2lDUGhVVjR5QTAyOW9QNVdIRmVEcEVzYzd3aUMyaERTTzJkRXplaWQySUNVTFNyRGtheTZfd2diUjVPbVQzWkZsVHBDem8?oc=5",
+      "source": "WTOP News",
+      "published_at": "2026-12-25T11:14:51+00:00"
     },
     {
-      "title": "Top 10 stories from Berlin at Women's World Cup 2026 - FIBA",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTVd2ZXlYM3dXSGxEQW9KVTd1TVdTWkl5TUpIVHJaWm0zMXBSM2MtQUxudTRVcEQtaEtBVW5CVHotQVpmeld0YzN4S0pRaUdyc2VrZXVVZTcyNXZtTTZCdnFrQktweG9yZnJfSmtMM0NpTE84eXE2VHdUTzQ2bDVaNnRGS2JJYUR2dTlGYVN5QjlwUExZMVE5bTJ2TTk1aUwxUVBqdHZieXRGdFdXUGlYZm5HcDd6Z0hJckl3S0diRUk4RlZ2cDUwSA?oc=5",
-      "source": "FIBA",
-      "published_at": "2026-12-25T04:35:38+00:00"
+      "title": "Trump, Xi and Putin release ‘peace declaration’ from unprecedented summit - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6T1o1TWVubTMxeEVpM2xzMFc3YXVGS1dlR1lib09Dc1ZMY3NUMzZVLWEtaXFkUlQ4YnV6c3g5Sk9YZWFuTUZmSVRBaE9CeW0zaWRKT3BIcllZZGlOMnc?oc=5",
+      "source": "朝日新聞",
+      "published_at": "2026-12-26T08:02:20+00:00"
+    },
+    {
+      "title": "Video. Latest news bulletin | December 25th, 2026 – Evening - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORThUTVd6T2tlWDFfcHdSRHpBNVBERk9PbkVkWkF1Q2c0OGR0U0UtRzh0R2YxRlEyc1lVdDA4NU1BZTFVNTJCa285aGtBdzVmQUUxVVNaMWZzdU5hbTRkUzU4ZWdnYktaMGZYUl9UU2NuR0pzcWJkS2JlbGV2M3pwUUdfWDNXUGVtNGpPSjJHOHNaUEk?oc=5",
+      "source": "Euronews.com",
+      "published_at": "2026-12-25T17:00:26+00:00"
+    },
+    {
+      "title": "CDC asks staff to volunteer to help with Ebola screenings at airports amid DRC outbreak - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbjhrSXk5N050MzMwOFlsa053OUpaOGNtYnEtLXBjRDJ0eG1aZ01EeG9kYWFaMVBpVGpxYUxORkV6SDNkM1B2UFZBcGNWaEFvNG83NUdqYm92MlNRLS1zRlA2V0Z1eV9iNUlLQjlNSGRqbkY4ZmxobzdWbldNcXBudC1NczY0RkJDeHBlU0F4aThoZUZmUDc2SHBNT05DVGctT0FGREtLY29GZUYzY0HSAbMBQVVfeXFMTXFnUksta0FSUTNuYXVCVzRvS2V3S3VnbkdhY0N1dmhfX20yUlpZMmltVEYwcGZIanl2alVrLWpIQi1uUl9rbHllN2hHTUE0Q2h3OHR3Nkc0Tk5BRDB3Tnoza3V2bnlVUnJNVEhmTVRPbFhTOGtSMDFqaUhBMlNzaXU4eEtHZkhMNnh1UmtfN0VmS1RWT3dycmgwR1FxbmhCU3NWR2FyalhORnRDekUtUjU0TnM?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-25T13:42:30+00:00"
+    },
+    {
+      "title": "Sixers will have to break out of slump with all the basketball world watching - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSVJNbVlXeHZaVE1GM21ka1lmb1VzdUhkN1hnNHRRTUdSbWJXZVpYc2lmdjhhMVFuQU5pemkyajlJWUswTWNHUFdBcGNMWUpXMkVPYWMzQmJnczRlcW9sMVEtSWplM2JLQ3k0N1VwWFM0UnN6VDVGRlVMS3NtOHBpcm1WU3JQVlVzUHFUUHZRZlpkUQ?oc=5",
+      "source": "Yahoo Sports",
+      "published_at": "2026-12-25T14:47:50+00:00"
     },
     {
       "title": "Sandals Merger, World Cup’s Hotel Impact and The Top Hospitality News From 2026 - Travel Pulse",
@@ -51,76 +93,10 @@
       "published_at": "2026-12-25T13:01:00+00:00"
     },
     {
-      "title": "Ranked: The World’s Most Indebted Countries Today – Visual Capitalist - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVBLUnhhLUEyNkx5Z0FJTWR6V1NtN2dJUnFvNnNmSENvSENWeVItMnU0ckFPVUZQU3l5VnhjemVTdVFFN196dVpGbzM1VkdZT3NKMG9pY3hDMHZ5YXBpUzU3bFF5eUE4a1pXbEgzSV9ZME9YQVRCNVRjakNIYTFlUFpHTjJOSTVDX2NtMmpONmNVV1FnczB6clpWZmg?oc=5",
-      "source": "EnergyNow.com",
-      "published_at": "2026-12-25T08:35:41+00:00"
-    },
-    {
-      "title": "CDC asks staff to volunteer to help with Ebola screenings at airports amid DRC outbreak - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbjhrSXk5N050MzMwOFlsa053OUpaOGNtYnEtLXBjRDJ0eG1aZ01EeG9kYWFaMVBpVGpxYUxORkV6SDNkM1B2UFZBcGNWaEFvNG83NUdqYm92MlNRLS1zRlA2V0Z1eV9iNUlLQjlNSGRqbkY4ZmxobzdWbldNcXBudC1NczY0RkJDeHBlU0F4aThoZUZmUDc2SHBNT05DVGctT0FGREtLY29GZUYzY0HSAbMBQVVfeXFMTXFnUksta0FSUTNuYXVCVzRvS2V3S3VnbkdhY0N1dmhfX20yUlpZMmltVEYwcGZIanl2alVrLWpIQi1uUl9rbHllN2hHTUE0Q2h3OHR3Nkc0Tk5BRDB3Tnoza3V2bnlVUnJNVEhmTVRPbFhTOGtSMDFqaUhBMlNzaXU4eEtHZkhMNnh1UmtfN0VmS1RWT3dycmgwR1FxbmhCU3NWR2FyalhORnRDekUtUjU0TnM?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published_at": "2026-12-25T13:42:30+00:00"
-    },
-    {
-      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-      "source": "EnergyNow.com",
-      "published_at": "2026-12-25T09:20:36+00:00"
-    },
-    {
-      "title": "Daredevils reach top of Empire State Building with banner, before apparent proposal - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORUp4WjZZWDc5cVpoUVp3WUtpdmJhLXFOV0FkQlpmeUlmd2lyUW5abkxSS2JKLUdMOU05WncxYTl5SDZtZml0ZmRPUzg0VGFDQzZrb1hFM2NROFltQWtYQjFlVGV0TWZnT0VJeXZsRkRFNFk2cVFvanNYMWlmVWVVZGp2VHJDdDNtUFdxWk52RmQ4Z9IBlwFBVV95cUxNUTc4alZJS3VoTUxYcWxnTTl2R09ueGtqbWxSMTk4dnNHMWxEYVFRWVBudDEzQVpjN2l4RnNQNGJaNnZISEQzbmJoSEdHcDZmT1dCaUxQZDBzVzZWd19fS3c3Tks3ZG1SRWVSWThFOVdCSGxUU09Kcktfbmh5ZmJqZWtrVU5lSklmdGlpcG5mN0l5SEhiRzNr?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published_at": "2026-12-25T13:05:01+00:00"
-    },
-    {
-      "title": "Scorching heat wave continues in Europe with record-breaking highs in UK and France - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMGotRC1YSjlJMWxEVVloaEpvcFJTdU8tWU5FQjRuZjhNaHYzTUJ4WklkZUtaaVkyeEtBcEF5NG8xSDdXc1ZjMDY3VGRPLWZCUEFQeWdVS2JRdE16OWQyRXlYZDlHbFNxeHBDeVoxMHJ5aTNYazJkQTB0YWk4VFdhVWZ4S0g4bFJYMFhSLVJrN1R6ZG1JY2tneG8ySl9oSlJvRVp3MnNEMVE5WUpjZjRObNIBtgFBVV95cUxQTF8wVGI1V0k1WVRYRWpSRFVQWVBZU1h1ZlVjaV9Vb1JLbVU2M21LYzAydmk3aW5LZ3pKdUE3RHF0QUNCWmI3dFhFeG5PTFdMazh0dUlmWmlOZVo0UmpJUjBOcDVIRTRCUkxJTlFVZmFQUUdKdHdNRWUybjgxcWNiTXpkckhaUVEyYjItT2RtZ3RQa3pIbkttaHdBbE9tdGJPMHh5bmR1ZFBzMEpZUGpFWFJiNUd6Zw?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published_at": "2026-12-25T09:50:27+00:00"
-    },
-    {
-      "title": "Dolly Parton dead at 80: Celebrities, politicians react to country music superstar's death - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMkdOV3JtSVNJVmJPTUxleFp4ZnZ4NTl5eklMdFZON3c5aWhwcUlaeUYzX0l2OXpKUGt4SWNrelNVY0pGVkFRb1Q0Z05uckNxaldWNFlYVUdDRk54WThZdkRCcmdYQnJ6Z1FOR0FmckdmeXl0WXhBbHQzTzJlbzU5UHN5ZW9mbVVvRnVzRXlTa2ttSG9NRm5UUF8yZU5UczdsdS11VlF0Wi3SAa4BQVVfeXFMTVI4eHFkSFRVLU4wQUJfNEpUdnY2alRtWFBnU2lEMWNJUHFXWC1VT0xMQmVBTmwxbUU4QmFLbDl4ektVbW5PVEtScDhsWXhsVk5YMWhRWlNtRGpOSXRBV2x5cnpJdjNnbzI4X3I4NWc2bVNVQkVyMlQ5cGZVZTcyYUM5M2M1WW50cUh6T05rZS1EaWY1dFphY1hSQ1BRZGpaRU50UG0xcFd6c2p0VDlB?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published_at": "2026-12-25T09:25:31+00:00"
-    },
-    {
-      "title": "South Korea court sentences Unification Church leader to jail in political influence case - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sZjQxWFhEcWpuTTF4RmtFY0lXQmhDRWVNd1BMWFZfLU85LWRrM1N6TUpUWUZ4WkhsMWlVZmxPQmdCUzgzc2x0Yng1aFpmNzVSTFlVSVFxTWl2RUtsRnc?oc=5",
-      "source": "朝日新聞",
-      "published_at": "2026-12-25T08:49:48+00:00"
-    },
-    {
-      "title": "Thailand acts to curb toxic rare earth runoff from Myanmar - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1UWtGSGZWTzByeXZ2MFVMZmRENVgwd1UwTkZhRnF3SjBHRExXOTRmNUk1U1FHeU0tSkJBQWRWN0dnWVI4Vmg3R0Z6Z1ZSMVRieVI5S01rODdSMGVFX1E?oc=5",
-      "source": "朝日新聞",
-      "published_at": "2026-12-25T06:59:32+00:00"
-    },
-    {
-      "title": "The World may usher into the New Year 2027 with another pandemic - The Tanzania Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdk56OFBCdThaZ2dBdmxQVEI0elkyY3BhbWplbzdGcG0wYXcwSzJYRWxYZmI5LVlIYklESDZNUHZMQTk1dG5IRHlmcGNvd3owOHBTUGItOU1OdU8wTm1UUXFVSFZHdWl6ejNwUXRGNmpsd09pMnNsOGxRVm0yYm1BQTRVSWpkS01VUVV5d1NB?oc=5",
-      "source": "The Tanzania Times",
-      "published_at": "2026-12-25T07:36:16+00:00"
-    },
-    {
-      "title": "Lucid's New World Record Has Nothing To Do With Charging Speed Or Range - InsideEVs",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjMmNZLUpVbkVER1NJSU9hU2FPYXFIT29STFdRVmlNYVVJa0pkaVB5QllKN3VCa25HQlgyeVBuUmdTODU2c3hlV2ZGZWVQNHZTSXJGTjVTVEdLUENfQ2dTQ3pkZTNOY3IyV2lQeGVtalBYTXBEeWVaMGFmbw?oc=5",
-      "source": "InsideEVs",
-      "published_at": "2026-12-25T06:27:41+00:00"
-    },
-    {
-      "title": "Japan plans $2.3 billion rare earth push at remote Pacific island - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZNVhDQk5rdnlhTzE3MG53Qy1fVUhtOUFpc3lBdWhMOWJNTWdLT3VzekEwZ281bEgyWFlrQVM3LTA2TVJyUDBGWVNuZ1FNa0VXbTM5WDBn?oc=5",
-      "source": "朝日新聞",
-      "published_at": "2026-12-25T03:35:00+00:00"
-    },
-    {
-      "title": "Awful UK news breaking on Christmas Day - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONk9jOWo2U041SnRNbFRzQmpZak12c0NUelJLX3ROQm5jZF9IekhrVXhIWk1XTGdrdmRnb0dPRHFkMmV2Z1o1QjlFS1BhdlAwT2ZBdngtRE1jMFQ2ZWYwS0V6b2t5eTJibUFramg3UnpnWkNtcUVvRlBJdmxHZHNRZHNSTVRfS191eUdwUF9xMlkxYkR2UG9sQWlra2Zkbk44c2FMUG9pbFc?oc=5",
-      "source": "Facebook",
-      "published_at": "2026-12-25T10:42:10+00:00"
+      "title": "Pope Leo urges world to ‘wake up’ to AI risks and suffering in Ukraine, Gaza in Christmas Urbi et Orbi message - Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUFVIN1hDaTU3UnZMUkI0eVFHVDRXTFlJY0toU2wwWTluQm52c29tN044WkpuNU9kSnBLaU1PeEhxekZKWkd1TGRTT3pVSFdTcmRISWd6blZfa3IxT0FLOWFZLUlob1Z3R0IyUHJLNXpTdGZyQXRpekV5cHdiT2tUTHVWNFI1MTJ2MDUwMmRtLWg1dlpveUtQN0hEZ0VGX1V0V1BUb2pORGUzYTZsV1hsUi1qNGF6VVgybXRaeVllLXVRSWNRU1ZqWE53dzY1Zw?oc=5",
+      "source": "Goa Chronicle",
+      "published_at": "2026-12-25T14:38:22+00:00"
     },
     {
       "title": "My football photo of 2026: Lionel Messi's last Fifa World Cup hoorah - IOL",
@@ -129,16 +105,34 @@
       "published_at": "2026-12-25T15:00:00+00:00"
     },
     {
+      "title": "Awful UK news breaking on Christmas Day - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONk9jOWo2U041SnRNbFRzQmpZak12c0NUelJLX3ROQm5jZF9IekhrVXhIWk1XTGdrdmRnb0dPRHFkMmV2Z1o1QjlFS1BhdlAwT2ZBdngtRE1jMFQ2ZWYwS0V6b2t5eTJibUFramg3UnpnWkNtcUVvRlBJdmxHZHNRZHNSTVRfS191eUdwUF9xMlkxYkR2UG9sQWlra2Zkbk44c2FMUG9pbFc?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-25T10:42:10+00:00"
+    },
+    {
       "title": "Last Christmas tops UK Christmas chart for third time — NME - UA.NEWS",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHBjU0Y1VGYtbnVlMUVaVHlqRWlTZE90LXF5aFAzNUdQOWxvVmlFT21POXQzZVpOMVFsTC10Rk5icHd2bFRsbjZLQllWRXh6LXFYSDFkLS0tVFBkNnNKMEZOM2lZZXoyRnN5R0ZvcWhHZXR5M0hCSlkzeEFhVzkzRTFzdE9YeWVpM0lhTk1FVzdGa0VOSW5KVzRJckRfalljenVDMg?oc=5",
       "source": "UA.NEWS",
       "published_at": "2026-12-25T15:17:51+00:00"
     },
     {
-      "title": "AI helped discover a hidden world in our solar system — It may be just the beginning - KSBW",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTJrV0cwamJhNTM4NFNBb1FiZ0VqdXhsb05fT0x4RV9zcEZpQm1EbEFCdV9KR1phNEJLbkg5dXJmN1FsVVlUb185V0RrM3dZQUEwWWQ4d29qWVh1NFZtVTNmSjBxc2pVTWZSSnFSYmllMEVYMjJjU21OdjVQdVZSMjFBRzN2NG9OZTZrYi11RWFSN0lNdmNnN2JnbkItS2t5dWpUUFZueXVaNGtMNkFNWDRIaUpCMnQ5WTFJNlMySGVQVk50?oc=5",
-      "source": "KSBW",
-      "published_at": "2026-12-25T18:30:00+00:00"
+      "title": "Russian ​military aircraft suspected ‌of violating ​Finnish airspace | World News | Sky News - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBLaERxWVpsNWtTWHRNQUFUUHM4SHhBQmt5TzZQekY4a2huX2lpODdyS0JsODBXYW95YVF3?oc=5",
+      "source": "Howl.link",
+      "published_at": "2026-12-25T21:15:01+00:00"
+    },
+    {
+      "title": "World Central Kitchen's Founder on Needing Israel's Help to Aid Gaza - Haaretz",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRVVic1RfeUUzaUZ2Ny1IZ0g0QmJCRFBZeG9LSHlRckFxaUs5THVGYzJ5bmh4RVFTNlFxYk52Und5NUozZVZMSnhKSFBqcDUzMEZkaVdOb1dzdDh6aklyTkVfNXdiUGMwYURXdW5XeTk4Tmx3LUtrZ0ZDVTZuM0lOSmpUOVNVU0R6WHBVRFR3SDFzTTc0NFp4Zi1TdTBYOGFabTZxRUpZZEpRUnRSdi1kdTZ2RkE2Zm9zeUthV0tXTGtCY1dKSWVrc3NoX29OVXNVRGRSZGZUcWlFU2RtSVJHUm53Z2kxNnpoSkRfQjAzclN3c3N6WEdESjlsTnU2c3BWdHc?oc=5",
+      "source": "Haaretz",
+      "published_at": "2026-12-25T13:14:00+00:00"
+    },
+    {
+      "title": "As ‘Jumanji: Open World’ Hits Theaters On Christmas, The Rock’s Latest Answer On Wrestling Roman Reigns Keeps WWE Fans Guessing - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdERaLWRVbGJTdlJnWndfZ0IyQ0dpME1Td0lubGNBV1gyWVRJX0pCMFE1TmQtbDRlTWhxeDZmUGVPc3ptUjNNeEpfMmZaVEJUbDcwVTBCZ2lWaVIwNjk0ZmkwM0ZQbGJjN1JuWTlERC02akJfcFRJUE9STS1fcW9ic09HZVpTN1F4V1AtYk01eUo3b0ZFQkE?oc=5",
+      "source": "Yahoo Sports",
+      "published_at": "2026-12-26T02:31:00+00:00"
     },
     {
       "title": "Latest news bulletin | December 25th, 2026 – Midday - Yahoo",
@@ -147,28 +141,34 @@
       "published_at": "2026-12-25T11:00:15+00:00"
     },
     {
-      "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too 2nd Season Anime Releases New Key Visual - Crunchyroll",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONzF4VGktWXZ3Z01odGN6Q0trYW83a2JpU0tnOEtqRU9mM1hzeEo4LTk2R21NNFZfTGNPYzFQTkN6UzBlcl9UbGRSZ1FESWhWVXF6c3pvU3dZN3NfZUQwT3B1eDZ0dlhYYWlEMk02ZlRaR0lDR2VjM2c1cGtoX29WbmNYNU9oRmVwZEZaSzdSWVYwQm5JQWhEVF9DRFRqMGc3bF81RjE2UGNkMkpHeUgzTGoxR000bHdMNkI3Mjl4dHFHbGszQnV5Q2FIM2V3RmExYTZsNGpWUGdzZzlUaUVidzBHQVJLWC1lWWR5SzREbE1YQTQ?oc=5",
-      "source": "Crunchyroll",
-      "published_at": "2026-12-25T12:22:40+00:00"
-    },
-    {
-      "title": "Sixers will have to break out of slump with all the basketball world watching - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSVJNbVlXeHZaVE1GM21ka1lmb1VzdUhkN1hnNHRRTUdSbWJXZVpYc2lmdjhhMVFuQU5pemkyajlJWUswTWNHUFdBcGNMWUpXMkVPYWMzQmJnczRlcW9sMVEtSWplM2JLQ3k0N1VwWFM0UnN6VDVGRlVMS3NtOHBpcm1WU3JQVlVzUHFUUHZRZlpkUQ?oc=5",
+      "title": "Top 15 NHL Draft Prospects To Watch At The 2027 World Juniors Led By DuPont And Zhilkin - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOXZ3enVRTk5iOGVEcGZrMGx5aVdIZXBpTmRTNXdzVGE3SFdsSHRIQ2t0bnl4OFJLZVMzbVlITnFhRVBQT0xWU3NubEJ1dG5Wemd1WkFVMUUzY3lYcHRHV1NHTFVKVVdOM29TVTFCdHFFS2JaTnhwTGUzdUZ2TFMwOXpJMkN0UQ?oc=5",
       "source": "Yahoo Sports",
-      "published_at": "2026-12-25T14:47:50+00:00"
+      "published_at": "2026-12-26T01:15:11+00:00"
     },
     {
-      "title": "Qatar’s former ruler Sheikh Hamad dies at 74 | The Asahi Shimbun: Breaking News, Japan News and Analysis - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LYm1MMUVaOGUwVW1FQlRydk1jM2dSQjFLelZQVE01a3BLN1hmdkFuVzI5djlmeF9pdzVDLXg0WVdPblZHaTYtbjIzUWMxREJaZHJyUG81SC1tVU12d2c?oc=5",
-      "source": "朝日新聞",
-      "published_at": "2026-12-25T08:31:54+00:00"
+      "title": "A NASA probe from the '70s is still talking, and Wednesday it will be a light-day away - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMEg4dFlsam9ZOXNfbDhhdUo5OXhCVDJkNzg4NWtMVlU3WEUyamppcFAyR21wX25RcC14d291b05IOEFhcnZfLU84a3pqVEw5dGprUkRmTFlCdVJLOTJQUTJtME90TGRod1FYbEt2c3RzbUpzMnN3WUZNMGkyenN1Q29tT3hIS2xrejkxONIBkgFBVV95cUxQY0VpdnlTX3p3dFgwS3VweHRMZEFOTlBoUW5fMzhiLU5wNkp2V0RCTnJQOS1FcjdxWTFqaXRVSzAwREJrWVF0cTZWY1VXdUl3a1VwcE03eTlFU0h4akg2WlZzWXBBc1o5TGVGX2hsNG11MGVFS0g5ZU5SdzlEOElNMC1xYm01WnpyMlRsTEdYZXE3QQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-25T12:14:59+00:00"
     },
     {
-      "title": "Abhishek Sharma set to break world record against Sri Lanka, can achieve 4 major T20 milestones in 3rd T20I - India.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUkttOFRqdjVKdFhzdDRDX29kN3NqZzFlZUk3VWp4dUVJLTR6SmZLV0psUlZUZWZxeHU2X0lOeEo2bXJUaHBaNURXcFpPRE9kaFFXM0pxcUlCWm82S3p5aUdpUF9tY19ycmxTWkxBVldVUUZ4UU9wNGJJajJyTktyTFBDa1U0djIwWV9TdFpEeXRDaU9DUHA1RTIzV0NqcF95OUdVQ2pmNGRQY1ItWkkxaVBjb0xCTW04V210LXlqcHAyaGhrUWdPZnBtRGlLVWNXS29ENHFPc1JoNVhHYjB3OTlBSElRVzTSAewBQVVfeXFMT2diOWpNODRjN19fYnlKSVZoR2h5NTBRUVYxcmNuZWVRUTNZNHNfcXVQbEhWenB0eHN2cGhtdHZ1YklVSm9wQnVYZ1M5WC1uOVE5NjI2V1VRclliS21ZazJCU01ZNGx6cGxSLTZ0Y21TNmw0SUhwV0xSUi0xSUtZQUJ6cmZhTGpEOENIN3F3SF9fMm1wWVBKOEU0MEc2ZE4tZjByWEJiOUpQUURlQnR1RzNiSktKWElmNzVudVN2M3ZMRnZSc3EyZFU2MFR5amdDSGJCU2ZDTEI5MHdpbUFTTFduejZxT0FMd0tNTXM?oc=5",
-      "source": "India.com",
-      "published_at": "2026-12-25T09:31:02+00:00"
+      "title": "Philippines declares national energy emergency as Asia risks energy crisis amid Iran war - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeE1ldVFZSXdBWWRGcDlTNDdpaEE0aFNicTNidEJrLWlycTQ4NDlqdzFhdXk2cl9XWXRxdExqWFhtcDgzNzdNMTljVmVCQ28zQjhIM1hzUXd5TllON2dEaGZYTm8xSUNtT0xQUm5fOVQzX19RT1E5b3FYVmpXejZWYkFnenVmMllSOVAxNk8xMFRSUXgwblJ6TFdkUXgxbzU3ZFQ2cnNxXzVZeVVhY1VkUzdB0gG3AUFVX3lxTE5mSTJ3M2xnS2g1Nm80TzZ4WGtla3RQSWkzdjRXRXNacWtJQUZvSTdRbXltSy15ZW51cGhzTnBVRXZ0X0JMT1h3Y0ZBOWZrNlZHWGszR3RmVGxRTGFNaUdIMzJpSWRYM3pFY1U3aEtlYnlubVJtZTFyWDRHdExfYnlySWFibktCN2ZPTjROSjgtVnB0Ymk2UkxIdHJkTEVuQWxEM0NMMzBKXzI3dmE4ZENUdllMakRXSQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-25T12:51:02+00:00"
+    },
+    {
+      "title": "Latest news bulletin | December 25th, 2026 – Midday - Yahoo News Singapore",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQS1CdldIWTIyb2tOQVlZZk5pN0l3S01mR2hncmxnMDZRRmVGdWRVOURpTlAxM3pYVFFMakxYN25tWVhIT0d1bHdBMHNleDBpaDJyeUVRYnBXeFZKTU02cGhneFhvVVUwVHMwcXd6VDM5U3pmdExiejRNLTNjQkxaYg?oc=5",
+      "source": "Yahoo News Singapore",
+      "published_at": "2026-12-25T11:00:15+00:00"
+    },
+    {
+      "title": "ISRAEL PROTESTS TURN VIOLENT: Shocking Scenes in Jerusalem & Beersheba | Breaking News | N18G - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNGdwQ2U5Rl9LYk9FWllYREV3cHI1OF85d0NWUGhQNEwyMDNnT2htNlM3TGNXQm5CLXZFeVpoM1NKU0JNR3Y3M29TSjA1TGJHZDExc1d0cTBFM3pWUktVVWdVa0ZCR0VYdm1jeEU1TmkyVlhRNHd1cjl1QlZBVG9lTjBtN3lFUEpiRWl4eFBlRGNJXzRRR0E3TWNod21pSHBrUk5DdW9ILXh4MWpKOW9qTHpUcVJpU041MzFHWUZIbUNoY05NdVc1LWtfeHlGUHhXWXVnYnlBZmVBWDTSAeABQVVfeXFMTzNsNjNuT3YzaGRVdm0zMVMwZ0FWeTJ2REhOcVV2cmNsSVFsYm1zSXo0RjJNXzlHZE5rRVdlbWlvS29CS1cyRFQ0cU1vV1J4TS1zYUZoSUZRN2dpWmI5OXBibVR0dHJCY0tHU210VmlNVjBxRDZNYWdjSzdZNjRzaGlwT0MyYWJhSWhPeWNGVS1IaWtna1FpRXNHRWNlbnk5MDcxcGhVbE1wbUYySm5LZTg3VzA5cjNZZ1M5UzVTRVZISFRONnVsSHpCUFI0NkY1dUZlUTJRYmFTUHNabmpPY1A?oc=5",
+      "source": "Moneycontrol.com",
+      "published_at": "2026-12-25T13:00:16+00:00"
     }
   ]
 }
