@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:34:40.385913+00:00",
+  "updated_at": "2026-12-26T01:45:17.328442+00:00",
   "status": {
     "quakes": "OK",
     "events": "OK",
@@ -15,6 +15,12 @@
   },
   "news": {
     "politics": [
+      {
+        "title": "12/26國際早報｜紐時揭中國三路鎖定台積電等台灣晶片機密、宏都拉斯外長證實完成台宏復交評估、芬蘭二戰後首開火擊落疑似俄羅斯飛彈| 國際中心| 新聞 - 風傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44MUJVOFlnbkdTX3pyWjhsdTJCYkxna2MtWVpiRjM4T191Yy1ubHA4X2tyWnZpRmw3U3lsMGVxdGpFUHgwVURVa2xsakRHUQ?oc=5",
+        "source": "風傳媒",
+        "published_at": "2026-12-25T23:53:02+00:00"
+      },
       {
         "title": "台灣不能只依靠別人：我們要讓世界知道，沒有台灣，世界也會受到影響 - vocus.cc",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FaXpYSF9sRG5ZVlRqU2wzQ2ZiLTdHMG9YSVl2ZkdfWUstUUY0MTdVYkNVdEljRmpFT2p2enNVLWw3a1FaS1FfaVF5OEphcUR3M0Y1cVNmMnZPV3VPV1HSAWNBVV95cUxQSWFkLVE5cjRHQlBzVXJ0N3BidzVIeEI5dVRRMVJpNXR4dWlyQ1E1YjM0bWtuTlZRbEtZcUZGd2ZnRUp4TWFXSDZXWmhicWRBclNBWFNFanF4YTNPenp0QnN3Uzg?oc=5",
@@ -34,28 +40,22 @@
         "published_at": "2026-12-25T13:04:52+00:00"
       },
       {
-        "title": "圖解》川普將簽晶片管制法！北京轟「5個嚴重」揚言反制，中國晶片國產化是危機還是轉機？大事記一次看| 楊騰凱 | 新聞 - 風傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yQ211UjBjSXU5TGREUUF5OGxyUnBKOHh1YnJrS1c2cWdBRmhEOUQ0WXZRV0lfVl9mUkx3NWc4XzJ5eHEwVDVEbjk4Ymtmdw?oc=5",
-        "source": "風傳媒",
-        "published_at": "2026-12-25T12:58:00+00:00"
+        "title": "美元指數創四年最大年漲幅 國際金價每盎司收 3,637 美元 - 警政時報",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ueC1jR1dTU1IzU1A3T0NBaUhkNFZmRHVZMW1GaWd3dFFiV0pQX2hQWXdkYTdYaTZoMjBBZDFPeFQ0a2V6bk1TSlFjTmZRQ3RDaS1QcnNxbWtDTFZfZFNqXzN6QW5Hb25zcW1VZEplOG5NeUE3eHc?oc=5",
+        "source": "警政時報",
+        "published_at": "2026-12-25T23:01:03+00:00"
       },
       {
-        "title": "川普一句話讓市場鬆口氣 國際油價持穩 回吐地緣政治風險溢價 - 自由財經",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CSV9RaXQ2bTRtbGpFOE95QjBRWkNwVTFQY3dxWGNPYmt4YWJyS1RXQkRDWmlDNEZNa2ZKSEhkRXhtWm9mdHBwM1dnTmdNRU9tUmYtTEpOUk5MUVh6djdV0gFkQVVfeXFMTXR5RVFERHNhUDY1V0d3WXpqcU5KUkZteUZHWjhQNzRDY0FWX0VDcTBNTWpWTXdpUUZ1bUZzejdyQW0xQzBBZFFiS051UW5Lc0lLNWl1U2ZWQmxmUDBOT0FaVnZRWg?oc=5",
-        "source": "自由財經",
-        "published_at": "2026-12-25T01:09:58+00:00"
+        "title": "微軟示警Windows重大漏洞 駭客恐竄改SMB共享檔案 - 品傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RQVdPLTR4MjdlQmxiVFNSSWJHR3RVSFc2Q3JYN3k2OWhHUV9hTmhrUlI1Xzc0SVZoSnNZTkRFLXVjUFBjZVRmNUwycXptQ0E?oc=5",
+        "source": "品傳媒",
+        "published_at": "2026-12-25T22:39:52+00:00"
       },
       {
         "title": "陳亭妃上任首日簽公文 核定三位副市長人事案 - maygoddejia.com.tw",
         "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNQzFoSkcyTWlaUnI4T210VHI4bGVST0VMcTJDTGh0Q1VSUDVuV3ZDRlUxbGtudndtZEowR0hLN3dia3pXdnlmc1pienVVQWxPSFhKNGJ4ZDBWVzhtUzVaaE4tNUJDb0JrX1RTdTNIQmlXRG1ENWp6aU4tUENXUV92T2l4RTIyZUFqWS1KYWhLSGVGX1dMb1hIdzd1VzZMaUpEX1FjdEx6WllGWEstN1l1dUVydl9RS2pHTkkwcnFPa2YyQlRWOXE3d2RpN2JMQjd1eUlmY25vc3pWOXlNLU1lRmYxOTAtRmRadS1VSVA1UGxFaUxGSDItVVBRMEZBWFZueDR0WjdQNU4wTDNJLUhsYW00RUFuZWpvN1h6VUZhNkFjQ0cwNl9YQXZvTk5jNkNMTF9hUUdhT0I4dHlKU2c?oc=5",
         "source": "maygoddejia.com.tw",
         "published_at": "2026-12-25T09:55:39+00:00"
-      },
-      {
-        "title": "林口國際媒體園區添新地標 東森恩典大樓啟用 估創造1萬個工作機會 - 品傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1MEZlb05nU3lOT2FSdzdwZ29nanVzcDIzOXBfU2ZBaFdTRXZuemhVSHl6WEY1Q1BuVTRFSUZ5LUdPOEF0RzFSQk1qejM1cTg?oc=5",
-        "source": "品傳媒",
-        "published_at": "2026-12-25T13:33:39+00:00"
       },
       {
         "title": "政院擬提國土綠蔭推動法草案重大公共工程移樹應送審- 政治 - 華視新聞網",
@@ -66,10 +66,28 @@
     ],
     "technology": [
       {
+        "title": "資安人才荒專家籲強化在職訓練| 駭客| It | 資安 - 台灣大紀元",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZDcwRlBEdjVvYWVVajQwUDJiT1RJSEFoeVktZWZ4ZGFfTk5KLV94b0owb1lrS2pNREctOGFDaThZWkhKZ284QUlIMU9fZWM5dzRJYl9ZRjJDSkRfLTNOUEF5aE9NX3pSTmVZMVdFSUlQWkpvUVpQN3I4RUFETG5BWTUtN3R1Zzg5cVNpOEdjRm9uOWNUZW0za3Z2cFBka25aRjNWY1o2cXBaeTVuY2lKeENGbXJJQloxWUlaY3YyclpGVVc0VFY4aEJUWFYwMmUyUHVWdnFaXzVEejdTXy1udURKdGFoSVAzOXlHNkRXSGJTVGw3REstcWtwOUl5NVk?oc=5",
+        "source": "台灣大紀元",
+        "published_at": "2026-12-26T01:18:45+00:00"
+      },
+      {
+        "title": "【2027 科技趨勢】2030 年「主權 AI」商機上看 6,000 億美元，企業需建構多模型治理防線 - TechOrange 科技報橘",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzeUEtYXUxdTY1QkZ0SlhBbTlXbU9WTGV4SkVWZ3haYmVrbGFEUFRhaG5XbUZWaHdsZ2RFWVh4bV9DR1VCTjVwdnBtVk5zQlJQQ29UcW5iRGU3eVljTWlzSA?oc=5",
+        "source": "TechOrange 科技報橘",
+        "published_at": "2026-12-25T22:29:00+00:00"
+      },
+      {
         "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取 - iThome",
         "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nVGYxck5ZWklmUGRGWUhLTG5GODF0WWZkSEM2enY1b05xTGR6b0x6aTRqOU5DSE5tbmpTUzNGVlVxNTBPN2Q5RXg4akpCUQ?oc=5",
         "source": "iThome",
         "published_at": "2026-12-25T09:09:16+00:00"
+      },
+      {
+        "title": "硬體狂歡正步入尾聲？高盛：AI投資2027需「拿出成績」、聚焦應用端、輝達遭列「待證明」名單 - 鉅亨網",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XREN1d1ZXVXZmUHVIUmZQZmVQZWRUaDV4T0cxTWJWMm1DMjg4THloaURrUWVQVDJHa0RtYjhqblpQMFhXZllWOVFyTndIZms?oc=5",
+        "source": "鉅亨網",
+        "published_at": "2026-12-26T00:10:05+00:00"
       },
       {
         "title": "資安投資難防勒索攻擊 思科揭企業忽略網路分段等基本功 - 商傳媒 - SUN MEDIA",
@@ -94,32 +112,14 @@
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyUDVFRGF0UGdlNC11cjJpa3NDd3EzdThtdkpJOHVuZDhESzF5RjhOUzFUZUdpYTNFTjZDNDU1WWZQOTIyVjNtVXJLd0tMeTg?oc=5",
         "source": "TVBS新聞",
         "published_at": "2026-12-25T03:03:00+00:00"
-      },
-      {
-        "title": "AI顛覆IT代工模式 印度軟體業轉向成果計價搶攻4,000億美元商機 - 商傳媒 - SUN MEDIA",
-        "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNelNCb0VwT3l1cWFTMHY1U3k0OTl3YWhHYllmZ2RpclJPX19vck1HZjgwek5FSmYwdVZ3MTNCQmJSRlBTVXhmWlIxMmtubm9zNU5kWlBDaDNzakhYVVBzMEQxMlp1QlVVLWQ4U25EV3VPTm5FQlc5aHJZd0xjNndLM0NfdU91eU40eVhiRklkeEhxbHB3RFZzUWZSVm00UzhPejBWRFh4T2FBdV9LS2p0VXJYQ0VNSkhmRThubTRxS3E0Y2p5bUREbnhUdG9wYzMwZUZNWVh2b3E3SGhfUTRhLThMcFZscWI2SWJLa1hhdUFGTUVhTjRPdU5kLXNNN2lLTGlMOXVZVWIyWUE4azRvVXVrUWNzdzVFeEFNVHV0RjNYX0lvSTR2MVl2eUR3VHNRc2J3Q0UwbDFFcDJGaVNxRW5sTmkzQmptcEJzQ2pLcG1KLTd3czNUOXZleFRvdFUxVTA5ZUJGck4weXROb0stbmFTVjhaSFcwNVFGQ2c5NjBUeGFSUkRPakNjaGdBeHRpVTlURW9B?oc=5",
-        "source": "商傳媒 - SUN MEDIA",
-        "published_at": "2026-12-25T06:17:21+00:00"
-      },
-      {
-        "title": "日本 CEATEC 2026 吸引逾 800 家機構參展 軟體與 IT 技術成電子業轉型重心 - 品傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NLU1IUXYxVWw5SXZWektfV2hDY0NHNlhyVnR0bHRPZjA5TFpIcTJoa3ZmOEFlZ2s1aVYyaVhoRUxsLUVJLVVjQy1JVVhLTHM?oc=5",
-        "source": "品傳媒",
-        "published_at": "2026-12-25T17:58:54+00:00"
-      },
-      {
-        "title": "Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14VlNtMl9tNzlNNGc3M3JKNk1tMkFUZ3hXVk1qWHg0NDdLcFcwY252c294Nmd1eGxJU2dpaHc4NGhoRlV0YU1BS1c1WkRMdw?oc=5",
-        "source": "iThome",
-        "published_at": "2026-12-25T00:26:47+00:00"
       }
     ],
     "finance": [
       {
-        "title": "高盛發布年度關鍵報告 點名油價與AI成牽動全球經濟核心 - Yahoo股市",
-        "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNb0JoSVJhTmpwaXJULXdjMFNXZDZ4bEhOUE1kN2Y2SXFoX2toWEFLcTFtRjdGRjFfNUoxMjZsVEI5VmN3Njhnc3d4d1JIWlNGZmNWY1BSMmdKT016OU81LUUzRHhwS2ZaYjdZMUxhX0tHenVyZjdoY3VoVHJQVlQtQVdSQkhnUFF5UXdSVTFUM1RjcVoycTluNXBwRHgzWWE3ZzVuY004VTJldGJhRUdyVmxhRzh6XzZ5UDRTbTd5SVZmOTVYLWxqaVZWTDZ1TmVkVHBqNzZWNlNLN2YtN19Na3REek5sTXVpbU80UnR4bUhrSThPQ0VlWm9FU3pvcGFvV3NPcGVleDJRdVMzbmxpV0RVc3FyUUczT21vdkJ1V2tNYUxTUzBPOVRYMW1CeEZZZVV0QjdFeGw3NkFnOERKUXduN0dhNHhJaVdta25OWEFwMWtpQ29yTzVDZG9oVWpveDllOEVRaE9PcUUxT181N3kwc1IxYVlRVDBvdmVTYw?oc=5",
+        "title": "美元指數創四年最大年漲幅 國際金價每盎司收 3,637 美元 - Yahoo股市",
+        "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPelZZUnRVSjNlUFF3VkhNYWROZWdLTEZoVUJKbllKU01YUTlNUEF6WlFFRDNuS2xlWVVCU0w3a2tsbWZTR3dHSjNNRXYyRlhBblk1Z2dwcEpFZmNIYWFRdThYNmJqRGJCSERLZEVvS21paGNaVXpnRm5wLWlYejNQUzJFRXg1NEpGM1VseGxNaWRuV0hPWnNXazVpeGJxUW12aVNjak1oay1HVWdBaXVuRUhfbUhjV25oZDQ3ak9BN19UT0dYYm5GOTJUbUZ3ai1heWY3UkdHdzdPazZVYXRzYnNDYzhGVjlrdkV1NWdta3o5VU4wZ3Z5cVRlbXBqVHpnV193anQ1NkFrbDI0UmdXSUJCTE83VWJ0NEtIQXVhWS1WYzdqd015VGtHUG5PZVFlTkdaelNIbDRkeGJFaE5iSGRFbzZOLW9pS2djYndVS1ZOcmdtaUh1UzdVYlNYaWxFLTN5TjNySEdCaFJjZ3c?oc=5",
         "source": "Yahoo股市",
-        "published_at": "2026-12-25T17:12:37+00:00"
+        "published_at": "2026-12-25T22:57:16+00:00"
       },
       {
         "title": "國安基金規模擴大至1兆元：台灣股市多了一道安全網，還是更大的政策工具？ - vocus.cc",
@@ -128,10 +128,10 @@
         "published_at": "2026-12-25T06:11:17+00:00"
       },
       {
-        "title": "【蔡鎤銘專欄】晶片崩跌美元稱王？揭開AI資金迴流美國的金融陷阱 - 梅花新聞網",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAya3pEWERGbnhDY1hjbnItVXQyZ1UzS0k4TlMyTklacnNsNW5jNUFHWUk4LWNpMEFWVU9SVG9oOW5uYVhnUTdrTV9tdHhVejg3S0d4VThiOU4?oc=5",
-        "source": "梅花新聞網",
-        "published_at": "2026-12-25T12:02:24+00:00"
+        "title": "韓國股市兩樣情 KOSPI全年漲24%對比KOSDAQ崩跌20% - 商傳媒 - SUN MEDIA",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPSkJwQzU4bld0M2dFMWFNaVYzTlhfNnJvdWZieWdWSjlrZjBfbEN4M1BmbkROdjg5UWIweFRCX0dHZmlrWjdqTjZBYmdlLVVKX0JDRmRKZldjVHdxbFl5Y192SVFNd3hIbDkteWtFMjA2S24yRUw2b1FnX3NoVDBDWkJfeldYd3RQb0JzdkMwSjR4R3E2QWxtM0RFSnhLaFBNYlFIZVIwSUMyZ1pVQ3NuRlJXdWhrRlNPa0NCdzIyVkpPQXhXS0xvVll3akJxaVEwZU5PMUhUMnM0R2k2WmF4dkhUaWR4S1FJSDZKRnRzeHZXUENWZXVGNzRlSEo4N0d5b0p2OUtVSnBJRENPTDlWOC15NmEzenFHWnpCS3haUHZ2TXd0WjZN?oc=5",
+        "source": "商傳媒 - SUN MEDIA",
+        "published_at": "2026-12-25T23:40:11+00:00"
       },
       {
         "title": "美中延長貿易休戰亞股收盤互有漲跌| 全球財經| 全球 - UDN",
@@ -140,36 +140,64 @@
         "published_at": "2026-12-25T09:11:21+00:00"
       },
       {
-        "title": "美股經歷動盪一年 華爾街對2027展望出現明顯分歧 - 自由財經",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tTFRSZUM4TjBPX0RLWkZHOFhHM1dIcG5USmlsVmNRM0lyYWFzcEExUy1GZjIxYTV4U1RYOThsS2ZUdW05ZTR5Y3RBTDhibjNqby1EQzlhc1hKRVpDMFpv0gFkQVVfeXFMT2ZMWW1KTUstOUw0UXFPNXdKeDQwbl91Z3M2RHBYSmFYemlUd1NZb3NNdXNLVV9TNzFGNW9RZEpWbnVyU2RxdTdEWVg1MnJZMkEwTU9rNUNLLTNTODgwUk5Tb0FRSA?oc=5",
-        "source": "自由財經",
-        "published_at": "2026-12-25T01:41:29+00:00"
+        "title": "2026年財經十大新聞 AI牽動全球政經局勢 - 大紀元",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WeEw3bDlhdjJLdzRUX1c3N3FGaGJoVkNRbkZxaU9zMmRQVlZ6czdfOGZJcGFrclVuejNodUZpcVRDMHdMVHp5R2xsQWpSVWcta2w5N0RPZ0Q5MGQycGEyeHFR0gFnQVVfeXFMTnhwUVQzLUpBc0FnVHFKejNqcUdLNlhuWnRfdlFCVV92UmF1ck5sN3ZHdmo2WjVXRVFkVDNzV2ZDeEdjU3Q5MjV3NldrS0JaYnZ5QTFaRE5EU3ZtT2VJNjZ6M296Z1c2QQ?oc=5",
+        "source": "大紀元",
+        "published_at": "2026-12-25T15:00:00+00:00"
       },
       {
-        "title": "美中貿易休戰難敵晶片禁令隱憂 亞洲股市走勢分歧 - 民視財經網",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fNms1VWh4RjBZcndFcXJpWi1ZcVY4NzI1ZU9ZVEhnR2F3NXdsWmpONEJBblU4U3QzSmxERndfRjRwVnVIRjRibnhMNG9wNE5rTGV1eVRpT3M5M0Yxb1RkTTRJdnRxdw?oc=5",
-        "source": "民視財經網",
-        "published_at": "2026-12-25T09:04:29+00:00"
-      },
-      {
-        "title": "瑞·達利歐：泡沫、衝突與AI同時逼近，錢該怎麼投？ 文摘 - 鉅亨號",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uUUFabmVRRFBfNVhhM0s1Q01MMHU1Mzk0MjdDYkhEZDdDb25qb2ZRX3NqTnNzM3NzYTJwcW15Yk1UaDI5MnplNA?oc=5",
-        "source": "鉅亨號",
-        "published_at": "2026-12-25T09:00:00+00:00"
-      },
-      {
-        "title": "2027年股市怎麼買？法人點名「AI新經濟」4大主軸 機器人迎放量元年、台日搶賺非紅轉單 - Yahoo股市",
-        "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNZkJXbEpQaEswRGdkM2duUFZQV2NHVHVtLS1SVmRXODljaWIxenBFOHVyaXZySGZhTzlreURud1NBYnF3M1UxVkl5VXB0LUd5bWVzY2JmblJ0OWVaQTZIV0ppOVMzQ1ZSdEZaLVRBYkJzN2l6RThOMlk1X09TcVczdm9UdG9nN0U4Z3pLMVJjTFhjZ0hZMXJXSHV2V0hvcFdLZ1QzYXRVREU4ZlJfUlNqZjBDQWo0RlY2Yjd5YVJtblpsVXE2UVBJel9MeVB1WDJhMVFOOE9tMUpTNW1Ca2czN1BtS3NGRnJ0a2hYWm5TOXFCLVE3Wlpuc0t3QkJDSjVydXB4b01LN1RMc01vMy1jcGJNZm5DaEN3dHhzOWJxc1hsczlUVHl1RmJiaXhTX25ZdW9STHVpeERON0R3Ukt1bGgwbDZWVkxKVkRMdXdWUFdSYXIxd0VSRVQwWlBNWkRNUndtYnhZWGtqSzNuamV4bERjZ0thNjliZ0V0U01aQk9LcDlxRDlVM0Vn?oc=5",
+        "title": "高盛發布年度關鍵報告 點名油價與AI成牽動全球經濟核心 - Yahoo股市",
+        "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNb0JoSVJhTmpwaXJULXdjMFNXZDZ4bEhOUE1kN2Y2SXFoX2toWEFLcTFtRjdGRjFfNUoxMjZsVEI5VmN3Njhnc3d4d1JIWlNGZmNWY1BSMmdKT016OU81LUUzRHhwS2ZaYjdZMUxhX0tHenVyZjdoY3VoVHJQVlQtQVdSQkhnUFF5UXdSVTFUM1RjcVoycTluNXBwRHgzWWE3ZzVuY004VTJldGJhRUdyVmxhRzh6XzZ5UDRTbTd5SVZmOTVYLWxqaVZWTDZ1TmVkVHBqNzZWNlNLN2YtN19Na3REek5sTXVpbU80UnR4bUhrSThPQ0VlWm9FU3pvcGFvV3NPcGVleDJRdVMzbmxpV0RVc3FyUUczT21vdkJ1V2tNYUxTUzBPOVRYMW1CeEZZZVV0QjdFeGw3NkFnOERKUXduN0dhNHhJaVdta25OWEFwMWtpQ29yTzVDZG9oVWpveDllOEVRaE9PcUUxT181N3kwc1IxYVlRVDBvdmVTYw?oc=5",
         "source": "Yahoo股市",
-        "published_at": "2026-12-25T05:56:22+00:00"
+        "published_at": "2026-12-25T17:12:37+00:00"
+      },
+      {
+        "title": "華爾街對2027年美股展望分歧大！標普500最高看9000點、AI泡沫與Fed利率成最大變數 - 鉅亨網",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ydllPcXVXbWNfN044WUdqTnVrYXkzNXNYa2hwai1ib2xYend1SGU2WXdsYjhzQkdGcThiTHY3YXhMZUduNjg0LXpfaHhqY2M?oc=5",
+        "source": "鉅亨網",
+        "published_at": "2026-12-25T10:30:00+00:00"
+      },
+      {
+        "title": "烏茲別克推動經濟改革 總統宣布國營銀行2027年啟動IPO - 四季線上4gTV",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uNmpDNnhHUVZiTmxJN1hDbk1tM3pMQ0pxZVJzbHVpRUNUTkh3QVk5c0pWbFNnN0NnMjdnR0ZIVk93MTRZZDBmZFdQVXFqVUdFV2lUTTVLbw?oc=5",
+        "source": "四季線上4gTV",
+        "published_at": "2026-12-25T23:46:09+00:00"
       }
     ],
     "stormnews": [],
     "space": []
   },
   "quakes": {
-    "count": 48,
+    "count": 51,
     "points": [
+      {
+        "lat": 62.858,
+        "lon": -150.791,
+        "mag": 2.6,
+        "kind": "quake",
+        "title": "40 km N of Petersville, Alaska"
+      },
+      {
+        "lat": 51.7232,
+        "lon": 176.8662,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "280 km ESE of Attu Station, Alaska"
+      },
+      {
+        "lat": 0.8933,
+        "lon": 119.93,
+        "mag": 5.5,
+        "kind": "quake",
+        "title": "199 km N of Palu, Indonesia"
+      },
+      {
+        "lat": -17.9279,
+        "lon": -178.5141,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "230 km E of Levuka, Fiji"
+      },
       {
         "lat": -6.5345,
         "lon": 130.3128,
@@ -498,13 +526,6 @@
         "mag": 3,
         "kind": "quake",
         "title": "48 km N of Isabela, Puerto Rico"
-      },
-      {
-        "lat": 35.4465,
-        "lon": 139.4503,
-        "mag": 4.8,
-        "kind": "quake",
-        "title": "2 km S of Yamato, Japan"
       }
     ]
   },
@@ -1424,37 +1445,37 @@
         "name": "臺北",
         "temp": 11.1,
         "cloud": 100,
-        "wind": 8.8
+        "wind": 10.8
       },
       {
         "name": "東京",
-        "temp": 5.3,
-        "cloud": 0,
-        "wind": 11.3
+        "temp": 6.7,
+        "cloud": 78,
+        "wind": 10.5
       },
       {
         "name": "紐約",
-        "temp": 0.4,
+        "temp": 0.3,
         "cloud": 0,
-        "wind": 21.1
+        "wind": 22.9
       },
       {
         "name": "多倫多",
-        "temp": -1.3,
-        "cloud": 100,
-        "wind": 28.9
+        "temp": -0.9,
+        "cloud": 55,
+        "wind": 30.3
       },
       {
         "name": "倫敦",
-        "temp": 12.5,
-        "cloud": 93,
-        "wind": 13.7
+        "temp": 12.4,
+        "cloud": 99,
+        "wind": 15.1
       },
       {
         "name": "雪梨",
-        "temp": 16.6,
-        "cloud": 100,
-        "wind": 4.9
+        "temp": 22.6,
+        "cloud": 44,
+        "wind": 7.3
       }
     ]
   },
