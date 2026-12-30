@@ -1,12 +1,18 @@
 {
-  "updated_at": "2026-12-30T08:11:30.002815+00:00",
+  "updated_at": "2026-12-30T16:21:19.809560+00:00",
   "source": "Google News RSS",
   "articles": [
     {
       "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
       "source": "The New York Times",
-      "published_at": "2026-12-30T03:56:00+00:00"
+      "published_at": "2026-12-30T07:37:31+00:00"
+    },
+    {
+      "title": "U.S. & World - ABC11 News",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBiZzJ3Ry1TVTlMWjd4UDNVNUN3S084THF0VHVXU3JWclRZM0hPc3hqaUg1Mm5tSlREbF9sdjV1U2I?oc=5",
+      "source": "ABC11 News",
+      "published_at": "2026-12-30T03:53:59+00:00"
     },
     {
       "title": "The latest on U.S. strikes on Cuba - PBS",
@@ -15,34 +21,64 @@
       "published_at": "2026-12-29T17:00:41+00:00"
     },
     {
+      "title": "US and Cuban diplomats spar at United Nations over airstrikes - AP News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-30T04:03:00+00:00"
+    },
+    {
+      "title": "GMA First Look Full Broadcast - Dec. 30, 2026 - Central Oregon Daily",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd1dfVnM4REdJd3ZaNHhFQm1iaENHSldyYnl2cE9yczNzbUxNbjJhQk1vcEVSdWhRaTYzRWpuVDl2X1JVTEhsaWVUSTRzQUtFdlRkaTlzT2NlZXY1Y2ZfLU1VcE5uSXpIWm5YM1NmMlVxR2EyaVZuM004anF0dXB0UjZydzloSjc5Z3puQXY1dmZUcnkzM1FyQ2pWMHBGWG5VYTdIWG9yMUNTTlFZb2czYmRLUS1xcGprQjVYWW1XOTV0QjhTOTRTbGRhVW03RHJueUlQUGRLS0EtNGlC?oc=5",
+      "source": "Central Oregon Daily",
+      "published_at": "2026-12-30T13:00:18+00:00"
+    },
+    {
       "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw?oc=5",
       "source": "Reuters",
       "published_at": "2026-12-29T21:28:34+00:00"
     },
     {
-      "title": "See the world in vertical: Top photos by AP photojournalists - AP News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNlA1bmFTRUxVZGpyTDFEZTluYmpFWHlJQi1BX1h3NnFFMFozaWlGc2NNZUlWd01EV0ltTnBvZWVQQVdwV1dvNkZqQmg5d3hYUS1OdnB1NGNGTUNRLUp1VW9SWWp4M3I4WnRaRmpfWWtZVmZLekNrQWlob0pPc1JyVjZYbXY4WDBGVE9TMWxIOFcwY0VFYVU3QVFBYnhTWExNZEk5NmJfWmpxWlVpYWtydE5QSW9CUQ?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-29T23:49:00+00:00"
+      "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rUG9ybGhLcGFOS2JQc01NWl9PancyOFRHdjFiMzVBdl9mNHh1WWoyOExHNENMeFFlQktGams0LW41VUVLRVpzS3d1Wm5mX2Rpa2prUlU4NTBrSkRnLUl3aUhaWU16bndvN2tuVTlwZjJURDA4RHc?oc=5",
+      "source": "The New York Times",
+      "published_at": "2026-12-30T07:20:00+00:00"
     },
     {
-      "title": "World Leaders Criticize U.S. Strikes in Cuba - news8000.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUUNSWUx5Nm5yT3ozTHNuZV9GSHhpYXgzM0Iwc1JIZGtRMkVGbUNENHgwa3NXYzAtNUhXdWg4SDVSLV8ySHJMS1IzYjZ3and3YVlPZ01UT0xHTjRBVVBSeWYxYWw2cGRmbTRjUGN1bzFsc21UTVZFLTBvSHhseXlweXlYd2VWcWdUVmotaGctZUlVeEhPYkF2c1lEd1NnbUE3OXJ4bXl0ZTFGUWxNcEdwaHRodENLZ2t3SURsLThMVi1xSTVUZmtIT0dB?oc=5",
-      "source": "news8000.com",
-      "published_at": "2026-12-29T18:54:00+00:00"
+      "title": "Video. Latest news bulletin | December 30th, 2026 – Midday - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcnFkOEhLVHEyV09JekxUdUJVWVlPcmQtMG4xNU0yemxZSlhhYmcxYk1wN2Q5TU5EOTlfc3o3dHMzNXdseWJzajQ1dW9BMkFXWWJoZlI1RTJnb0VJUEV3WkFkY2ZyWkRUS2p4SjNaSE1MTGJjeC1HNkY1eURSckRKd2NTX3o2RF9TRjhaaHdwWFNidw?oc=5",
+      "source": "Euronews.com",
+      "published_at": "2026-12-30T11:00:15+00:00"
     },
     {
-      "title": "Top U.N. body debates U.S. strike on Cuba as world leaders condemn it and call for restraint - The Arkansas Democrat-Gazette",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMUYyUDNsakxNUTB4TzZWNlZhVklZaEVDX1lISzJBZDUzUXdBc2VyZl9TRURoS1RoNlFpSWZkeDRVd3pHSjBRa0tvTEdVZVNjX0JvbkZJbXRWeHB4aFpXVkljZzlXTmxsZThMSDRZam02X1RtcHd5a1c2bUV6SGNfZGtpa2xaLW5GRFNhd292Q04tVEFhZm5IVGZXZWt5NDZNRE5GVHJOTEZqbUJ4TGJLd2xMbV9ZMU1FTno4YnBYRnhHVzJYMDl4VHJ1SWkwS3dpN25F?oc=5",
-      "source": "The Arkansas Democrat-Gazette",
-      "published_at": "2026-12-29T17:30:00+00:00"
+      "title": "Top International Stories of 2026: US-Iran War, Zurich-Beazley Merger, AI - Insurance Journal",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9scEZaOVlPVThZeUgwbjlaWEw5amFCV0gzdV8xWGhhaWc0a19SV1VxWE10THBnNDBsRFd5eVdubVllcjFyZ0o5QlV0aURVbFVGZVZyMXNWd1Q3emJRRnRVYllPVXBONUJlUDQ3MUVQYmxwZDJnbEJ6eFZxNUlMQQ?oc=5",
+      "source": "Insurance Journal",
+      "published_at": "2026-12-30T09:03:41+00:00"
     },
     {
-      "title": "Latest news bulletin | December 30th, 2026 – Morning - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlRRNXhtb3o3WTY2ZzBGSllHdEY0R2MzTXg4M1BhR2ZUTktZWndzWDV6djBSNHpvY09XeFdBNnh5WFg4NzNldjZxMFIyODdwdXE3S3JLenF0bnJYN2ZjUE1tZVNtYnFEeWt1NUlZc2Vad3Zrc1VsajQtektpMEFvVnJjaE0xNm1vUk9FRDFTdFY2Rkw3WWc?oc=5",
+      "title": "Analysis • What Trump's Cuba strike means for Israel – and the war with Iran - Haaretz",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOR0NoYVBpemZTZXlBQlBrR1A0ZDhkWkhibWtHSE8yZVJQRnBMWjE1NVpkaHJGck9jam1acHU2Ul8xNXQwWDJ6RXJ4QjdzREY2V3FvOVRkRlV5VUNCbTJpUU5mSlhwTGdPaTM1OGN1Qkp1V2ZfT19yYzdIZVFmZkFkYnBvOEl5eXI0bm9GR0RvcjdvcEt2UmR4aHRlVzZwYm4wYktmaENnSXQ1anBqd2xRNFFLdUdydUJuRmhzVmhvbzhfQmRJSmNVMldYaWV5M2Z0UHdMZXdRV0RiZjFybEhqMVg3cDE1SHVlTkxoRC15TE9xVEk?oc=5",
+      "source": "Haaretz",
+      "published_at": "2026-12-29T17:52:00+00:00"
+    },
+    {
+      "title": "Latest news bulletin | December 30th, 2026 – Midday - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZTh3bWQxOW96aGVZdG1OOXZWaDhfVURDNTNuUlFTSjVEN0ZNdWtLZDFZMW8tb3A3VkRESFV2bFY2cWczX1c4RlozLTFGRndHOVJWSk1MWGQwYnRFeHdpR2hmOVNqc09fZnktMnBCTHVidnhoUjhrQjVnVG5odVhFSmJSUFZkT3l6RXhNWU5iUnpMMTZqdVE?oc=5",
       "source": "Yahoo",
-      "published_at": "2026-12-30T06:00:00+00:00"
+      "published_at": "2026-12-30T11:00:15+00:00"
+    },
+    {
+      "title": "Live updates: UN holds emergency Cuba meeting - CGTN",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjZYWTFYRm5DMUFiVGEtM09uLWxfVTEwSDlndVpZVUVBV2dSalczT2h4YkljWWJqZ3NWQWNEbTJrSEo0Q1A2QnRZUHBTeTkzZE9HblpVc3g4Y2pxd3dtN0puVlhkQzhVdlRFS0ZiWEVnbkZHUVdELTItWWpWMTRiV2JsUFZvb0RVRmQxWTh6cENGaXcyelhRSnp2bkxjV0tTWlJnSkJn?oc=5",
+      "source": "CGTN",
+      "published_at": "2026-12-29T21:33:54+00:00"
+    },
+    {
+      "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike - News4JAX",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGxyRk5uSGRWNlRrTjE3RGlZWVBKeVF5aXpXOWhoZUZvU1liRU4tYURWbGtNd1VNZFk0Yk1MeGwtRzlzeW9JRm96YXRPTWktZ1ZNTWF4UFlOempzaFo4Rjc4WUI1RkMtS2VNRGNtSjlIZlhrdHVIZDl6cjFYZUpqTFFhWWlHbmp0TWF5NkI3YmF3QUg4aFBrRWxwQkJCZTR4T1hJQnF5bTJqUGVwN3ZzYlJxOFFDbkthUGIzNEF4N3B3SUh4LUE1RWRONGxHSVlZWjJB?oc=5",
+      "source": "News4JAX",
+      "published_at": "2026-12-29T21:13:36+00:00"
     },
     {
       "title": "Mikaela Shiffrin clinches 111th World Cup victory, breaking record - CBS News",
@@ -51,16 +87,22 @@
       "published_at": "2026-12-30T03:38:00+00:00"
     },
     {
-      "title": "See the world in vertical: Top photos by AP photojournalists - Union-Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPR0dBYmpwMkJMcWIzU0hXYVJVWEhRMW9CbFZ2YzRWVTlwWnNsTTJzVE9jN0d2anlHeTlwT3F5aDJPTzM3TDdxbC12dVpWZHpaYVdDU0hOZXhmclEzVXl6VXNWbmI5cjhKTWYxZFRzOHlJamZ6d3VHaF8wT05kZ3dnWm02YmprVURrTHhFY3Jqd1hIUzB0NVkxVlRRVm1ucS1naUY3Y2w2bnBtVVdOTEZOay1PNWoxYWcwMjdiT0k0VkQ0WS11VXBaMVdEa0l6ZEJWNWhOdmEtYU03NDhKOEkta2gtT09JcXV4enc?oc=5",
-      "source": "Union-Bulletin",
-      "published_at": "2026-12-29T23:49:30+00:00"
+      "title": "US defends operation in Cuba amid growing international backlash - Central Oregon Daily",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUmFNeVBPaVBVWlktdjVEUl96bkNId2lOSC1tTG1oMHJWTzNCbDFId01wZldiNjVrYUEyU0tZeTJQWlBXdlN0aGhwRllsVm5CVnFjOWpZSTJCRWRac0dLQlFJUjN4UjBqT010Qk4xdVprVWkxV3dpdHdjdkR2bzRtczdtSG9iMEhxNlFwb2ZqZWlKT0hwSC1zYy15ZGJRc1VGUjF3UC1iSzVEazdmb1l3eDZEVlFOU3hKUUM2dXBaLTdVMDlzekp0U0Y5aTVKN0RDRUQ5dTMxcjdEc2ZXcjFuMUdhX1Q2OUhrb0lOYWVtSVEwdHd1UDV2bg?oc=5",
+      "source": "Central Oregon Daily",
+      "published_at": "2026-12-30T01:01:03+00:00"
     },
     {
-      "title": "Headline News Summaries, World News, and Breaking News - Newser",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wR05nWEhSNGFCMXE4anRCamEwdWJib0RPWEVTZ1lvcXJ4TWtKeHBxZ1FjY3VyTU1PVjRZcktIOHZpUUtxLXRfYWctQ1hXdw?oc=5",
-      "source": "Newser",
-      "published_at": "2026-12-30T06:00:00+00:00"
+      "title": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T20:31:34+00:00"
+    },
+    {
+      "title": "What we saw from Caleb Malhotra and the Canucks’ top prospects at World Juniors - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU2doQS1tLW83SHMyN3loc0k3b2o1NW1IN1RJWWN2RmRoT0tnYUROT2R0SEVsZndrNUhnMjh0VWZ1N3g3YWRqTFhVYkZWRE0ySW1xTFhNdG1kY0w0dnc2c0s3d0RiSkFaU3l5dWU2ZVJEMldCWkNKYm45RmNHSjV6SUNhY2x4dk12V3Bqa3hCZEE1Q2s?oc=5",
+      "source": "The New York Times",
+      "published_at": "2026-12-30T14:00:56+00:00"
     },
     {
       "title": "Canada, Czechia stay perfect, USA goes top of Group A: World Juniors takeaways - The Athletic - The New York Times",
@@ -69,10 +111,40 @@
       "published_at": "2026-12-30T04:11:32+00:00"
     },
     {
-      "title": "Zakharova: US is world's largest debtor - Breakingthenews.net",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZFc3VmdzOGZLQ3g2Y0puYjVFcVBOdnYwT3hXX3ZtcW1NNDZheTZFOFQtcnhqZUlvWktiS3FrcGFuckxqbGR0UmVlR3N4S1NvcVdfejBZdEVJMGpyNUV6N3dwcGVoYjBpSk95akdoRnpySXprZXJiUUdSQml6bG5nRWRnOW9RenNfeHVMWg?oc=5",
-      "source": "Breakingthenews.net",
-      "published_at": "2026-12-30T07:11:00+00:00"
+      "title": "See the world in vertical: Top photos by AP photojournalists - The Killeen Daily Herald",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMXAtc3VqZnI4TEJ1ai1NWDE4cnU1NFYyTVY0N0dwcENwOGdZS0ZMOUVTanJSUEFhZ0prcTliR0hid1NDQXpqVHV6RHBEcjByUW8yWGFuZDNKck5nX1M2MmJGQlBWRlVFZVd0NFQyYzQ5RGxzWTVfR180VGw0bzZlUnpEaUcyalZOWkFuS1RBNjlXMzhTM0xtQXNVLUtPbzRvUVlOOVczb2VWNU1ZWktVN0NSRWJfV1pCcndwd3RfeUQ5SWJGMmhrYjBiTlV1djdXeFZDSHBfNXk?oc=5",
+      "source": "The Killeen Daily Herald",
+      "published_at": "2026-12-29T23:49:30+00:00"
+    },
+    {
+      "title": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcEJWa2pMcGludG9QS2VpWmJwbW1mU1NXak4yUkFOZHI1ZHBYNURwZlYta3dOM3pQOGpWNHFxNDkwa0NsUmZCYktvQmdqa3ptSHRnWm1vcW51cmlSN1E0ZTRWRFZHOGpuY21USmJtQUU1MjdSWVB3eXQwa3ZseFdEVklWS2p4dndNQnZ6b0RVY0tMMC1VSUJTaFRBc09hOXduUGFpWW5ieHQ3WWcxTTB2SUNwNlVyYm5obHJwZldWMGhYckxpM2NkWFZMWDFIajJzM0pFd3d3?oc=5",
+      "source": "The Guardian",
+      "published_at": "2026-12-30T08:04:00+00:00"
+    },
+    {
+      "title": "Xinhua's top 10 world news events in 2026 - Xinhua",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LOENQX2hVRXBiNGMwM2I3WUZMVGE5XzJVZ0pQU0V6djFyNk03MEVjdEdnQXdfTnFPZnFCd3lDQWFZdkV0bFF4U0F3enFlLUhucXpzVGNFanJadGpYdzVfQWhPVTlLaWNwdVFHRWVoNURFY29KVUdFZVdHQlg?oc=5",
+      "source": "Xinhua",
+      "published_at": "2026-12-30T05:28:30+00:00"
+    },
+    {
+      "title": "Top U.N. body debates U.S. strike on Cuba as world leaders condemn it and call for restraint - The Arkansas Democrat-Gazette",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMUYyUDNsakxNUTB4TzZWNlZhVklZaEVDX1lISzJBZDUzUXdBc2VyZl9TRURoS1RoNlFpSWZkeDRVd3pHSjBRa0tvTEdVZVNjX0JvbkZJbXRWeHB4aFpXVkljZzlXTmxsZThMSDRZam02X1RtcHd5a1c2bUV6SGNfZGtpa2xaLW5GRFNhd292Q04tVEFhZm5IVGZXZWt5NDZNRE5GVHJOTEZqbUJ4TGJLd2xMbV9ZMU1FTno4YnBYRnhHVzJYMDl4VHJ1SWkwS3dpN25F?oc=5",
+      "source": "The Arkansas Democrat-Gazette",
+      "published_at": "2026-12-29T17:30:00+00:00"
+    },
+    {
+      "title": "See the world in vertical: Top photos by AP photojournalists - AP News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNlA1bmFTRUxVZGpyTDFEZTluYmpFWHlJQi1BX1h3NnFFMFozaWlGc2NNZUlWd01EV0ltTnBvZWVQQVdwV1dvNkZqQmg5d3hYUS1OdnB1NGNGTUNRLUp1VW9SWWp4M3I4WnRaRmpfWWtZVmZLekNrQWlob0pPc1JyVjZYbXY4WDBGVE9TMWxIOFcwY0VFYVU3QVFBYnhTWExNZEk5NmJfWmpxWlVpYWtydE5QSW9CUQ?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-29T23:49:00+00:00"
+    },
+    {
+      "title": "Cuba attack: Trump faces international criticism, but finds support from regional allies - BreakingNews.ie",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbEhqS21mRFRZZWpSckMwZGR1dUZ4UTh2Wm9pU2VuWFNCVUZOYTRsa0pmYzViaFJMVnRKekpvNE85SzBwVGd4MjdTREE3aHVTcEJLS01YaG11ZnFjeVZWUmZOX1llSE9LM1U0SjQ4cWkxcnVxRWJVRlRMNHZpazVQcWo1UHhMZ0FyUWJfNkN3eHJJeEo5dEhjanhjdzFNWW1PUHN5ajMtQjQ1YWVqNGE2aU5OR0NFbE5Jdjl6SG45MnBDaTZxMFI4cG5WQ3FDWVB1c2c?oc=5",
+      "source": "BreakingNews.ie",
+      "published_at": "2026-12-30T11:06:07+00:00"
     },
     {
       "title": "See the world in vertical: Top photos by AP photojournalists - Clinton Herald",
@@ -81,28 +153,52 @@
       "published_at": "2026-12-29T23:49:30+00:00"
     },
     {
-      "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
-      "source": "NDTV",
-      "published_at": "2026-12-29T23:41:00+00:00"
+      "title": "Woke California county rams through the world's first cigarette filter ban - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQkFteC1HcjZFZl80MTljMUF5Z1pobnRDRnR5RXkwU1QwZEZGWl9hQmZnUXlXQUJTa2pZOEo5bmoxaXY1T1lKc21fcFdlRmJQUmo5UlpGdTVqYmp1WFhTZm9oZ2haUGdtMVI4a29UNzJyXy1UR2dEaHloblV5NEVybERVcDZZUlhSb3FDSE5sa3lPOG9ROGE3RTRBRW5LTU01dU9zUzVUNmZtLU9lb1ZxSHpubWVjODNFNEoxWkE0ZzllbW5JMVZkODltVjk?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published_at": "2026-12-30T04:18:20+00:00"
     },
     {
-      "title": "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting - PBS",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkVCM3hJRU5PVXZYRjA3V3FlOVNKZXRHNDJTYVdEM2xPVWdlUkZmNDVCUWIxcHcwekxWZGpWeU5RZ2p2R3BwREQxQVlXS2xoeThLdlNtZ2hsOUJ6NlM0YlM4WTFlbXdyazk3cW0yYXp0RGloUjRXclBCM1NYX0RmRVBCMlNLc2VUZDlDcUdnTEo2cUJrUTRhTjU0d0Mwa0xpdTdDbUxPNHB0RmUwQnF2OXBlLVEzQkNSLW9kc29Mdzg?oc=5",
-      "source": "PBS",
-      "published_at": "2026-12-29T16:03:13+00:00"
+      "title": "See the world in vertical: Top photos by AP photojournalists - Ottumwa Courier",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObWVsRGtCT1lBamVYc1RtSUs3NnZZWnFwSXRCZmxtYTBCVkRNb0NUdHNFOGkybHlxSDBDdndxUUltbWNDSTNVTkpLSk9PbVNzWEZDRkVMSEJyRTBGdm1xOXgzVFRKVENLallwZ2x0VWdJbTRlallsVzZoNFdIQ2x0Sm1ncnU0dW1QaV8yWTE4VWx0d21sbElHNjVKM281cVNjT0V4MUVXeUNUUG13a1FxSy1zVjJqTHNsRjBYT01ZcmlZSmpqa1hIUDRNYVdkMi16QXdiMkdhWUFXX1JzbTM1NHI2X2p2THpKbHRwMkg3WkU?oc=5",
+      "source": "Ottumwa Courier",
+      "published_at": "2026-12-29T23:49:30+00:00"
     },
     {
-      "title": "World leaders criticize strikes on Cuba - news8000.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXltamFGQ2tBdk9LSkxNYm5BRFlEVU84ZjJTTVVlSHRFUnFSTHJFSE9PT2dCdXFGY1NnNkdTa2VCRUxtcXA0Q2JjMkl0WkFpWVNGekRiQlBsVG9scWx5MDZpRW5obUtHcTEzbE5odG5VZXFqWmFZd0Q0UVJrenkzWnEzcWN2SjBnWTR6WjNtZGpQSVdxYi1SQW9wclU3RGE5d2MtVGFUU1BHd1hiU19QSmtZbEY1RHhU?oc=5",
-      "source": "news8000.com",
-      "published_at": "2026-12-29T23:18:00+00:00"
+      "title": "School assembly news headlines today- December 31: Top national, sports and world news curated for you - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN08tamxCeWRVNEVEVW9taWpReDJyZ19ya0thSWctZ0hOQ1dQTG9oeXdZYUNDbDZ2ZzBxeVpMYlppWXF6WW93RHVRNHpNdWZnUHIzbV9lWFBKTG9na3ZPLUl0eVRZS25jYW1PSVdMUmJRdU9lQVNTUFhiRFlGc3pURUFDZU11bDJTM0Q3VFByRHBicmhITFkycWQzSnY4UHdndTBIYmRTN0RNV3VJdnpSM2FBQnhPbjIzQ0FqUlJyYmxwVjRZc2g0aEhuTy1HWGZVZF96SV9xUkkxMVF1a3hPaVZXOGI2S0U?oc=5",
+      "source": "India Today",
+      "published_at": "2026-12-30T11:55:27+00:00"
     },
     {
-      "title": "‘I don’t want a third world war’: Protesters rally near White House after Cuba strikes - WTOP News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeW5Od3plV3ZCNlYtckZyX24wZlh4VzJDYUdTMXc2NmNhR2xLNktiSGQtQjRtcUxFYXY4QWdDUmVuZHJ2VjBlUzA3T1VhdXNJMUd1WUk4bTlub1lXSlFsYnVPZXZXbk4xcEJyOXB0Ul9WdUZrenZRQ3JtWjFRUnZ5YmZZeDZwcVhm?oc=5",
-      "source": "WTOP News",
-      "published_at": "2026-12-29T10:33:04+00:00"
+      "title": "Zakharova: US is world's largest debtor - Breakingthenews.net",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZFc3VmdzOGZLQ3g2Y0puYjVFcVBOdnYwT3hXX3ZtcW1NNDZheTZFOFQtcnhqZUlvWktiS3FrcGFuckxqbGR0UmVlR3N4S1NvcVdfejBZdEVJMGpyNUV6N3dwcGVoYjBpSk95akdoRnpySXprZXJiUUdSQml6bG5nRWRnOW9RenNfeHVMWg?oc=5",
+      "source": "Breakingthenews.net",
+      "published_at": "2026-12-30T07:11:00+00:00"
+    },
+    {
+      "title": "Waltz: Trump had no warning of imminent Cuban attack | America News - Yeni Safak English",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdzFueEV6M0tVSXh1OU5Md1B4OFRMTV9KR3BhUmhGQ09QWl9wWGpRaVVzV3JJRHhBRTA3dWoxb01GXzVLQWdFQllkN0pkd3dFUDZHR0xpaUkwTWtZYWtPY0oxcWVPU3hnd3E0aC1MT19DME05MkF6b3hQTGtfR2lqYnAxTkhQYlRicjBaXzViQm9qRl8x?oc=5",
+      "source": "Yeni Safak English",
+      "published_at": "2026-12-29T20:51:05+00:00"
+    },
+    {
+      "title": "See the world in vertical: Top photos by AP photojournalists - Bozeman Daily Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcE50bFYzeGJVaXUtOXU0ZXlGVUo3Z0RISkJGS2VBNHJ4enBaQWxDM2RncktGZ1lWdGU0S1VaendIUXhhVkstWkpka2Q1R20wdVdvanFTZFBnOUhBbUhYQ1lwUTBjVHZzbTJST3g1ak1pdnR6WmdfVjA2SWhRSkdRWlNKa3ZXSC1OUzM5RVlsSXFFQi1DZnZpblpyYVpQYVczczJhQXNUZ3ZfTEI2Zk1zcVRlaS04V3BCWG5MRmNmd055QkVOZG1mZzUwY09SMjY1RHJZdTUzOFFCVkZUOWIteGQ2a09PRjh1ZExqTkdB?oc=5",
+      "source": "Bozeman Daily Chronicle",
+      "published_at": "2026-12-29T23:49:30+00:00"
+    },
+    {
+      "title": "Earth just experienced its warmest November on record by a wide margin - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaV9USHNrUXZfVWxvdkpTb01VZmFqd2FRWDNuV0I1eHRtSWRUN01kOHdxaHpiVndxdzVLUTZzcU1fbWZ2WkF5VkZUd3hyQWJPTjFKR2l4SWNiRTF6MVNFOFRvdFEwYy15T0NsYU5QMFFtVXZ3cm1KWDNTYzVPYlVKdlA1WU5jd3czZTFURWpydVJOQdIBlwFBVV95cUxPenJ5TnFTVDlyV0tIdUZHOUpJbkVTSktXWXJQODA4bmdDWmR6RldjY0NJTm1FbEl4b0EyaHA1TU1FbUJsNHFTZWJOaWVONW1SMUN4c0pkNUc2ZXFUcjU0T2ZXNEszNkpDczlNVll1OENxc2xSdXE0ekg1bzJySVdCaENjQkM5Nk41WWF2TGRKUUtfc0tTaXd3?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-30T11:20:38+00:00"
+    },
+    {
+      "title": "Last Weekend for World of Illumination’s Rockin’ Christmas - Atlanta News First",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzFkN3NvWGViMXNPTmpZRFRYanpiR185ZjY2WFlKRmN5bWhNQlBERE1fY2NGeGtJaVBOdlBxTHVJekcxbEFvTnNqT0sxTENoRzdHelYtbTNHZkJ0UFNQQ0RnX0ZadUtiNkJDWGhTNHVOLWZyY2VsenIyVWhEdHNmQWdId2ZoblZsa3RjQVN0Q2s0NUFrR3Q4dGln0gGuAUFVX3lxTE56Q21SaFBUX3g3QzJ4WDFIZk9FWHFnRGVNMFdsVDUyUGc0b3JLbkNzWXI5aE1EZUdBbmNHdVc3OXZGMldsekNpdFZCOER6eFhLNXBkMXItNkY1eGRXZVFDbHpRVGhfR3QzaUhFMS1pLTZFYlR6MWQwR2FBY2pnQWpRaS1BSDdTZU9fQWxYeGZOQVk3enVjMkV3X25JYUd1WEhrekROQjNuOWNfNGFsQQ?oc=5",
+      "source": "Atlanta News First",
+      "published_at": "2026-12-29T17:53:00+00:00"
     },
     {
       "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State - Decrypt",
@@ -115,102 +211,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVE1sSkJjTFBoQ25Sd1RlN0hybDU5VmxZNjVpeGtzdTlDV1hMSkVSNGZwWWhzaENvRlAtOE1TckVHa0Yzc1dOQXcwN2FZZ09BUW9Rd1hVTWQ4ZXZYdGwyRlFySzJvdEdYNGxkeG5wejNmRkltNVU1WE5jYVJnTmwwTFZyQUZrX2hlOXNYc2hNVFYxNXR6R09yV1ZMWHVnZWs4WEVkcTdpNnptZ0c3SWJtMlF4NXZic1A3eUpMcGJ0c1I4d2JLMmQ4dzFPOWVxSzJPMEl6YQ?oc=5",
       "source": "NewsBreak: Local News & Alerts",
       "published_at": "2026-12-29T20:42:27+00:00"
-    },
-    {
-      "title": "Last Weekend for World of Illumination’s Rockin’ Christmas - Atlanta News First",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzFkN3NvWGViMXNPTmpZRFRYanpiR185ZjY2WFlKRmN5bWhNQlBERE1fY2NGeGtJaVBOdlBxTHVJekcxbEFvTnNqT0sxTENoRzdHelYtbTNHZkJ0UFNQQ0RnX0ZadUtiNkJDWGhTNHVOLWZyY2VsenIyVWhEdHNmQWdId2ZoblZsa3RjQVN0Q2s0NUFrR3Q4dGln0gGuAUFVX3lxTE56Q21SaFBUX3g3QzJ4WDFIZk9FWHFnRGVNMFdsVDUyUGc0b3JLbkNzWXI5aE1EZUdBbmNHdVc3OXZGMldsekNpdFZCOER6eFhLNXBkMXItNkY1eGRXZVFDbHpRVGhfR3QzaUhFMS1pLTZFYlR6MWQwR2FBY2pnQWpRaS1BSDdTZU9fQWxYeGZOQVk3enVjMkV3X25JYUd1WEhrekROQjNuOWNfNGFsQQ?oc=5",
-      "source": "Atlanta News First",
-      "published_at": "2026-12-29T17:53:00+00:00"
-    },
-    {
-      "title": "See the world in vertical: Top photos by AP photojournalists - The Killeen Daily Herald",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMXAtc3VqZnI4TEJ1ai1NWDE4cnU1NFYyTVY0N0dwcENwOGdZS0ZMOUVTanJSUEFhZ0prcTliR0hid1NDQXpqVHV6RHBEcjByUW8yWGFuZDNKck5nX1M2MmJGQlBWRlVFZVd0NFQyYzQ5RGxzWTVfR180VGw0bzZlUnpEaUcyalZOWkFuS1RBNjlXMzhTM0xtQXNVLUtPbzRvUVlOOVczb2VWNU1ZWktVN0NSRWJfV1pCcndwd3RfeUQ5SWJGMmhrYjBiTlV1djdXeFZDSHBfNXk?oc=5",
-      "source": "The Killeen Daily Herald",
-      "published_at": "2026-12-29T23:49:30+00:00"
-    },
-    {
-      "title": "Biggest sports betting events across the world - News Channel 3-12",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYlZNQlNOQktvaHY2Yi1jSXVFMmEtRXRkWDlZdlNfRHFySWJOT1FGU183dW5SdjM2RFpyVGUzQXA1UFdNV093cUFYSk5HdWFMZHQ4UGNwS0l2bjNhaE1MMTNxdnJzNXJTb0RMT1hkOWlEb0lMMzNyV2FSb1d3RGVkclZxQ1BXOEdhVkNvejBTakhmbkstR1o4?oc=5",
-      "source": "News Channel 3-12",
-      "published_at": "2026-12-29T23:50:37+00:00"
-    },
-    {
-      "title": "Video. Latest news bulletin | December 29th, 2026 – Midday - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNamVmaFhrQzdfUFM1WlZIczRTbV9vb0dZdFNod2dzNnNNRXdxaGlvQmwxdzJhTjR0aFJPNGZodnJlYlB5VC1uR2pkQmpHUlpJbTlwT2UxVjNZcTFjLXVtbTlwTDU5Yk5fR09QeEd1N0lNTGpDRWl5MHBYLU5jZHdIT3RnM2dWamxqY254ZjRUR0d5QQ?oc=5",
-      "source": "Euronews.com",
-      "published_at": "2026-12-29T11:00:15+00:00"
-    },
-    {
-      "title": "See the world in vertical: Top photos by AP photojournalists - Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcE50bFYzeGJVaXUtOXU0ZXlGVUo3Z0RISkJGS2VBNHJ4enBaQWxDM2RncktGZ1lWdGU0S1VaendIUXhhVkstWkpka2Q1R20wdVdvanFTZFBnOUhBbUhYQ1lwUTBjVHZzbTJST3g1ak1pdnR6WmdfVjA2SWhRSkdRWlNKa3ZXSC1OUzM5RVlsSXFFQi1DZnZpblpyYVpQYVczczJhQXNUZ3ZfTEI2Zk1zcVRlaS04V3BCWG5MRmNmd055QkVOZG1mZzUwY09SMjY1RHJZdTUzOFFCVkZUOWIteGQ2a09PRjh1ZExqTkdB?oc=5",
-      "source": "Bozeman Daily Chronicle",
-      "published_at": "2026-12-29T23:49:30+00:00"
-    },
-    {
-      "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-      "source": "EnergyNow.com",
-      "published_at": "2026-12-29T22:37:53+00:00"
-    },
-    {
-      "title": "The latest headlines - as UN chief condemns US strikes on Cuba as breach of international law - ITVX",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmxTUzhDdWhSM29Ua0E1b1U0bDNNbEs2N19DbFdXV0VNN2hSeUdranpOZDZRblBMcFEtN0Y5dGZjdWRrQnZqUERqUXlNUWJyMDFLejNhbG1sZzlYWV9kSmdaN1c1TE1nOGI3dV9nWWFfOEtpTms2X05RWlpiQVhobllHcmhZcFVYb0xqZVJORXFZd041alV4bGtIVkxWYWpNRDA1cjFvM1ZfUzZiZjRyZzQ2ZXg2ZTF4TXp4OGtQN3AxaVpvU21udkdn?oc=5",
-      "source": "ITVX",
-      "published_at": "2026-12-30T00:01:00+00:00"
-    },
-    {
-      "title": "See the world in vertical: Top photos by AP photojournalists - WINK News",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVXkwX2E2a0xHMERRaEVtWXNOQ3o0ZUFXTmtXWEhiaXZldmhVYlRGRGt4aEhjNm1FUVlmc1htTFRDbndhVktwbjhxVVNaMmFRRFFscklXQnp1Tmw3S0FoZVFBbWdzMF9mWUNNT3NnUkRBdGdaNjhmRW1MWGxmVzRKZnNmbDZSODZRX0tJOVBkM0tiZG5KWW1CNHdSYnNRbWFybEYtN0o0UnlLcnF3aDM3YnlYTGM4NVctSmYtTGVrRU1Ed1NHRkprUUdmajNWOWlRZWMxY1BSUFZBUkFxQ19kS3RGNU1UVWxa?oc=5",
-      "source": "WINK News",
-      "published_at": "2026-12-29T23:49:30+00:00"
-    },
-    {
-      "title": "Clint Eastwood's Daughter Francesca Reveals Last Photo She Took of Him - The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTWR6R3RWLUlMLVg4WDB2OHpGR1E5VUVvc0dvbDBoU0xkT0ZzQ2plckRDS0xfeERHdUsxV3l6S3JYakJDbjFvc1JseDhpU3l1ek00N0VZdmdwS2dDOXdIT1FHMXU5bHJHRmpUTUpTbHh1aVFsRUx6ejBldXF6dk10NDVXZGZtdDNtNHRpQk9nUjZEc3dPdlIxYU9lVE1JVTNMZ1RJUjBiaWFYb1hJVFZGalBxUXhEQlhY?oc=5",
-      "source": "The Hollywood Reporter",
-      "published_at": "2026-12-29T19:53:15+00:00"
-    },
-    {
-      "title": "The World’s Best 2026 Gin-According To The Top Spirit Competitions - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSmxaeTJ4QW5JWWZNbHdzTnBkZ213VDhQU3F0Mk5Va3l0Y2ZIUGwzbjFxYVFYUjJJZXc3MkVWLVQ5YWFvMzJMQ3RDQURndVRTalluQzRaVExfNUlKYW5aRFRkd3BpTFZuZEJ3WDFMUXo1YzdVcWpfOEhiN2pac0RadFV3d3dLLVlXaFFfZlpDLVpJUG5Kb2tqYVliUDVSamJFZW93V2ZsdFY5R0EwYnA5LWxDN293M0ctdlE?oc=5",
-      "source": "Forbes",
-      "published_at": "2026-12-29T12:15:00+00:00"
-    },
-    {
-      "title": "New details on US strike on Cuba & other top stories | Dec. 29 - Central Oregon Daily",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOV1hlUUR4TlNtYjFLbnMyMnpJbGRoN2ZBb3o0NlVCUmRITEMzS090SElLdlUtbzFBbG1KcW1yMUlmR2NOYXAwb1lsMmJleG14dnh2bWVyZXFfVTdzWFpSTzB0bm95MzVXV2h4QlJaTHNfYnlVR3NBZG1PVmJrSE1CdVRzX3lscEk3dFdKb1NXUHhiU2s0NUZOR1AxWVpHalFsTXZrbDhjNkI5eXdUdkNOb1lhZFB1LTEyclRrVnNwalM3bDNTUnoxLXkwaGFSNVZBNnlOeFNWQTVTZE5LUkRjS3ZBVHp2ZXpiNzRZVmhvNA?oc=5",
-      "source": "Central Oregon Daily",
-      "published_at": "2026-12-29T14:24:14+00:00"
-    },
-    {
-      "title": "Macron says US strikes on Cuba violated international law, Trump hits back | America News - Yeni Safak English",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnlTT2RScVRMc2RDbC1tN2JnVG90b2RFY3B5RFpqRWl5bTFYVmVHb0M4SndxQ3BqblNYRWt2cW9LRVh5azNUeERoRlpFaG5FbGYxOWczcEoyVWlCQ2hyY1JQY1IzTU9PZXMzWVNwWTVDSFUyUFVjOXBadWkzOGtqMEFZLWlBSDI5Z2g2ZzBHckRhNWl4dkZCUU02X2VhaDJnNFhZdmRwemxhbjVkREg1SXRn?oc=5",
-      "source": "Yeni Safak English",
-      "published_at": "2026-12-29T09:00:43+00:00"
-    },
-    {
-      "title": "Micro Powders Marks 55 Years - Coatings World",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aY1pjWWgtaUh3bHRUZDBYeXBGekE4Y1ZhQWhPU09RX0gyVlJKcm5mcDNmSkVCWi1uMVhvM0FfWm1scExKMzN0ZnE2d0NFQWJhaU5GWEs1a0NUNDI5YkFLTmNKY21rRko5bUZTblU4Wlo4SWJBRElUanhEdXl0UQ?oc=5",
-      "source": "Coatings World",
-      "published_at": "2026-12-29T15:53:11+00:00"
-    },
-    {
-      "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 29, 2026 - Central Oregon Daily",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOa2tweXJ0Q2Q0YW1oRzhvelhOT2FGMFJJY1NERUsyV1hxNVc5YXhrUkxWalZmOWxfWk10SURKOFlZSGRfYWxEWVhrQ3VFZjI2S21RdElZc0J0RW12U0x4Y25vZXZQQ1FtU3dvdGhkYmtEb0lkSjQ4dXFLRFZ5UlFvalgtLXJjeFFCNDVnRXFwTS05eW05SHlMSTZ4NnBuNTd1WkNxM0xuNUZvN3RUU0FQaGdnSWh2d0VhYlFYSzhTX2w3Y0hoU0N1SDhmQU4tSVRWSU9jMFZpTllDeHJLbExQNmR4dlRHT2FIQ3pveFFkVFRGY1QwS2ZOdk8xb2I?oc=5",
-      "source": "Central Oregon Daily",
-      "published_at": "2026-12-30T02:30:36+00:00"
-    },
-    {
-      "title": "US dropped 32 precision-guided bombs on Cuba, Trump says | America News - Yeni Safak English",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0hHZ3N4czl0STl3elk1Mlc4SGVPNGdEb1kybmlHYUJmQVU1TUtYTkdBcXFNUkVuYTh6SzRDUnNST3ZiMWl4U3VlSzVsdHVYSHlRZjRUa1ZjVG1aRDVGTjJhRld0bTlGbW83cThnenYyUFVzY2tkYUdCTDlMai1OaTFfSnluQlczSjdsV01qMnpsNk5rS1QwaVBn?oc=5",
-      "source": "Yeni Safak English",
-      "published_at": "2026-12-29T09:02:23+00:00"
-    },
-    {
-      "title": "PDC World Darts Championship results: Rob Cross ends Beau Greaves' run; Littler wins & Joyce stuns Van Gerwen - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9INmpQdmkzM1RRaGxSNnhndEFoUUJmdEp0cXM2NV9zMFZlU01ZVW4yazZ5bm5VXzRmOC1MaHUzRkhKVmdVVWJ4Q0RwczV0YVA4c3IyT2JBdmFiUnpuanBoNVh3NTI?oc=5",
-      "source": "BBC",
-      "published_at": "2026-12-29T17:03:54+00:00"
     }
   ]
 }
