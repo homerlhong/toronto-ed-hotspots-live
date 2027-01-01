@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:40:12.782558+00:00",
+  "updated_at": "2027-01-01T18:08:30.042040+00:00",
   "status": {
     "quakes": "OK",
     "events": "OK",
@@ -16,78 +16,90 @@
   "news": {
     "politics": [
       {
-        "title": "2026年國際局勢劇烈變動。從美軍逮捕委內瑞拉總統馬杜洛、高市早苗率自民黨大勝，到美以攻打伊朗、哈米尼身亡引發能源衝擊，各國政壇與地緣政治出現重大轉折。\n\n科技與體壇方面，阿提米絲2號載人繞月，SpaceX、Anthropic相繼上市刷新紀錄，西班牙奪世界盃冠軍，歐洲Z世代也因高物價上街抗議。年底則迎來民主黨奪回美國國會兩院、黃仁勳閃辭後復職，以及川習普三方會談登場。 - Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi_AdBVV95cUxPSjR2aWFQS2RMWjdLZFdadGdpakd4cDZnelItT3dIYkFWZVVwQWlnVzdveldicmY3RkdjWXFtejRvek5paDdLLXRldklYaWdjX0t4T0JYZ0dFVm5DVGpnVjNfTHZYNTdwMURzeFEySGViZ1VCWmNjdWhXeTJ3TV9rQURJd1p1M1NxUTFfXzhWYkJtSTR2aW4wWUF1bE5abVpHY04wTWFRbGhtTmNSdzdXcDdwNy05cnA4NDI1T1hTSFU3ZjUzdUhCZmJlVmU0aV9IcDUwRzkwdC1hU3UzQnhBVHk0RXVGSkdHQnd2MDQ4WFg0UjJWb19kOFAyd2Z4d3hINzB2ZDVXRTl0Si0zNG85ekh0TTVESHRmaV9VZ1JxenJIS2VUQTFvMGpHWHVYOTFyZDJ4aGYyMzNlbklIWTJUcVlrdjlLQkQ2TExFQWJsSXQ4ZmtrUHdHdDJEcmtFU3Z4XzE4M1lLT0RjaWZsMjN6WjMyNWF3d1RwTXhGNGFTOHpKSzRWeEdEcjN2NWY4Vm5xVUd1cC1JcTBLMWY3bWFlMVZYUE9UdUxYY21uTThhY2RtaUwtdWItNnE2SFNiY19BSXFzR1NOM3VBUXpyaTNyUXRVVDg3M1hxQ0FJZ0s1Z1BMR3JYVjY4ZlhacDROX0FJS2pMUFZkN3d0ZmwzTHpwbzFaSHR4OTYxa2c4MExZbUJwRGZoZkRkMm96d1RwU1U1QTZ6MklTOTRWdlBoNmpsSzdPQnFlYjRXQm5wSHBXYnQ3S1UxcGxpbngtZko5R25jZHZzU0lnRkxOYmZpMm4tQkhPOHVzazk0RGpQNkpFQkVKV1NtYkpvTnVPSkdqLW9jODc3VnZFQV9hRmpEanRhWlJYc0xoTGpXUlFlbHhIMzdmMlB3SHJuQnNUTXNXQ1ZxSHQ1Xzg3TEQ3UmtJRzlIcG5vdlBvWXI1d1dhX052WlFZV0lrMThTVzRBcVRLQ3VrT0ZweWFseTBTQ2FUNHNMcHVlTlI5aGRMS3RaUUtvcWxhOFNDSEpvLUdvWXcyTDh3S0Q4LTBUTmN0dDNBTVlDN2FCaGlJUk1kenZPTnBVTjVNaUNaX3JRWG5ZQnBiZWRZMzJBbDdsa1JnNFEtcEt0cEpQUkFwZ0dKcV9KQmZsNlAyaHVsSGZLMGQ0XzVmSVdrUm4yOWZCdXRWTWpEY2JEODBNdDFkR3FJeF85ZS1pZ2ZIQk5HTHBBSUNfandJZ3dfLWI4UkNPYmhmTTlLSng1SThaUFV1S2xGWHlJLURDTEhsajAtdnBqYzVLQmVlUkZ3b2FiY2x0UjR1Z3g5Rm5KN1VSWlV4Y216VUttbWoyQm91T0VWQ1VyS2Jrd1o?oc=5",
-        "source": "Facebook",
-        "published_at": "2026-12-31T13:30:34+00:00"
+        "title": "法國報紙摘要 - 習近平2026年的年終講話，法媒從地緣政治與宏觀經濟的視角解讀... ... - RFI",
+        "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxOX3FQMGdJeV9hUEtDTmFhVzhMMTFLR0p3Zi0tbFVHSW1pM1Fuek1SWE15aVFIX1ZKbEQxSnpaV05wNWFiZ2xXQ1dfYWNLRXIzcTdXY1p2STJ5X01RcnVFUzVEajZNbEg1VnVUb05wakRYSXpoLXIyd2N0SXdwOEdyYUNYX1ZzMGpIRUVZYnctaWJ4MHNkbF9iQ3BHdkQ1TThNUThycjhSUFpIRlhxYVBzN2hrSWRkdkNFalpHUUo3NXhMX25YTG1XcVRhVWc0RGFadk9UTWZ6a0FKZHNjUVBSbTJwX3RNLUVETVNqa0c0QVd3VExDRmUxZGk5MXROcjZ1dmdaOG9ZeTFlcDBFYzg1ZXE0bnFoQ2RhNmlGLWV1RU8tcDVkRm93RERzWGhBWE83Nm96bEZ5N25QVkxLcXJZakZBZDVVRTMzV01MbUlVcHQzQWVrbnI5U2JBLUEyOGVScGcyR0FPRnJMa3c2VG1lX0NIal9mekdSUlZwN1V4dUZiWDVSMjlxRGZZaUQ0bzR2QUZaem53bzBUdDNMbGVDU3ZSS2xoaVNGeW82VVhlRFdyYlc5b0U4OV9ZMU1naWlHZ2Z6VE5xMWZSVGt5VDk2YnRpQ0htMFloeXI2VTNpRXREeVQ0Qm1FNmRFVVNaUExPTzdPYzJHNDdIZDc5SDlOOGtJZ0U1Y0txcEE?oc=5",
+        "source": "RFI",
+        "published_at": "2027-01-01T10:25:34+00:00"
       },
       {
-        "title": "展望2027新變局／美中關稅休戰 晶片與AI較量升溫 - 世界新聞網",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44MFNwcVNqNjRJdGFqUzhrWE1kUDh3Qi0tY2VsQ3JqZGpkT2xCS2NGSTA2Z2lIRTNpMGFMNjFrY0hyQUxRbktGLVRsVFRuTzlSZ1owUmhHTERTNDBUdVBLQ2stTFNlelpwZkp2TzRXTjdEcHAyWWM4X1g4NHpVd9IBZ0FVX3lxTE5ZQ3NKVEZMVzJUcGswQWhUamx4TTIwN0drTklETWpLT291T2RzaS1iNjBQVC1ZSlFpQTI1T0I4eHBZdVdrVUFXUWt1LUZZRGM3ZUZLOGxDZ0o5dW8xSnhlcmY0elJrNWM?oc=5",
-        "source": "世界新聞網",
-        "published_at": "2027-01-01T06:15:00+00:00"
+        "title": "兩岸是獨與融的抉擇 - 翻爆",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KVUc1QURfLWFLR0RiUXd1c3IzaUgtTFd3SC1GT0JZQi1BbmFSSG43cTgzMThnMEhDQno5MmlfVUJQRVpTbFBoOWZvenByRDg?oc=5",
+        "source": "翻爆",
+        "published_at": "2027-01-01T10:05:19+00:00"
       },
       {
-        "title": "賴清德：願在對等尊嚴及尊重台灣人民意願基礎上 與中國進行健康有序的交流 - PChome Online 新聞",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnBYYkVEaVFsY19oWGNzcHktakRQWURpUEZ2NC1YT0t2eWRIZ3RLUk1DYlBQYnpzYlFjdjBab2NpQ1d2cUFXdGIwZ3JfbE5KOG5waXRIYUNDY3QxeDhETEpWSXJqSm4yLW80ZHY0ckRmTXozSmlrdGhqNVdVUGVMeHlPNG42bU11a3EtbUlYUQ?oc=5",
-        "source": "PChome Online 新聞",
-        "published_at": "2027-01-01T04:07:00+00:00"
+        "title": "幕後／兩岸元旦談話對比 官員指關鍵之處 - 鏡週刊Mirror Media",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wRkJ2aC1sQnhIdnNGdVhIVlhncmVwbGZiUWpueXlWWDBPbVdRT3hGMlBObGlUWTZwV1VWenRmbDVqT3p5Y2Z3WTRLak9vRDlBdFBneXJIby1UcS0z?oc=5",
+        "source": "鏡週刊Mirror Media",
+        "published_at": "2027-01-01T16:25:00+00:00"
       },
       {
-        "title": "賴清德元旦談「以實力護和平」藍批迴避5大議題 轟「沒說的比說的還重要」 - Newtalk新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lNzZ4Q1lEUnh1UGI1SmNocFcwSmRJOFZsS3FrYUVzQkJTWTdJdFJBWDhaZk50Qi1nTk9mNVFaTG9FSF9xX0hKYnpQc191ZFNEY2VoWEo0czljQk0?oc=5",
-        "source": "Newtalk新聞",
-        "published_at": "2027-01-01T07:02:27+00:00"
+        "title": "學者評賴總統新年談話 對美應該是「清醒」 - udn",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UMWZfTXNhV016VURHdkRsYTRhZzZkSmJqa0RvR0JPX1Zjdl94UzY0T0ZodlNLWGVNaVhfdWdHbURDN3NOSUt4YXl4a1ByaWJF0gFWQVVfeXFMTmJvSnpvSmNRM3hBaUY3ZlhjQVN4NEI3RXQwa2J3TWxJa3paalJMUGVDSTNYTG9FSXNEZHhrNDlxZE84YmN5al9fdFFnYmJSdHRYcVdmZlE?oc=5",
+        "source": "udn",
+        "published_at": "2027-01-01T12:36:24+00:00"
       },
       {
-        "title": "【夏一新專欄】川普對古巴動武 恐削弱共和黨的政治力量 - 蕃新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DdjVpTThrTnBMbXc1UHdwb0s4NFJMd3JuX1ZxT293V2JIajNKak1wN1EtZXFVYVh0YWw5YVJfVUtWcWxrcjluNTd1RTBaYUpORlE?oc=5",
+        "title": "習近平拚第四任期、聯合國秘書長難產，北約峰會也喊卡！2027年國際大事一次看| 李忠謙 | 新聞 - 風傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01a1ZTVms2ZVA2THdObVFTUjZRZEx0Q295YlNNRjV1dlFYR3M3YTZKQVc0aV9DdTcxUWRvUUtjRGtRNUo0YU1YUW4yME5kUQ?oc=5",
+        "source": "風傳媒",
+        "published_at": "2027-01-01T10:12:00+00:00"
+      },
+      {
+        "title": "【蔡鎤銘專欄】強權失靈 民主回彈：2026世界秩序大轉折 - 蕃新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaEZzSm9ZT3YzcnJFMEhRNE05SzdCWUZqTFdaaGF0Zld2RXE4YUJ4RTRlR25VaHNPc0g4dUxzVWV3dE45SmY3bFV0Ni1KRjcwRnc?oc=5",
         "source": "蕃新聞",
-        "published_at": "2027-01-01T06:11:00+00:00"
+        "published_at": "2027-01-01T12:00:00+00:00"
       },
       {
-        "title": "賴清德提新年四大政府工作目標首重抗中保台 喊話在野黨趕緊通過國防預算 - 梅花新聞網",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NRFZpUXp4aW1Sdk5WOWppTGdiM25QYnNXSDZ3dFZTcU1ZWE43djRHazNtZWU0ODNVLUl1bVBrZngyWnd1SWl5LUhzWFhObEZjS3dPLUd0Uks?oc=5",
-        "source": "梅花新聞網",
-        "published_at": "2027-01-01T01:17:00+00:00"
+        "title": "賴總統新年談話 官員：凸顯國家主體屬於全體國民 - Rti 中央廣播電臺",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBETXVUc3lqY1M4eU1pMW5XUS00TFVHeXUzUC10M2YyQVFhLUNBVnAwTHhudjhWNG5ZY2d4RjdOUWo3OWNGc2JmTVVMTUpRd1I1QmNlZTdZUFE?oc=5",
+        "source": "Rti 中央廣播電臺",
+        "published_at": "2027-01-01T11:46:09+00:00"
       },
       {
-        "title": "時事見聞｜2026年回眸：變動的世界與台灣的抉擇 - vocus.cc",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IY0hoekJxTHQxekVyRl9INUl6b2RoRWtCMFNMZTFYaHBpY1JWUDNTWUFaSEcyM2pCazkzV0djVDBjRGI4OFdQa09DbzB0RFNkS1RZMU5yWldETjdWbUHSAWNBVV95cUxOc2twUFhhTzJMVDJTX0ZYOGtFbXFENFBIMllQWXd6SUV3QUhNaXlvWU5sUXRncWhmUHlGekRNWk0wMFc3Wklybl9NR2FGN0lmRGRrTHhYT3I2eVJpS2VYanZpcGs?oc=5",
-        "source": "vocus.cc",
-        "published_at": "2026-12-31T15:15:24+00:00"
-      },
-      {
-        "title": "快新聞／川普正式簽了！NASA授權法案納入台灣 林佳龍發聲致謝 - 民視新聞網",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IN2hTZTBHNnRnN1Q1SkV0OVk2YXNUZ2xjYjNqaHQ3bmhoSXBZcGtZd1UwTXU0anRpQy0xdjlldzBGQXdicUNBc1RtWGZYTy14OGdmSWdRdnA2cmZJcGxwbw?oc=5",
-        "source": "民視新聞網",
-        "published_at": "2027-01-01T07:07:13+00:00"
+        "title": "歐盟點名中國威脅區域穩定 吳釗燮：理應受到譴責 - Newtalk新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CU09BNzdub19zeW51Rm1PU2hIZU9KemJ4dkFsbTZXdUpuUnpuRUl6VUp3VE9HcTR0MHFiTm96Vy1hUXgyNHdiRndaT05MTk1BMzB4Y1k2ZFpRSXc?oc=5",
+        "source": "Newtalk新聞",
+        "published_at": "2027-01-01T13:24:41+00:00"
       }
     ],
     "technology": [
       {
-        "title": "企業導入主權AI陷實戰落差 逾六成未實測退出與斷網機制 - 商傳媒 - SUN MEDIA",
-        "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQWVVIS1BmMm45X2ZHdVZCTFE0NEpfOXF6MFhEakZSMTdldkNPN3dmN2VZOW1sTGZxSDlubkhFc2VQcDdnUUhiTFFpTEJEcVRBNEdhejYyaWdPS01nMkpxci11MlI5MGdkTk1kZFVHZ0FnZ2hlc1RReG80aU5DTno3a09pZF9YaDd5SlNqLXdWSDYyRE1sTlpfWlZvTGxpM2UxMkJkaFdxcWlISG4yUUIzdnlhWXNTejM1TDJ6b0ZDcEtUOVVYU3FXRjNNY244M0NJTElaWjlWcmRjVjFmUVBhbEg2empwMXpVSklyRWlEcXJsLXZaSEJodjB1azdud0JseGc1WEVGRzFxRk5WQjNDaXlueFIzODNPY2xJMXRWcnR3dkYyLVNjQUlRanVLNzRXTHhMQWg0STI0cUlQUDZVaml6V3lFSUZnUmFNMzlHTkJxamx0bTliN2VyQkw5TFhGRVBFWUZqNXRmUURxRnRRNVZZLVlFNk16czktVE1FZG1LRTZTbUphUi1B?oc=5",
+        "title": "駭客導入自主 AI 攻防加速 企業董事會面臨資安治理新考驗 - 商傳媒 - SUN MEDIA",
+        "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNZTB3cnhZUFY1Qnp4azVuNU13LTRidEk2ZzRzSE5ucFhrVlB3QmVMVC1kRnJsSm9RRThLc3haeXpkM0ZESFhKOUJvUGFycmRlOENFNXhUbnVTWTBzTS1Edk1PakFfLUg0WE5rb3ZLMXp1bjdWejVWTnVrSXZZRzRZbFlSVWhiYkZfSC01VDgxU3ZUZVpkaGJaX2FEbmpCSWRlbkxyVU5yWnVNbkJhRExoemxtc2xfTWlrUEVrbTNjcVVNUk4xa3ZGTTR5YUdiUUFySmNfR0RRV052NTBCV1lmN2ZCQ282U1FjaWgtT3dneE1QRHpLRHdXXzBGZHFLaUhUWTF4MFpXZ2g3dUVwa1FOQWlDaDlyOWJ6QjRJOXMyOGdLWGxXZnlIOFV4UThFckExMzJuUEtUd2FNSC1zR1ZBbXd3elNCd2hxckJUT2tXZHMyMmp2VS00cWJZLVQ3SXRXY2N0MEhsMW5NbEstbkhHNk9yY0Z0aDI3UjdScDNXc0xMMkVWUGFJQ09WNHdWRnE1dWc?oc=5",
         "source": "商傳媒 - SUN MEDIA",
-        "published_at": "2027-01-01T07:35:36+00:00"
+        "published_at": "2027-01-01T16:54:09+00:00"
       },
       {
-        "title": "東捷資訊攜手奧登資訊 經銷Okta與Gurucul兩大資安產品線 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQak02eUJlUmk0a3Ixa2ROZHZJR1hOUUtiSWYwWTJDX2ZRREp4b3hfbWlMdHhIV3R1ODFMeWI2V2w2MWpXbFFhdnZTRQ?oc=5",
+        "title": "新加坡警方2項電子服務因組態設定錯誤，導致逾200人個資外洩 - iThome",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zUHF4R0VsS1JWM3JFQVNod010TEdXRFJTclZjYWFBX1dqQndJVTdMODBzMVh5T0RlMC1OTWtuM3BMRnhnajNIRnl5QWZMdw?oc=5",
         "source": "iThome",
-        "published_at": "2026-12-31T16:42:30+00:00"
+        "published_at": "2027-01-01T07:33:20+00:00"
       },
       {
-        "title": "2027 資安大預測：最大的停機危機可能不是駭客，而是你自己的 AI？Forescout 揭露四大高層關鍵預警 - vocus",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKTUZEemFtQy1Wa2J4Y1BkOU94eHZvc3hLcGVlbXpxX1RLQ3h1TkROWG9MX2lkMjNnV3VZREthOEJpTUUyLVg1WHFkdUpkTW1GY0hzVTJaY3ZCZGNRNFHSAWNBVV95cUxQdTBRX0Vsbm1MUVE4X3JGY21TaG1XMzQ2aTJ2Y3lGNGU0b0NUWlpwWHdZN0Z2R1luV1FSRzlnRHRJNnQxZVdmRVd3RERTRkJYbHBLQ003Xy1HYXJLQWpOZzdkcWc?oc=5",
+        "title": "AI 錄音筆業者 Plaud 雲端遭入侵 用戶仍查不到哪些錄音受影響 - 網路資訊雜誌",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0R3ZvOS1jbnBCSk8yTEtkd1RXZVVNOWp4RlpRSnZZVDVpTjlFZGV2dWJrajJTZUo3WGdKWTYxbzFsNWlYVzNRbnpfQkFjS0F4dkM1YnVlTnl4S2R4b1AxNFdWb0RPSU9qUVFVQWlfeW9fazFuRzZBdGRB?oc=5",
+        "source": "網路資訊雜誌",
+        "published_at": "2027-01-01T15:29:18+00:00"
+      },
+      {
+        "title": "1.瞭解IT科技—從一間浴室馬桶看懂電腦系統... - vocus",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pdVhkZ190MGpKbkdGbndmbFF5NXhDb0ZEYjBNTlh2ZGprSUp2ZVBmMjVTMWRCckc4NHVEbjZtekVfeFJfbjlEZDdScWVlQjJrUWNHaUNWbkJoLUdaWFHSAWNBVV95cUxOZjBMd0NCLW5nLUdUMG1nOUp4a2hualBUVVd0MzJnOWpWOVpNRFhDTzd1ZWRxVzB0VS0zTVVUeEd2U0NhRHJFWFcyNzBiX2FFeVU4cmJWR1ktRER4d2U0Qmo1R0k?oc=5",
         "source": "vocus",
-        "published_at": "2026-12-31T10:34:06+00:00"
+        "published_at": "2027-01-01T01:47:58+00:00"
       },
       {
         "title": "今日漲停股｜資安與機器人雙主軸，全球傳動、和大、敦陽科領軍亮燈1231｜豐雲學堂2026 年 12 月 - 永豐金證券",
         "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQZkxDUWFoSWdiVHBGVkN2WmRTZ1NjcjNQdUFHUWpkb1NlZGYzX21ZUFNXT3FxbUxZM0h0VWxfbXg2WkRaak42NzdYX0tmbVdWR0l0MUhGekozbjRWU3dxclNZbm5VOHd4Z3RCWUZkakJCd1NoOEloU0ExaTRoT2tIMXVTY1JFT3RiR1YtZGdVaUFOY25NSi1oeGFfUjFHb19PWXMya1hWa29GWkZmNjNnLWVoaG9FMXFMM3F1bEI0QU1aUmlJTVRRcmpMSDNOSk1hMjZSMFBLb19YUmY3WmJXcURfM3ZiTklVeDFMVS1tSjR4a1EtYUEzYUpCcWE5cTlxYnFkcXZyRXMxT2w0SzJnZGJGNnJzQW4wMlgyZzQwdVB5cVdoVFVVZ1dJMHBkVmk3cHlMcjBuaEM4QWd3bXplWjdQMFZMR3VKbm01X2pRYXRISWMydEJtV0RZQ3VVajZVNmZKMjE2aTRqYkwxNTBBTVdBRFM1N2ZodG9xRVpBUTFPR2IydTdVWmI0WkxHV2lCV19naDJ4UE9jUkVlRUl1Z05mTDFDZ1I5WXF0bmtyX09RUl9iR2Z1RTF3bUU5MDhKQ19nWDg3X0RuaVJlTXF1Q013?oc=5",
         "source": "永豐金證券",
         "published_at": "2026-12-31T20:28:26+00:00"
+      },
+      {
+        "title": "美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘 - iThome",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrQndBRGxoX0hsd2hsOW4wc1R2cExqWmxzR0pRc3JCRks1bXNCb196b05hN0RsTURjWllWNDBVVXNLSnNBWWZRV0FvVkpjUQ?oc=5",
+        "source": "iThome",
+        "published_at": "2027-01-01T06:52:47+00:00"
       },
       {
         "title": "全球首家半導體企業 日月光高雄廠直取IEC 62443-2-4 ML3國際流程認證 - 蕃新聞",
@@ -100,82 +112,133 @@
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOamtoMlN0TUpWZktmckQtbUNQWTdaQkxEX3k2OW5USHlkdVE1c2h1NXpLa3F2bk9vSlZicUJFcXlmby1zaThCRnBJOUt4UUY1cFF2NWs0MGFCRkRJX01ZMU5hWTVqQzJOYzRPbzFBSElhS21UbTZjbWFjQlc2SVh1V01oNWU0ZW5FUkoyaQ?oc=5",
         "source": "PChome Online 新聞",
         "published_at": "2027-01-01T03:37:19+00:00"
-      },
-      {
-        "title": "SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型 - iThome",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80TXRlRHRORmx6dU1aX2xUZkU1NjdtbG1rYkh1LWtJRl9ENVVyTXY3NUNxdFhCTjQzbGZHM3h4R2pkSThucDhyRVBTNl81QQ?oc=5",
-        "source": "iThome",
-        "published_at": "2027-01-01T03:59:27+00:00"
-      },
-      {
-        "title": "8檔網安硬體混戰：毛利差19%、EPS差17倍！研揚、威強電、瑞祺電通、立端等｜資安#7 - vocus.cc",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pRk9JcHZPejJ4dURybUM3a1dFbnI1ZXFHTTBWOHV1SlBZNWR6RmNEUTJUZkFreEVJSzcyZ0llSTV4cnZtcEZRRGF0a0UwTmdJZC1FNmdJWEFvZ3FWSWfSAWNBVV95cUxQM0FfWVlxU0pZUWhhamI2ODN6T2VsUGFBczR2bXZNcXF3SmQxVDJIODk0V2lVaHMtWndDcVhVWTBTY2xkY2lUcUdqNTZrWkpIQXRwcldsZFVOQ0FxS0ZjQ3hUM1k?oc=5",
-        "source": "vocus.cc",
-        "published_at": "2027-01-01T01:01:32+00:00"
       }
     ],
     "finance": [
       {
-        "title": "全球經濟指標 - 鉅亨網",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MWDczb0VIbE5YVlR6aDRlcDBqNlhFWUNZVndjczlpX2xNUmt3WTVsQXhEbmFEUGVGVUR4YjNLUTdlUUl4a3ZmTnNRWk1hSjFf?oc=5",
-        "source": "鉅亨網",
-        "published_at": "2027-01-01T00:31:42+00:00"
+        "title": "2027年股市復甦有變數？大宗商品通膨威脅升溫| 全球財經| 全球 - udn",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qNU1YSXFwcllINDVlV1dsRzA2bGhGQUY2NmdlbWVLdldZRlpvYjd6UkpNSVBXU1BYMUNHLXA3anNMTU9COXVta2lZbU1Mbm9k?oc=5",
+        "source": "udn",
+        "published_at": "2027-01-01T06:30:41+00:00"
       },
       {
-        "title": "2027年股市復甦有變數？大宗商品通膨威脅升溫| 全球財經| 全球 - UDN",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qNU1YSXFwcllINDVlV1dsRzA2bGhGQUY2NmdlbWVLdldZRlpvYjd6UkpNSVBXU1BYMUNHLXA3anNMTU9COXVta2lZbU1Mbm9k?oc=5",
-        "source": "UDN",
-        "published_at": "2027-01-01T06:30:41+00:00"
+        "title": "金融時報：2027 年不致爆 AI 失業潮，估值修正方為隱憂 - TechNews 科技新報",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeTdRTjBCM0p6VHBGbkNGTUtlWlZYV25mSnB3dkNpREIwUE1hUFBIMmdnSDJ5NWJqTDV2VnB1dnBTUVp1R1pmQW9RN2FtT1NMYmRxMlVBOXFHUDRtNzVYQ2tlUHJ1VVA3ZnRZbnRlY3l2dzFsV1FuY3JqUUlPcndHdjVuNjBpdmlweTg5anFGRGNyTl84aWJCektjMA?oc=5",
+        "source": "TechNews 科技新報",
+        "published_at": "2027-01-01T10:09:31+00:00"
       },
       {
         "title": "別再怕AI搶飯碗！近200位大咖揭2027最大未爆彈 比失業更恐怖 - 三立新聞",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCejJHbGUwOTk2UENTUlh1d01PZUJSTF9zZVh5UlAtVXpHZldBVkt4ZVRJYzBUcHNCVFJLRGNwNE8ycTA0V1RlcktMcw?oc=5",
         "source": "三立新聞",
-        "published_at": "2027-01-01T08:30:25+00:00"
+        "published_at": "2027-01-01T08:34:56+00:00"
+      },
+      {
+        "title": "安了！AI搶飯碗不是2027最大威脅 調查：經濟學家更怕這兩件事 | 國際要聞 | 全球 - NOWnews今日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tc0tMeG5zNnRKNWFCQ21kSE1fUVdYYWMtTFFzaFpEaDVRVHB4WU1RM1dndW9IVTQ2SFdFTjZwQnliVGliOHJZekZrV0E?oc=5",
+        "source": "NOWnews今日新聞",
+        "published_at": "2027-01-01T10:03:12+00:00"
       },
       {
         "title": "AI失業潮是假議題 2027全球最大隱憂曝 - 鏡週刊Mirror Media",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tSENGM1lSRmFxVmdnV2k1UnBVc3c1U2dsRWpWd3FFUjZiQkMwVnB4ZHdGcl9pbjVYTW11dWdDS3N5dUJGU3NGVTFzdmpHMGt3TTk4dEVEck5mMWR5Nnc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41c21HSDdFaURlQ1RaS3BJSUZBVlNWcS1WX3MtSUFaNC1iLXJ5MDRtQ0lqOU1Xc2RpOTByU2tRTWF5emJidXB5a0xoZy1CRzlId3BKRXgwZkp5czlf?oc=5",
         "source": "鏡週刊Mirror Media",
         "published_at": "2027-01-01T08:27:00+00:00"
       },
       {
-        "title": "2027不會爆AI失業潮？金融時報訪193專家 最怕這兩大風險 - TVBS新聞",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vbXRrVlZZaVI2VTZJOEpNeUoxMWJQRTRLNHhwWnliZ2RWdktKNVdRZG9leEpIYnByMzc0bm5jM1RsdUpiTDJQbWFJc0ZYdw?oc=5",
-        "source": "TVBS新聞",
-        "published_at": "2027-01-01T09:36:00+00:00"
+        "title": "美債拉響5%警報！Fed 2027年恐升息3次 經濟學家：遲早會出事 - 鉅亨網",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKMWxSRGhGZU9STHdobzVzSlpyUDhvcjJOa1VTWkd3SmROZHNuX2xGV0dmY2pPcWJrVDdBTHpfV3JWTGhuRWJ5QXkzbEdLRHM?oc=5",
+        "source": "鉅亨網",
+        "published_at": "2026-12-31T23:21:37+00:00"
       },
       {
-        "title": "瑞士金融業失業率創33年來新高！公司獲利卻不願多開缺，AI崛起又搶走部份工作 - Yahoo股市",
-        "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQZ2ZRSndXd28wNDZkMnMzYmtITFVBb2J3OXRZSlp3TkN2bmZrOEZjMTNpR3VrMG9qWm1iTzBLeEZLNFdXTkFObXFYTnNqVmZfc0tzOVFuM2VjVXI5RDFGZGZSOXNzRGU5UFNVa1ZrekZtQWJTLXBSWW9FcW9IcC1lcU1RcW5xZGt3NFlvYWctbHdRTmhXazA4eHprdXVCemxHTnM5azAtUUhuWU9kMFZmcWJYREpUS01ORW1iWWprNEVhNXBKNGxUUThYWURkN09XYlM2V1dnS3o3LW5FNVdOTGUzWE1tYzBXZjVELVgwMGh1QUhuWFJMT0RxVW1VWklFcVR4LW1HT2NNLWtUazlRc05JTWFXcW9UbEdmRFZRUzVtanpCVy0zdW8tWUY2U0w1QUgzaXpFcEhsN2ZleVBBMDVCUkpvM0VETWpJWWV0ZmVPbEhMNHRaT1Jrb1NXcFZINGpILUxhSGg1X04ta0o2d2ZTMFgwSlRMMXpPSzhSWklKSVR6OFlHM25CTEUwRDQ0b0NQSW9jUzV3Qm5jYTQ0NTAwa3JzWjRvVzVpZDBtOGtrN0stSV8ybFdIVXpnRlEwaERhUEE4UHlydG1rY1g1RURaSk92UEt2U3M4Yw?oc=5",
-        "source": "Yahoo股市",
-        "published_at": "2027-01-01T09:05:00+00:00"
+        "title": "2027年股市多空交鋒 國銀點出二大影響後市關鍵 - 經濟日報",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53TXo3eEFnb3pab3p5am5MWkduVE5JWUdlUEQwV25xcXVaT1otemN0eVpWMHhkWmpNOF9VQ2VWMURLaVVPM01GY1kycEhwbkZVMFlYRl9xUWs1Y29Bc2pF0gFfQVVfeXFMTndNejd4QWdvelpvenlqbkxaR25UTklZR2VQRDBXbnFxdVpPWi16Y3R5WlYweGRaak04X1VDZVYxREtpVU8zTUZjWTJwSHBuRlUwWVhGX3FRazVjb0FzakU?oc=5",
+        "source": "經濟日報",
+        "published_at": "2027-01-01T03:48:03+00:00"
       },
       {
-        "title": "台股市場觀測 | 2027.01.01 - M先生 | 投資網誌 - 玩股網",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13NllRNzRHdTU1ZHBSX3IySTFZOUxKYmQyRDROTjR6SnNBXzlKaUdLell6ZUNIZGlDRXJka1dGRWVoVVNNMG5td3RrZFBNZUtwQVBzQ3p3?oc=5",
-        "source": "玩股網",
-        "published_at": "2027-01-01T05:08:41+00:00"
-      },
-      {
-        "title": "FT調查：AI今年不致掀失業潮！投資熱潮逆轉才是最大風險| 全球財經| 全球 - UDN",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xeElhem1rN3FjLUtKTGdWbnMyc0RUYXFFTXBKOTR3WkFmOENEREpZUnR5TmJIZ3p1Wmp0Yzg4WWlYMERCNWJJMHVxUWpCQTVB?oc=5",
-        "source": "UDN",
-        "published_at": "2027-01-01T05:53:07+00:00"
+        "title": "陳茂波︰回歸30年來經濟規模增逾一倍　成績有目共睹 - 商業電台",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Md192YVZ5WUpiSUxvOWRlN3laSGJjTE5sVFh1RHlMbmw5RXdJMzdTVFppR0hOVFJrZ1pXTUU0aGRlSDZtRVBPeVBoMy1taGJHSmJJ0gFYQVVfeXFMT2xyN1E0d1BvRERZZHJQTXJyQ0FLcW4zVGlsLVkzRE55M3U5T0ZsV0hfWnZuc1c5UHkyTzRtQXZpbzk4eHZ6SFRHUG5OcHR0eEdLTnlkVWJnQw?oc=5",
+        "source": "商業電台",
+        "published_at": "2027-01-01T03:28:00+00:00"
       }
     ],
     "stormnews": [],
     "space": []
   },
   "quakes": {
-    "count": 48,
+    "count": 36,
     "points": [
+      {
+        "lat": -23.5374,
+        "lon": 179.9625,
+        "mag": 4.5,
+        "kind": "quake",
+        "title": "south of the Fiji Islands"
+      },
+      {
+        "lat": 40.6980018615723,
+        "lon": -124.438163757324,
+        "mag": 2.48,
+        "kind": "quake",
+        "title": "20 km NW of Ferndale, CA"
+      },
+      {
+        "lat": 37.454833984375,
+        "lon": -118.81233215332,
+        "mag": 2.46,
+        "kind": "quake",
+        "title": "17 km SW of Toms Place, CA"
+      },
+      {
+        "lat": 61.148,
+        "lon": -150.402,
+        "mag": 2.6,
+        "kind": "quake",
+        "title": "28 km WSW of Anchorage, Alaska"
+      },
+      {
+        "lat": 60.549,
+        "lon": -151.164,
+        "mag": 2.6,
+        "kind": "quake",
+        "title": "4 km WNW of Ridgeway, Alaska"
+      },
+      {
+        "lat": 31.653,
+        "lon": -104.442,
+        "mag": 2.8,
+        "kind": "quake",
+        "title": "58 km S of Whites City, New Mexico"
+      },
+      {
+        "lat": 58.204,
+        "lon": -156.273,
+        "mag": 3.1,
+        "kind": "quake",
+        "title": "58 km SSE of King Salmon, Alaska"
+      },
+      {
+        "lat": 19.1041666666667,
+        "lon": -64.5543333333333,
+        "mag": 3.42,
+        "kind": "quake",
+        "title": "89 km NNE of Cruz Bay, U.S. Virgin Islands"
+      },
       {
         "lat": -20.3165,
         "lon": -177.6007,
         "mag": 4.6,
         "kind": "quake",
         "title": "257 km WNW of Houma, Tonga"
+      },
+      {
+        "lat": 36.6488,
+        "lon": 21.4193,
+        "mag": 4.4,
+        "kind": "quake",
+        "title": "31 km SW of Methóni, Greece"
       },
       {
         "lat": 38.7968330383301,
@@ -358,153 +421,6 @@
         "mag": 2.8,
         "kind": "quake",
         "title": "110 km ESE of Akutan, Alaska"
-      },
-      {
-        "lat": 60.997,
-        "lon": -146.222,
-        "mag": 2.7,
-        "kind": "quake",
-        "title": "16 km SSE of Valdez, Alaska"
-      },
-      {
-        "lat": 62.54,
-        "lon": -149.043,
-        "mag": 2.6,
-        "kind": "quake",
-        "title": "55 km E of Chase, Alaska"
-      },
-      {
-        "lat": 63.745,
-        "lon": -149.713,
-        "mag": 2.5,
-        "kind": "quake",
-        "title": "38 km WSW of Healy, Alaska"
-      },
-      {
-        "lat": 61.933,
-        "lon": -150.149,
-        "mag": 2.6,
-        "kind": "quake",
-        "title": "21 km NNW of Willow, Alaska"
-      },
-      {
-        "lat": 62.758,
-        "lon": -151.207,
-        "mag": 2.7,
-        "kind": "quake",
-        "title": "36 km NW of Petersville, Alaska"
-      },
-      {
-        "lat": 59.622,
-        "lon": -138.907,
-        "mag": 2.9,
-        "kind": "quake",
-        "title": "47 km E of Yakutat, Alaska"
-      },
-      {
-        "lat": 54.469,
-        "lon": -160.169,
-        "mag": 2.6,
-        "kind": "quake",
-        "title": "98 km SSE of Sand Point, Alaska"
-      },
-      {
-        "lat": 60.31,
-        "lon": -144.92,
-        "mag": 2.5,
-        "kind": "quake",
-        "title": "52 km ESE of Cordova, Alaska"
-      },
-      {
-        "lat": 63.293,
-        "lon": -150.506,
-        "mag": 2.8,
-        "kind": "quake",
-        "title": "66 km ESE of Denali National Park, Alaska"
-      },
-      {
-        "lat": 57.278,
-        "lon": -154.84,
-        "mag": 2.5,
-        "kind": "quake",
-        "title": "39 km SW of Karluk, Alaska"
-      },
-      {
-        "lat": 40.1474990844727,
-        "lon": -124.562164306641,
-        "mag": 2.48,
-        "kind": "quake",
-        "title": "31 km SW of Petrolia, CA"
-      },
-      {
-        "lat": 59.858,
-        "lon": -151.59,
-        "mag": 2.6,
-        "kind": "quake",
-        "title": "5 km NNE of Nikolaevsk, Alaska"
-      },
-      {
-        "lat": 37.7929,
-        "lon": 19.781,
-        "mag": 4.7,
-        "kind": "quake",
-        "title": "73 km SW of Lixoúri, Greece"
-      },
-      {
-        "lat": 36.7531661987305,
-        "lon": -120.918167114258,
-        "mag": 3.3,
-        "kind": "quake",
-        "title": "32 km NE of Pinnacles, CA"
-      },
-      {
-        "lat": -2.1748,
-        "lon": 138.0829,
-        "mag": 5.1,
-        "kind": "quake",
-        "title": "248 km ESE of Biak, Indonesia"
-      },
-      {
-        "lat": 54.486,
-        "lon": -163.294,
-        "mag": 2.5,
-        "kind": "quake",
-        "title": "41 km S of False Pass, Alaska"
-      },
-      {
-        "lat": 51.699,
-        "lon": -173.834,
-        "mag": 3,
-        "kind": "quake",
-        "title": "60 km SSE of Atka, Alaska"
-      },
-      {
-        "lat": 54.546,
-        "lon": -159.907,
-        "mag": 2.9,
-        "kind": "quake",
-        "title": "95 km SSE of Sand Point, Alaska"
-      },
-      {
-        "lat": 53.537,
-        "lon": -164.558,
-        "mag": 3,
-        "kind": "quake",
-        "title": "104 km SE of Akutan, Alaska"
-      },
-      {
-        "lat": 51.382,
-        "lon": 178.741,
-        "mag": 3.8,
-        "kind": "quake",
-        "title": "Rat Islands, Aleutian Islands, Alaska"
-      },
-      {
-        "lat": 60.377,
-        "lon": -147.812,
-        "mag": 2.6,
-        "kind": "quake",
-        "title": "36 km NNE of Chenega, Alaska"
       }
     ]
   },
@@ -1415,46 +1331,46 @@
   },
   "space_weather": null,
   "tornado": {
-    "count": 0,
+    "count": 1,
     "scope": "United States NWS active Tornado Warning"
   },
   "weather": {
     "cities": [
       {
         "name": "臺北",
-        "temp": 12.0,
+        "temp": 11.4,
         "cloud": 100,
-        "wind": 7.9
+        "wind": 3.8
       },
       {
         "name": "東京",
-        "temp": 4.1,
+        "temp": 0.3,
         "cloud": 0,
-        "wind": 9.2
+        "wind": 2.8
       },
       {
         "name": "紐約",
-        "temp": -1.2,
-        "cloud": 0,
-        "wind": 4.3
+        "temp": 5.4,
+        "cloud": 5,
+        "wind": 1.1
       },
       {
         "name": "多倫多",
-        "temp": 1.5,
+        "temp": 4.6,
         "cloud": 100,
         "wind": 10.9
       },
       {
         "name": "倫敦",
-        "temp": 4.2,
+        "temp": 2.5,
         "cloud": 100,
-        "wind": 15.1
+        "wind": 12.2
       },
       {
         "name": "雪梨",
-        "temp": 19.6,
-        "cloud": 1,
-        "wind": 16.6
+        "temp": 16.5,
+        "cloud": 17,
+        "wind": 6.1
       }
     ]
   },
