@@ -1,7 +1,13 @@
 {
-  "updated_at": "2027-01-02T15:37:08.210515+00:00",
+  "updated_at": "2027-01-02T20:26:44.374322+00:00",
   "source": "Google News RSS",
   "articles": [
+    {
+      "title": "What we know about US and Israel's latest strikes on Iran - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZWp6R19CR2NQbG5JbmdIdG01YjZHT196cDRFRjFEMVdKSHV3YzRNZW1SZng5MFFDSEpXU25vMVQwbk5ya1otVFExSmxrQkhiX2hGaElTbkZQNHM?oc=5",
+      "source": "BBC",
+      "published_at": "2027-01-02T17:48:09+00:00"
+    },
     {
       "title": "Live updates: Iran vows retaliation following new US-Israeli strikes - CGTN",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWGtHM3JQY19BQXFrRDBBUWpzYWNvSVM2c2ZaNnQ5NE1WcmRMMWFoM1RSdVRaZEJ6T05MMGNBWGE4RFZhMG9yRFNSSTMtQnBEQm92S2dFOTc0M3BzeWhnbFFsVlZQV3FNVm40SnpPYzRsaXFlLXN0eFlrcXJILXNXVGREV3RLOXlsM2U5S2h5SUlZZEdD?oc=5",
@@ -9,22 +15,16 @@
       "published_at": "2027-01-02T07:03:49+00:00"
     },
     {
-      "title": "What we know about US and Israel's latest strikes on Iran - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZWp6R19CR2NQbG5JbmdIdG01YjZHT196cDRFRjFEMVdKSHV3YzRNZW1SZng5MFFDSEpXU25vMVQwbk5ya1otVFExSmxrQkhiX2hGaElTbkZQNHM?oc=5",
-      "source": "BBC",
-      "published_at": "2027-01-02T12:31:31+00:00"
-    },
-    {
-      "title": "World reacts to renewed US-Israeli attacks on Iran - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkFyQ1pYY2NNd1NsMUNMb2lOTTZvamxRZ0RwQlo3aDdVUE9nWXFlVHVJNlRLYnFMT19zN1BJQlpPbExEWXUtSmh0bTFZcUswSnlYR2c4THdBX3NCeFhfemhheUtOcFEtdGdUNnI1OXZNSE1GdkdvMG5TNkQ3dGtJaXh1SlA3TlptT3UtY0szb1dnT3hr0gGaAUFVX3lxTFBELVRRN1pqbVM3SDY4VnlQdDVVOXVRQ2lZX1g0Z2t5UXB3ai1jWERDaDctWFh1Nm5PY2U2S2FfTDBaSk5DU0llOGdwTE9ZRnMzRVhMbEIzNnNCTlR1ejZqZXFKSlBBbldUaG9XXzlTSE85OGdfVlVuVllLVlRFczFyMVNsMkliYnNiQTlUV0psajZtaGlQVjYxb3c?oc=5",
-      "source": "Al Jazeera",
-      "published_at": "2027-01-02T14:48:45+00:00"
-    },
-    {
       "title": "The Latest: Iran War Reignited With New Strikes From US and Israel - U.S. News & World Report",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdWh6aDdvNFl4YWYyYnV6OEFDQmVxU1dMSzlFVXREejFoYnJGbHZlZGtZeEdMc2s5VnhTUXZmNnVQY1lNOEtKUHRoTmxyRVNraUpQTFlFbWNXODhuRGJXUU5teDhHVGl6X1h3THQ2TFhOUHlpSUNPMEZ0N0FSb3l0b1pSM25yQmxSbWRSZUJQYzgyMEotQWFabUtCV1VUdFpJdXoyMGNSVVhEbFlHaWlWa0FVSVRfNkk0SWhJ?oc=5",
       "source": "U.S. News & World Report",
-      "published_at": "2027-01-02T05:24:00+00:00"
+      "published_at": "2027-01-02T15:57:19+00:00"
+    },
+    {
+      "title": "WATCH: Trump speaks after new U.S.-Israel strikes on Iran - PBS",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVFRVHdMTmZUWmR5UWVyUkNQTWtYeVlNUV81SFQxdXFpcEl3NDZkc3dHb29kRDJfS3lsLXpZbERaV2RVeGxjYzFjSTExN05EdzNjY1E3T2wyWEdRa09TSVBTQlhYS3V5RE05ZHI0RFFVWlpyQkhyX0N3ZEdMMUhzb25FeXpDdXNKVlVRVU10dHhjSEhmV0lSeXdfeXZaZWc?oc=5",
+      "source": "PBS",
+      "published_at": "2027-01-02T02:25:34+00:00"
     },
     {
       "title": "A ‘whirlwind’ December: Team Summit athletes sweep world cups, break records and qualify for international tournaments - SummitDaily.com",
@@ -39,28 +39,46 @@
       "published_at": "2027-01-02T04:17:16+00:00"
     },
     {
-      "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3p2Y3JHRnJXVE1PQUI5ZVBpQXpHU2N1aXF1N3RSNzBRenlmOW5sRjZFSWZjZkdCWldabWl4emxCY3QtUzJpMS1Fa2dwYzA2UzZPUXpNZHIzNzZjallaSnFBOVhUOS1BNjhpOTQtTzJOLTNMVG9ubTVjM1k4Z0NjUEgyTnVkeURHV1VFeWo1bXVRNnRpekFJbHNzX1M4Yk1NbkVSUWVET293YkF2a0tQRjRROWRvbHZxUlhlUk9Xa3VHVXlHWlhISHFQdENBMEtE0gHWAUFVX3lxTE10SGxCdEtkM2pFSGdmVWNiMEpNeklQQkJ5MGxUYTJLUzZXTjRqVFJsbFFNV1JicDJ5WFYxeUEwUElhUGduNnRSb21vSHFuWGNXaDBQRlRUR29LTW5HVFhwc3JLczZHaEstZnduc2pKVkJ5YmF2cjgyeUtaNDNMbDYxdlNoUEJXb2hWdDVtLXgwUWNzU2g1RFNCVXYzSk5EVFhxU25tNVItQlBtVmZHT2xyYlV3bHdHa2QzYzN3NnF3cXJ1bG5INUNKdzkyTkt3ajQxVFozeHc?oc=5",
-      "source": "Fox News",
-      "published_at": "2027-01-02T01:11:40+00:00"
-    },
-    {
-      "title": "Medal-round predictions, top players for the 2027 World Junior Championship - ESPN",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOXpMUnpxTU85dzlaWjVSYWxFV0JiaXVWRk5VM29CM1ZTbUlmS05DOFRBN1NTRFNiR1QyS2U0WXlrZDFzalNQRDJNR3ZYRm1EMnliUkR6c041UnRYUVRTVlNGVXJBTFVBVkM3VUx0R0M5NnN3ejc3V2pyOGZiU1VWeVRWLVFtXzk3ZkRBb25vNHhNakw3NF95VjNvVlhrNEEwTGYyYk5YOVIyZzBZRnEyMXBPYVhpTHdsU1pKc0x0eEM?oc=5",
-      "source": "ESPN",
-      "published_at": "2027-01-02T00:30:00+00:00"
-    },
-    {
-      "title": "Latest news bulletin | January 2nd, 2027 – Morning - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnlQMG81b1IyREdWQTVRVjdaSFFrYUVsa3B2UmpXNWdnb29Jd2xXQWZlRUFjVGstSF95cEpOdHJOX3NsTVNDeUtlYmZ1Znk0eGdKcUNINHFZbjRzU3pOallxczNYZDdaQWVSeGpaTTFsR1d1QVdPaGg2dk1odUJvVEk4YkJEenFmbmgxSnNQOHk3VWM?oc=5",
-      "source": "Yahoo",
-      "published_at": "2027-01-02T06:00:00+00:00"
-    },
-    {
-      "title": "Middle East conflict could tip world closer to recession, economist warns - BBC",
+      "title": "Middle East conflict likely to renew pressure on energy prices - BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40cU45WlE1RnVhanR5dTktQy1aaHRLWW8wSVNGbWlPTzlxQU5ZcW92akxOWi1jWC1ibmphc3hQeGYzMnRyNUpya1NES1BTbl9VUGh3dGtDQU1CUms?oc=5",
       "source": "BBC",
-      "published_at": "2027-01-02T10:51:56+00:00"
+      "published_at": "2027-01-02T17:40:10+00:00"
+    },
+    {
+      "title": "Majid Ebnolreza, Iran's wartime acting defense chief, killed in strikes - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BYTNITXhzY0hUUXZtcUVhandFdEU5bHhfSzctRHBPcU9wWXY3OGRwS3VVekJ6SWppZGlnTFFhN0ViSC1XRzZwUzFPSFh0Vnd3T0E?oc=5",
+      "source": "Iran International",
+      "published_at": "2027-01-02T13:38:17+00:00"
+    },
+    {
+      "title": "I found my teenage son stockpiling for the end of the world. It’s time to reflect on how much we tell young people - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcG9uWDRkQlY3cWdOcEtuUllmdDdaT0tpdTdhQW1aQkotb1pod2lJMVdBTTExazJlSXVCQjRXTFltQzdzc2YwNXJsQl9YNzdQWTNTOUE4dWVET2wtdndOeUk5LUhBUkFYN2tYTGdtSlVuX3RPVXBQWGMyMmtpN0JpaHQwVDV1ZTJnOFNBa3BpOWhOcHRMbmxIVXRWYllEal9ScmNDRjdvUklqLXMxRlRLUDFoMVI2YnA4OHc4?oc=5",
+      "source": "The Guardian",
+      "published_at": "2027-01-02T12:53:00+00:00"
+    },
+    {
+      "title": "Latest news bulletin | January 2nd, 2027 – Midday - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT2x1b0t4X1JGaEJKU3hsUHRUM1VOLWRLQ0ltUnc2c3ZsUHY2b3QwRzQxQTJqaUNEbURpdDlEeW1oblFaZXg2aEZZOHZlNjBoQURoVW51SUJjLWdkMnNRVkR4a2ZoSmxGSnl2aF9Xd2ZXZW5kQTBUYzV3MWNabGZLOFh2OW5ZRnJLb3k1dWZ4RE1FbnM?oc=5",
+      "source": "Yahoo",
+      "published_at": "2027-01-02T11:00:15+00:00"
+    },
+    {
+      "title": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQVFpSXpfTW43WmFuMXJhRVdzOEZ3YngyZ2ROMjVhYzcyN3ltYTI3Q1Y3S1VEakR1aS1LaXFMRjk1WUw5aVBWZnNYV2pyYVR6UldGX0VTVUk3cWQ4YWFVd2Ixakt1TmFkY2UyenR0NlJ1RUs0ZVVV?oc=5",
+      "source": "The New York Times",
+      "published_at": "2027-01-02T19:50:38+00:00"
+    },
+    {
+      "title": "Live - Trump says Iran’s supreme leader Mojtaba Khamenei is dead - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yZ2NBSEhYQ0l2NzQxZmZsTUo5TXFIVVdxMWxaV2pTb1NVWnNocGZTTlB2SDhGNlh6S3JhRHNocVY1NUNtZXB6WVN5ODQ3eTJDeFpxMUhuY281UVBiOHc?oc=5",
+      "source": "Iran International",
+      "published_at": "2027-01-02T04:35:55+00:00"
+    },
+    {
+      "title": "World Leaders Condemn Strikes on Iran, Fearing Wider Conflict - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZWpiTTNpRDRHZXFMbEZPeHFGbnU4c0c0b3BBZmFFc2ZKZkNubHpZRWVEYlNUUEJ2NHdoVWVKQXlJSWk2NC1KVHFuX3ZHSEhXX3V5SmNZUE1yUW9uOXJlWHJFZEo2dzRmRjVnYk5MU3FidzM1aFRtbGNEelliems5anhPa2NkeUxmdFg0SEdB?oc=5",
+      "source": "The New York Times",
+      "published_at": "2027-01-02T15:27:11+00:00"
     },
     {
       "title": "Iran executes protesters in public as regime expands postwar repression, human rights groups say - ABC News - Breaking News, Latest News and Videos",
@@ -69,16 +87,40 @@
       "published_at": "2027-01-02T09:49:03+00:00"
     },
     {
-      "title": "The Latest: US and Israel Have Launched Joint Campaign Against Iran - U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYlVRdy1wWjdYdGtrcUt0NktNa1hSZzdEZi0taEpTVWs5OTh2RHN2eWhsTVFERkkybngwV3ZRWk1qdHY4UVlpR1kwVDFjRWR3emdHZkNPTFZJUUJjUWFscWZ6YUVtdkZyWFc3Z3FSYmgtcTEzWGJjQmpyek5PVU54bnVpUnpnV3N2cUFQeWtfNG9BQ0J5Z2FVZnRXdms5Sm9BeFBid19ZNFVrRk5RRDU1QUxGRkxEbTVOWm1vMQ?oc=5",
-      "source": "U.S. News & World Report",
-      "published_at": "2027-01-01T23:40:00+00:00"
+      "title": "US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcS1sREFySS1SanZzNjZrNi1ySTZ3bWo2V1RPZU1mY1VUVVRVb1JaU1dremVyTVlpRUVwMV92c0lGeGVaQlJCUFp3cEFBZFZlQVhGMUNBSy01eXZTMXY2SHNIV1JoSEIyV0FBNVc4RVVXcThLYk5ONHhjamNwY1RMV3RWeFR1M2lxSXpvckdsRGNHNF9ZZTdjYkhmODZRbWxSZUItMUdFYzQtalZjdkpzeHA0UUZCVUlm?oc=5",
+      "source": "New York Post",
+      "published_at": "2027-01-02T03:03:01+00:00"
     },
     {
-      "title": "World on edge ahead of fresh Trump Iran strikes - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeDJMWHA2OG9fX2hhZ1hfYXRhTjJYdTBkUUg1ZEtaMGVYVzU1a0lGRV80MXRMMUdJU2JNcHFJb2VrLU5MNVRyTU1KcmY0TDM4cWNNb2g1ZGJMZlg1cVJLa1RKSThFVW1sU3UxMFZhX0ttbU5UMU9zN2RVZmxfUkFDMFB1bTNRUVk4aVhwdWpWTFkxQ1dxY29BT1BVajRjeE02akUtME5lU0Q?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published_at": "2027-01-01T20:52:49+00:00"
+      "title": "Trump claims Iran Supreme Leader Mojtaba Khamenei killed alongside top generals | World News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdm5rUGo4WjVtZDhHRHRwNTRNY1NaeS03M0tuMXphZW9JMThVN21oVS0yOEQ3UXFqNFlrS0ptbFpVaGtCSmZWUXAtVGlaTzRoUV8xX3p6eUliQ3dTRFF6bEJsU01hc1BPU3hTRFdCYjRKS0pBTHpvSkVxdWl6N1RZVzQxUmpCT1phYkFDY1FmWGVveWVNS1hyUDJqYTBTTzJKYy1qOVRtMG5zYmZxdldYbDNjZ0htQVRIZm5uSDZvMXpoLWdabzNvcEthckt4MG9DVzBSazRUdmE1UdIB3wFBVV95cUxQN2RLX3lndWZwbUl2d3VGSENlSldMODZfR1lCd2pmbENrVC1NcE91RTRHOGdWNHljSi1FNGFFaWVfbDk3QzM3WHhYaUhHVlRmQVJuR3JNQ2w4bmxKeWpwOVlJOVpmTVBTRmpHdG1YU2JWcXpsdTlYMlg0UmIyUTB2YW9sNFhnSE53TXc2a2J2a1c5MTFsZ0dqcnpPUFVtWjlyV1VxcGxXOEpDSG9xbW1LUFNLdVhYZW84dWxLdklnZ1IwTV82dWpGYU1KU01nTmpfcTUyNThVbU5LZlpfQzhN?oc=5",
+      "source": "Hindustan Times",
+      "published_at": "2027-01-02T17:38:13+00:00"
+    },
+    {
+      "title": "The Latest: US and Israel have launched joint campaign against Iran - KSAT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQUxXWlB1TnFpM3IyYk9QTTRvMk5TUThNNlRROFlfYUpiQWJjbDJVLTVESEhCYUdVeEJZNWZkZXpOazQ1TllsWWZOVng1d2ZnUFJrSnNGNlZrdVBodmdIaE91YkxjMlplR0tBRVVKQWtMLUpubnNTNEZxRjN1QlVFZURPaVB4RnNMTk15WHZjeElYTU1JRDlweUppTVprQnVNcU9hM1JfMTQzQkZHX0VN?oc=5",
+      "source": "KSAT",
+      "published_at": "2027-01-01T23:40:31+00:00"
+    },
+    {
+      "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3p2Y3JHRnJXVE1PQUI5ZVBpQXpHU2N1aXF1N3RSNzBRenlmOW5sRjZFSWZjZkdCWldabWl4emxCY3QtUzJpMS1Fa2dwYzA2UzZPUXpNZHIzNzZjallaSnFBOVhUOS1BNjhpOTQtTzJOLTNMVG9ubTVjM1k4Z0NjUEgyTnVkeURHV1VFeWo1bXVRNnRpekFJbHNzX1M4Yk1NbkVSUWVET293YkF2a0tQRjRROWRvbHZxUlhlUk9Xa3VHVXlHWlhISHFQdENBMEtE0gHWAUFVX3lxTE10SGxCdEtkM2pFSGdmVWNiMEpNeklQQkJ5MGxUYTJLUzZXTjRqVFJsbFFNV1JicDJ5WFYxeUEwUElhUGduNnRSb21vSHFuWGNXaDBQRlRUR29LTW5HVFhwc3JLczZHaEstZnduc2pKVkJ5YmF2cjgyeUtaNDNMbDYxdlNoUEJXb2hWdDVtLXgwUWNzU2g1RFNCVXYzSk5EVFhxU25tNVItQlBtVmZHT2xyYlV3bHdHa2QzYzN3NnF3cXJ1bG5INUNKdzkyTkt3ajQxVFozeHc?oc=5",
+      "source": "Fox News",
+      "published_at": "2027-01-02T01:11:40+00:00"
+    },
+    {
+      "title": "Pipe Band retro pictorial: World Pipe Band Championships 2015 - Bagpipe News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNjcwcG56Nnc4U014U1R6NEpDRWdWandQQmF1RHE3UXBTSEQ0cWVvNzRkTHN1TWh6VkptaDFCSHdmLUhYb25hWE8zRGpEZHVKbHk3OF8yZWFPMDBqU0xLY2pudkNIU2dLcVFSZWV1b2dUQ2Y5cFB1WTlWTG5XQkkxUU9XY3YwNkVTZUV4V1dQOVZpRHJydkR1dA?oc=5",
+      "source": "Bagpipe News",
+      "published_at": "2027-01-02T16:15:20+00:00"
+    },
+    {
+      "title": "Medal-round predictions, top players for the 2027 World Junior Championship - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOXpMUnpxTU85dzlaWjVSYWxFV0JiaXVWRk5VM29CM1ZTbUlmS05DOFRBN1NTRFNiR1QyS2U0WXlrZDFzalNQRDJNR3ZYRm1EMnliUkR6c041UnRYUVRTVlNGVXJBTFVBVkM3VUx0R0M5NnN3ejc3V2pyOGZiU1VWeVRWLVFtXzk3ZkRBb25vNHhNakw3NF95VjNvVlhrNEEwTGYyYk5YOVIyZzBZRnEyMXBPYVhpTHdsU1pKc0x0eEM?oc=5",
+      "source": "ESPN",
+      "published_at": "2027-01-02T00:30:00+00:00"
     },
     {
       "title": "Top 26 CA Stories Of 2026: Chemical Crisis, Record-Breaking Weather, World Cup And More - Patch",
@@ -87,10 +129,28 @@
       "published_at": "2027-01-02T06:14:00+00:00"
     },
     {
+      "title": "Iran War Triggers Widespread Disruptions Across Gulf Energy Ports - Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOWhKem1HTkZXM2JyZVhxQTdSZUJOUW1KamFnRnhVblppRy1EZkhOR2lZb0hhQVUyZDJKdjNLTnJRajBGbUpPakZWXy1rS05ycUlQNVpxRmlxTU4zX1ppWnloX3JNcl9XZExZX29vM0p1cExIa2l4RUZubUdOVnliVDExSVM5S3hsZ0gySUR5U1I5MDN2aGlOMld2U0dDY0dyNkFwNXdoNDZycV9xZmVkUTg3WXFDR0tYSFJMaVRn0gHDAUFVX3lxTE01Q3lEejlkQmt4cDNyc3hVWjQ0TE0tWFpxajlUTE5vTmVuNUhZQkhJV29IRVRHX1RLUVJTS3VNenVERDc4ZGw2MXBfbU1XdVJCMzZyOHFrblRHTDUwTHV1RUN0cjVpT2RFTGNYSkdsb1V1LWlZZl94WHJFOHJaNzJkVUlVa3dhX0w4RE1mVDFWVmotaU9yX01qck5ZeVg0Q1hYN2F2S1NiNWJ5VE16NFVRZUF3MExFeVB3ZDg2Y2t2X1NPcw?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "published_at": "2027-01-02T13:57:28+00:00"
+    },
+    {
       "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQzBtV2NOd1B0Y3EyR05rYVRXaUZnaUo0SktKd1RTY2haNHJVT2hXS1JmbmI4QWFxTnFFc1V0X0JmR2pod19OQVZhTGwyVjJreEFwT1ZlWXo3Z3htZDZNTVNTQ2NrbktVWWFsTjhSTzNmMFJCNnc?oc=5",
       "source": "The Guardian",
       "published_at": "2027-01-01T22:58:00+00:00"
+    },
+    {
+      "title": "Exclusive | Trump expected to green light more strikes on Iran: sources - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRDNWOGVlQVNDZ29NMkZid1lRQ3ExdnV5TlpsRkVwSjVvaGdHUXh0VVlqbGR0LXFwSktzdWRzZTVfUmFBNXJwZFlSTFhoQlhzdzJGU3JDQklGdW5iV0lGblUybUNTM29ManhaVVNCRWhZN3hOZFppOUhueXZTMW1xSXhPZC0wUGhUY3k0NDFXeFVlM29NdXF5UVFtZ182WUpZ?oc=5",
+      "source": "New York Post",
+      "published_at": "2027-01-01T23:38:23+00:00"
+    },
+    {
+      "title": "New Year’s 2027: Celebrations Around the World - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY2c2VDBxa0hSblUxYUpJZl9uek1uTThlSHAxREF3a2xtVktGbFVNT3lsNlpackJWQkNHMUM2eEJxb1JYMko3SWRhRkc3c1lVRzFzVndfOC1jaWpGOVpLN0NlTlhjZHl2RXNTeWZJME56TDUzVi1FSUFTWnB1TTFHeTI2ZlBVNzA?oc=5",
+      "source": "The New York Times",
+      "published_at": "2027-01-02T04:40:00+00:00"
     },
     {
       "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’ - The Guardian",
@@ -99,22 +159,34 @@
       "published_at": "2027-01-02T00:13:00+00:00"
     },
     {
+      "title": "'We spill their blood, we smash their forces': Top quotes from Trump's first presser after Iran strikes | World News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZWpTTHhxMGdUZThBSXQxSEN2T2NWWTVjY3B5Z0dlVUlJWmtucUtTQkV6c2tXdFBXZkRwNVVWUzFHenBvZDNVZTVHd0JXSjM2NTM1R0NmenlTUkR6NE4tMVl6ZEdJQl91Z19zMHRseXJIZzZ5Z3RRdTJlaEhlWVJtRE1icUFxd21fQVJHTy1ucjllXzdqdWpBUndiMWRZNFVfcTA2UFRUT3c4ZkwzS0x1NWNOeG9iMXh3bnFEdW50ZW16TFRRTldNeGdVTmthdzMyc2hmci1zWENDMlg3QUQxMC1DQUhBc1FYYUh5aExB0gHzAUFVX3lxTE1UckZJa2U4RmVsZy1nMGcwdzh2UVBEYUc3UERaY2IyR0FxZk5fb2wzR28wYWJldXFlRG5QNUc4Y3Z5NFd2UENxMklYVlN3RjNtenNMWHdaMFBfdVpaOGRnaTdMeDVvXzV0VTlLa2tUWVppVGxwMEtrYkl5b29rNURKTW9wdnFrM1Y0bHdlbzY3bHRjUEVwTW1HcGVtV1lEcVJOM0Y4Y0x0dW9sMjgtaVdfSklhMHdlc2tlYzdINUZXa09ac29ERlFOSlg1VUlMWGQ3TEExZm1DWk0xUzhmN3lkUU9oWHZkUUNnU00xYldrWXF1OA?oc=5",
+      "source": "Hindustan Times",
+      "published_at": "2027-01-02T15:17:46+00:00"
+    },
+    {
+      "title": "2026 Top Story: Bombs away at JUCO World Series - The Grand Junction Daily Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQlFfTmlBQ0RvRS1DREUwb0V2Sks3LWFfejRTNWEzYjZ6eW52MXRycG5HNnd6UGNlczR1NVUzei1IekJlM3N0a1o0NjVmN2Ixa0Rjd2FGcmx4U1oxTklpLW9GYW80b25SeXp2MkFZUW9Db1JiTGhEYm96b3FFLVNFSndMUzBJa0hwY21BVTZocHJRX1RmdzZyUjdTOHhFb1BPZmRxTU14dXhsaHV3bVJwV0NwaWk3T2N5X29XRWl1aDFrV2h4UEdhWUZhc18yZ2gzSTRLUlp1d2ZpQm1ZZ3fSAeMBQVVfeXFMTkdBZjJPQjQ4TVVxSXBuTmx5My1YdFpvMzQwbkFtd1h4cmVtYll2QjlneENEemE1Qlo0bTJ5RjFydG1tb014TlE0RU1SY01OdzJVYjYtRnFBSE5TWkx5MEdJdWpUY1A4dC1PUDhLWXpsMHBnbFhnOGZ4c3p4OF8zRlpVNWxNVTdGQzV6bFNUUURHTW8wdEI5cHVDQXFZMzd4eVJuS3M3dU5UZjRjaGJJNFh2dXJnMzZLMjFXdFhkMU50V3h2clgwbmsydnNaVzFOZW1wTk81Q1ZUYl9hMi10clAwenc?oc=5",
+      "source": "The Grand Junction Daily Sentinel",
+      "published_at": "2027-01-02T07:15:00+00:00"
+    },
+    {
+      "title": "“Still a Top 10 Player” – NBA World Lauds LeBron James For Consecutive Triple-Doubles, Including One Right After Turning 42 - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWjRSY25jV2NrbjUxLVdydV9UUnVGeHZfeF9wY0VwbDd5elJJUjBxa0NkSWVpNUpPR2dCYnF3SkhUQ0JiZThQT2x1VkwxYWdUR1A1ekFSNnhKaFRZcFN6Um00YUc5UHk2THdIWE1XQ0VMdlZJTERoTU5lWkRUOWowZnBn?oc=5",
+      "source": "Yahoo Sports",
+      "published_at": "2027-01-02T11:39:53+00:00"
+    },
+    {
       "title": "US, Canada top groups as world junior hockey moves to quarterfinals - Seattle Sports",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPczN0WDN5RmQ5ekRST2xqNVA4eFJLWTBIQjVOR1BEd005UGlVQnpzdjNUcURLell6WjB2RWlBdEdJMmdtUDNEU3FwNFJONlJRN2J5ZEFoS0R4QkxfMXJKVjVidjI0SWVLT0JIX196QzJ4R21LMWRZcWxFVFJ0Z24xbUs2THFYY0ZHSjI4Q3o1VVpRSFdRVzEySkRpZWNRN2NvajZBUnN6VFUtS2M1eF8wbFk1SmJvdmc?oc=5",
       "source": "Seattle Sports",
       "published_at": "2027-01-02T01:09:20+00:00"
     },
     {
-      "title": "Star Alliance named World’s Leading Airline Alliance - Breaking Travel News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYWZWOUFVd1paRDNPQmdSb3BhdmFtTk5BRTN1bTJuUDJOT0phbGZRQWt1bmQ3b1JjT3V4a3NmWGdjYnJCSXpLanBrejZmNGZ0WEEyaVRiZkEyeDMtMzljWXk2eEpqNXB0VXlBSDlCN19xTDZKOEJnTHAyUWk5RW1GaC1OdGJGZy14Ty13RHBZUWpVeE0tT0pNMkRjcGVjVGV6dWc?oc=5",
-      "source": "Breaking Travel News",
-      "published_at": "2027-01-02T08:45:53+00:00"
-    },
-    {
-      "title": "NBC 6. . Fort Lauderdale-Hollywood International Airport is closed until futher notice Friday due to an \"aircraft accident,\" officials said.\n\nDeparting flights to FLL were also grounded, according to the Federal Aviation",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNnNCdFB3RjBXQTByVzdPX1RNUFBnaGtkSzZPNXVfV3NsalNScV9udDZfU2VrM0tfSXVKM0JBZlZZNU1zeWVBQnpxa2lFWUlYMXB5WENwUXRiMEg4bnB2b3F2UkJDV0JlaUVfTnd0SjBRMmtBd2RCU1hDakFLRDNrcXhIazdOYnhqSFVqTnFPTTRJTkd6cmttcmNKaVhOTjZRS0dpYXZSZGkwclR6czJVMkFMbkxzMXRmTnlTdnRldms4YUxYS3dETWZHakw1MWNtYW5LcUNwUzJiVTBORWVnNQ?oc=5",
-      "source": "Facebook",
-      "published_at": "2027-01-01T22:45:40+00:00"
+      "title": "World on edge ahead of fresh Trump Iran strikes - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeDJMWHA2OG9fX2hhZ1hfYXRhTjJYdTBkUUg1ZEtaMGVYVzU1a0lGRV80MXRMMUdJU2JNcHFJb2VrLU5MNVRyTU1KcmY0TDM4cWNNb2g1ZGJMZlg1cVJLa1RKSThFVW1sU3UxMFZhX0ttbU5UMU9zN2RVZmxfUkFDMFB1bTNRUVk4aVhwdWpWTFkxQ1dxY29BT1BVajRjeE02akUtME5lU0Q?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published_at": "2027-01-01T20:54:52+00:00"
     },
     {
       "title": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations - 朝日新聞",
@@ -123,94 +195,22 @@
       "published_at": "2027-01-02T03:23:13+00:00"
     },
     {
+      "title": "Star Alliance named World’s Leading Airline Alliance - Breaking Travel News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYWZWOUFVd1paRDNPQmdSb3BhdmFtTk5BRTN1bTJuUDJOT0phbGZRQWt1bmQ3b1JjT3V4a3NmWGdjYnJCSXpLanBrejZmNGZ0WEEyaVRiZkEyeDMtMzljWXk2eEpqNXB0VXlBSDlCN19xTDZKOEJnTHAyUWk5RW1GaC1OdGJGZy14Ty13RHBZUWpVeE0tT0pNMkRjcGVjVGV6dWc?oc=5",
+      "source": "Breaking Travel News",
+      "published_at": "2027-01-02T08:48:02+00:00"
+    },
+    {
       "title": "Iran targets at least 7 countries in Saturday strikes | Middle East News - Yeni Safak English",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1ZJTk1TWGdfbFJGSGlqM0tabzJyV21uTFVZaUpFRFc3UUtfcXM0QkM5ek9tTmJ1djJ2ZVUtWG9XZGJpQVRwdHVRU0FVaC1hc2Y1OEgyTklCV09QMFpWSnFmWFhiSzZIQWFDQVNhMnQxeHhYSGN2cDc2UnJXQkhtUGVTSkc3czZEZVk3M043S1BhMDlKbmhZ?oc=5",
       "source": "Yeni Safak English",
       "published_at": "2027-01-02T06:51:11+00:00"
     },
     {
-      "title": "World turns its back on America - News.com.au",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeFNORk5xYkhVNVFNWTNmcmI0eF92MTJJeHY2Z1JIZjhUTDRFaXRWdWZTQ1c3WWMxMG1yQTA5RTVHMmplUXVKc0lsLUp6RWJwejBScUZXTHUwdkNJNUJhMG95My1PVzFMdUFNVzJBS1oxcDNicGdhSjhMVGQ3Mk41Qk9fM0xjX0JzTVdQalJxYnpSZUNiZU0xaTQ3ekZsbEZieWk5UlQtYzQtUEtwWjBMTTdCSEN4bnR4SE1QMWRYMmxWZ0ZOLUxmYXhjT1VkN3ZjdTJhd241Xy1iNlNZc0lHa1dCUHNNV09NS0hFSGMtaDhsd29xOExZV1BaLTA5YW03ZUh4dHR2WU1EQnlhdWg4NEVEVWjSAZoCQVVfeXFMT0hUNmgyOHBGamJiNUJIdFBYNUdUWVY5a1I2SmgyWTE4bFJBaktuNmNvZ1MweHlfRGllM0tTVElFMXZsVjNEUFk0SEhSN04wMnB0WVFVWlAzTHdhU1N5V1V6YzJMQTlmYm42OFRGWlBwbWFSVDk3RXBfUWZZUG1udnl1SE81Vm1IQ0pkX2t5NkZXN1BRaER2VjdhUS11azBPWm5mcWJFS1phMU0weXZTZWw5VVRBUW1Tal9ENjF3R2VwQmNRMjQ3ODE2MzM2cGlSQU9pZHoxbHY5WEdnZVdMMHZBUk1PY2hqR1NYWjRqS1NoZDFWZ1FVM3ROZjZqTW9BTDFsTVVUNkVZUWlGVlpXS0xtYXgzU2MwOTl3?oc=5",
-      "source": "News.com.au",
-      "published_at": "2027-01-01T18:26:52+00:00"
-    },
-    {
       "title": "AI rift, Putin barbs and Trump brand define G20 summit - 朝日新聞",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42czNZeEZha2JJYVF0UHZDWndjRndJR1BOaW1xa0VhVHBlYlNxb0EwcUpqQlFfWkJGTTJDb3RZYzV3QjRCQ3BoWXF3OWRwRW1oY2VQRTJwUmJZSk85Z1E?oc=5",
       "source": "朝日新聞",
       "published_at": "2027-01-02T02:05:27+00:00"
-    },
-    {
-      "title": "Iran's Mojtaba Khamenei, Other Top Leaders Targeted In New US-Israel Strikes: Report - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzZRWFMyTHAxcnY4Tk9rOWVOMEtaVVdiME4tc056UXlhbi1Zb1c0bEZYYW9NRTh6U3pwWG1laHJFbGRMSkFPaDNKY3hTSFNXdWhxaWhZdTcyZUNtM0N4TGR3WVZ1eTRmdVVEQmJfZk1IQXRyZUVOYTNtd3ZiQjlfNVp5NnBDVnVDTkZ3SzNNYVdFMUtPQnZFREF1QVlUZGFKbXNGOWYwUWZteEZPY21mdTdVU2Z2U3pJSEI5c3Vkb9IBxwFBVV95cUxQX1QwSWdSSXEzeUc0eG5fYTI1NjZsNTItYU5hY3dhS3VYUlgxd3IzSXB6SElYanUyM3paM3pnbHRKUk85cW9XLVl4VklYb0lxZUdBU2pvNVk1TmJEREx2VlpHMXNjWW5DVnlLMkJMOFNwNFZBYjlpeWgwQVIwcWJ3UHpzQWZfUXhhbV9CczJIZkRlSXVNS3JMT1hfenlGZXdDb3ZudndLempuTTdyVlJ6MGdwWXVZVkVjdnpCdE94cDVsdFcwbUhN?oc=5",
-      "source": "NDTV",
-      "published_at": "2027-01-02T01:40:45+00:00"
-    },
-    {
-      "title": "Attacks hit four locations in Iraq, including Karbala | Middle East News - Yeni Safak English",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGE4MWtyT0QtMTZ1SE11WGhyYlF2dE9Hc1hfRG04MFpDTlpRWml2QUcxRWhBTHppWlFqaE1tMlJCSVVZVGw4TkZTMFVvR193aEFfM2RHVlJfb0FCLWtpYmxKeC0zVmJnNERzeG1FOVMyZGtFLXd2Tnl3bDdjS3RLeFBaWnI0OWtYRXlCX0Q5TUd3MFJrWVE?oc=5",
-      "source": "Yeni Safak English",
-      "published_at": "2027-01-02T06:47:59+00:00"
-    },
-    {
-      "title": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace - KSBW",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYWpZb1VUR0t6WDhSbDRjMFFwQW5IeDVxSDBfNkVCVjI0clV4MGN1VHVTa2h1dnZ1ZWV6TlRocmV4NFA0TkhkQ0dXc3F6WjdEQmlnSDlFQWpOVWsxSnc5SkVadlc0WDlheEVpNmstQ09wek9wcm1WV0dUQmxMSGhibWlTRTRnZEtfYU5Mc24wVmpMbnFlbkl0Mlo3anAwRVU?oc=5",
-      "source": "KSBW",
-      "published_at": "2027-01-01T17:28:00+00:00"
-    },
-    {
-      "title": "Top Selling Electric Vehicles in the World — Record Month, 26% BEV Share in November! - CleanTechnica",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkg2VXN5S28tRUh0cFFrNEhjZ0Y1aGpYTlF4LWRjY0F2RWdfTmdZMHNOZGQ0RG5yZkZIZ05pWDhrQlZuQmF5Y0hNZU1JeWhaSDlhczhEYk8xYUJ3T2NOaDZub2pUY25hRlV5OEo3a2VLUHc1Rm80SjFFSFZoaUVnLXA3d2o5aWxPUW5rYjZFRjRvbElBMFRhSEVCZ3BGQXVtOXlxTC1ucl9UV2lBTmp3WkhKTVRNSFkyalE?oc=5",
-      "source": "CleanTechnica",
-      "published_at": "2027-01-02T04:58:50+00:00"
-    },
-    {
-      "title": "Rise of an AI-powered ‘robot army’: Who will be in control? - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2SDBQQjFsb2otaFo5eUZfUGpJVjRpQm9WS3lHbGt1VnZJMXlTdjBRVGV4dTJCQXBJc1NZeXlFRF9mbEpMcmJXbEdadXM3LXo4aGFuQ1RtSk0yaHZ2V1E?oc=5",
-      "source": "朝日新聞",
-      "published_at": "2027-01-02T09:07:43+00:00"
-    },
-    {
-      "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
-      "source": "NDTV",
-      "published_at": "2027-01-01T21:09:00+00:00"
-    },
-    {
-      "title": "Top Swim Meets to Watch in 2027: World Championships Return to Budapest in July - Swimming World",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdFotMmdyMVFxSExfdDB2WGlJazRVTTFibVBlenpRRWhJYzJPU2wtdTZTMVdieGJQaXJRWVBSbGZlZE95ejJ2V0pzVW53NmJzeHVRb0pkYWYwb2FEN1ZrekVqTU9YRmR6N2doUG5ucWlpbEV4RjB4WmFpcG96cW5MV21LRnNhZmZGRmtxWXJRLUxEYVI5U2FsT3Z6V0wwcW02cUVhNkg1ekRTN3ZVclpzX3NiQ2lWUUFjSVF5LVlndw?oc=5",
-      "source": "Swimming World",
-      "published_at": "2027-01-01T17:36:00+00:00"
-    },
-    {
-      "title": "Trump Lists India Trade Deal As Top 2026 Achievement In New Year Message - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd2tkYkd1c29fc2R2QUZFYWJrNGxsSVU2QXBEOWdYU0N2eUNwS0RlZjdEZzBOcURQd1ZBOFpMMzlTdUNwWVBHOFRHdHJDZHh1TjgtS0hXRFdWaXR0akFGenEtdTU4dlppR2NNUDc4ZEwteGhUb1RzQ3piZnFyUVVQbDVLNUJBbGlmQjRkSGRvMUFXR0NaUm9OWnVOSTBNLXVvYklnWTB0aEpuanRMUVdrNnRNWVZuTTBMclQzWGl5YlB5VHEzaFdsckZ3amNPUdIB1gFBVV95cUxOaGpsd21OMTR2RkE2OWlZeEMySENLam9hR0xCY2d4WW1EVUdITWxLSk1GZVdVOGVOcXpYZHpJLXl5R0hET1d0SnlwN25NUm9mSEpfZjFWQzVwZV92b0RaSl9tSGVFZk11TlUweUp2YUZMY1ZQLWtUMFZSNi1NTmVDZlZvMllLR2dLazJiZFVwTlowaUpJUUIydnpDM1hvMnFNSThIM2t3LWwzUmNxT0RmT0JtbVQyaW1fcEY2aXNodDdaZ0s1Um1LOEJheG1kMm5wY2lCNEh3?oc=5",
-      "source": "NDTV",
-      "published_at": "2027-01-02T05:32:53+00:00"
-    },
-    {
-      "title": "UK staff in Iran temporarily withdrawn, Foreign Office says - Sky News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdFZQX1Uycms4MFRrVkRZUHk5UXNfMVRhZ1pFWjNneXJ3VzBkbTNVd3Q5cU1wNWpDNkFHR3BPeTd5SVVCalA5Wm1nMkxwdDB1em41dkRlQzdNNUNTVU1zSUJ2WU1sVG5xS1FqcUNZSFk3Tmp5OWFYZ2lielUwREdKWHI3MEV1dTBFbERYZGVOZmxrdTdlYUJHMHNB?oc=5",
-      "source": "Sky News",
-      "published_at": "2027-01-01T21:10:46+00:00"
-    },
-    {
-      "title": "World’s Tallest Empty Skyscraper To Be Finally Complete in 2027 - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcnJlZlpfdC1VN0FzVTg0QS1xeDE3c1QyNUE4NXVKdjk1TWVyLTBQZy1IZjYwU2tlcW5lTjJ0aG5lenNBbEtlNWY3UWdGWTI2QVdFeG8tOXM0a2d1X1hUbWl2WUNIQU94MFQtS1g1QVp0N0Q4MEFYYi1nVVpnN09GRVN6TjNUS3gxd2ZqR1p5S0RQdDhUSVZBY1Q2N0sxWVd1?oc=5",
-      "source": "Newsweek",
-      "published_at": "2027-01-01T17:51:00+00:00"
-    },
-    {
-      "title": "PH breaks into women’s baseball world Top 10 - Philippine News Agency",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJdG1HYl81dVlmbzRwdEc2YWxaalhVQTU1RFdVMGw4bHdsaEp5MVEtS1I4dkhVa0VuYmdaVERCR3Y0UlpXM2ZrMG9YcGRmdnlETWM5MlF5YUtrTlZtdGtjZWZqS1Zjalk3bVVUWXYtaDVkeS1MbzltZGUyaHNVMTg?oc=5",
-      "source": "Philippine News Agency",
-      "published_at": "2027-01-02T03:48:05+00:00"
-    },
-    {
-      "title": "Lucid's New World Record Has Nothing To Do With Charging Speed Or Range - InsideEVs",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjMmNZLUpVbkVER1NJSU9hU2FPYXFIT29STFdRVmlNYVVJa0pkaVB5QllKN3VCa25HQlgyeVBuUmdTODU2c3hlV2ZGZWVQNHZTSXJGTjVTVEdLUENfQ2dTQ3pkZTNOY3IyV2lQeGVtalBYTXBEeWVaMGFmbw?oc=5",
-      "source": "InsideEVs",
-      "published_at": "2027-01-01T22:27:40+00:00"
     }
   ]
 }
